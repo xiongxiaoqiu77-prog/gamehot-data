@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-11-29T11:53:16",
+  "updated_at": "2026-11-29T14:44:36",
   "articles": [
+    {
+      "id": "b7481425d8",
+      "title": "Rockstar Games 员工未支持在公司内组建工会",
+      "zh_desc": "Rockstar 英国办公室投票否决承认 Rockstar Game Workers Union，75.3% 的员工投了反对票。属于公司劳工与组织动态，与休闲游戏设计运营无直接关系。",
+      "url": "https://gameworldobserver.com/2026/11/27/the-employees-of-rockstar-games-did-not-support-the-idea-of-forming-a-union-within-the-company",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-27T14:28:29",
+      "fetched_at": "2026-11-29T14:44:36",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA VI",
+          "desc": "Rockstar Games 开发的开放世界动作冒险游戏，是《GTA》系列新作。"
+        }
+      ]
+    },
     {
       "id": "267cfde8b9",
       "title": "独立解谜冒险游戏 Rhell 击败 GTA 6，获 Game Republic Awards 最佳北方游戏奖",
