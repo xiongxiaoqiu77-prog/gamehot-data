@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-11-28T09:33:34",
+  "updated_at": "2026-11-29T11:19:54",
   "articles": [
+    {
+      "id": "ddfc934fec",
+      "title": "《Story of Seasons》开发商 Marvelous 提出自愿离职计划，拟裁减 65 个岗位",
+      "zh_desc": "Marvelous 通过自愿离职计划裁减 65 个岗位，反映游戏公司的人力调整。属于公司动态，可作为行业环境参考，但与休闲消除品类无直接关联。",
+      "url": "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-27T14:39:00",
+      "fetched_at": "2026-11-29T11:19:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Story of Seasons",
+          "desc": "一款由Marvelous开发的农场生活模拟游戏，以经营农场和体验乡村生活为核心特点。"
+        }
+      ]
+    },
     {
       "id": "af7fc5d483",
       "title": "GTA 6 发售一周：它对行业的影响初步显现",
