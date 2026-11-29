@@ -1,6 +1,104 @@
 {
-  "updated_at": "2026-11-29T11:19:54",
+  "updated_at": "2026-11-29T11:53:16",
   "articles": [
+    {
+      "id": "267cfde8b9",
+      "title": "独立解谜冒险游戏 Rhell 击败 GTA 6，获 Game Republic Awards 最佳北方游戏奖",
+      "zh_desc": "报道称独立解谜冒险游戏 Rhell: Warped Worlds and Troubled Times 在 Game Republic Awards 中战胜 GTA 6 等作品获奖。可作为解谜品类与独立游戏奖项动态参考，但与休闲手游设计/变现关联较弱。",
+      "url": "https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-27T12:55:20",
+      "fetched_at": "2026-11-29T11:53:16",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Rhell: Warped Worlds and Troubled Times",
+          "desc": "独立解谜冒险游戏，获得 Game Republic Awards 最佳北方游戏奖。"
+        },
+        {
+          "name": "Grand Theft Auto 6（GTA 6）",
+          "desc": "开放世界动作冒险游戏，获得最佳北方游戏奖提名但败给 Rhell。"
+        },
+        {
+          "name": "Lego Batman: Legacy of the Dark Knight",
+          "desc": "乐高风格的蝙蝠侠动作冒险游戏，获得最佳北方游戏奖提名。"
+        },
+        {
+          "name": "Wardogs",
+          "desc": "一款获最佳北方游戏奖提名的作品，文章未展开其类型与玩法。"
+        },
+        {
+          "name": "Tomb Raider",
+          "desc": "动作冒险游戏系列，文章中提及 Rhianna Pratchett 曾参与制作。"
+        },
+        {
+          "name": "BioShock Infinite",
+          "desc": "第一人称射击游戏，文章中提及 Rhianna Pratchett 曾参与制作。"
+        },
+        {
+          "name": "Mirror's Edge",
+          "desc": "以第一人称跑酷动作为特色的动作冒险游戏，文章中提及 Rhianna Pratchett 曾参与制作。"
+        },
+        {
+          "name": "Solar Jetman",
+          "desc": "NES 上的太空射击与探索游戏，由 Pickford 兄弟参与开发。"
+        },
+        {
+          "name": "Wetrix",
+          "desc": "以水流和地形管理为核心的解谜游戏，由 Pickford 兄弟创立的工作室制作。"
+        },
+        {
+          "name": "Naked War",
+          "desc": "策略游戏，由 Pickford 兄弟创立的工作室制作。"
+        },
+        {
+          "name": "Tiny Toon Adventures",
+          "desc": "基于动画改编的电子游戏作品，文章中列为 Tim Coupe 参与过的游戏。"
+        },
+        {
+          "name": "Batman Begins",
+          "desc": "基于电影改编的动作冒险游戏，文章中列为 Tim Coupe 参与过的游戏。"
+        },
+        {
+          "name": "GoldenEye 007: Reloaded",
+          "desc": "第一人称射击游戏，文章中列为 Tim Coupe 参与过的游戏。"
+        },
+        {
+          "name": "Dead Space: Extraction",
+          "desc": "轨道射击游戏，文章中列为 Tim Coupe 参与过的游戏。"
+        },
+        {
+          "name": "007: Legends",
+          "desc": "詹姆斯·邦德题材的第一人称射击游戏，文章中列为 Tim Coupe 参与过的游戏。"
+        },
+        {
+          "name": "Crysis",
+          "desc": "第一人称射击游戏，文章中列为 Tim Coupe 参与过的游戏。"
+        },
+        {
+          "name": "Dirt 4",
+          "desc": "拉力竞速游戏，文章中列为 Tim Coupe 参与过的游戏。"
+        },
+        {
+          "name": "Harry Potter: Kinect",
+          "desc": "基于《哈利·波特》的 Kinect 体感游戏，文章中列为 Tim Coupe 参与过的游戏。"
+        },
+        {
+          "name": "Project Cars 3",
+          "desc": "赛车竞速游戏，文章中列为 Tim Coupe 参与过的游戏。"
+        },
+        {
+          "name": "WRC",
+          "desc": "世界拉力锦标赛授权的拉力竞速游戏，文章中列为 Tim Coupe 参与过的游戏。"
+        },
+        {
+          "name": "Neural Dawn",
+          "desc": "展示 Arm 神经图形技术与移动端 Unreal Engine MegaLights 的技术演示作品，获游戏技术创新奖。"
+        }
+      ]
+    },
     {
       "id": "ddfc934fec",
       "title": "《Story of Seasons》开发商 Marvelous 提出自愿离职计划，拟裁减 65 个岗位",
