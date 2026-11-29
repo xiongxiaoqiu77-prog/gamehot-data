@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-11-29T14:44:36",
+  "updated_at": "2026-11-30T06:48:41",
   "articles": [
+    {
+      "id": "a888788eaf",
+      "title": "Unreal 放弃 Blueprints，以及为什么游戏行业需要 D2C 估算 | Week in Mobile Games 播客",
+      "zh_desc": "本期 Week in Mobile Games 播客讨论 Unreal 引擎放弃 Blueprints 的动向，以及游戏行业为何需要 D2C 估算。内容适合关注引擎技术变化与移动游戏商业模式的分析师和开发者快速了解行业动态。",
+      "url": "https://www.pocketgamer.biz/unreal-drops-blueprints-and-why-the-games-industry-needs-d2c-estimates-week-in-mobile-games-podcast/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-29T15:00:00",
+      "fetched_at": "2026-11-30T06:48:41",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA 6",
+          "desc": "开放世界犯罪动作游戏，文中讨论其对移动游戏收入的影响。"
+        }
+      ]
+    },
     {
       "id": "b7481425d8",
       "title": "Rockstar Games 员工未支持在公司内组建工会",
