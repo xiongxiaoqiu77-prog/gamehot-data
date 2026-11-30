@@ -1,6 +1,70 @@
 {
-  "updated_at": "2026-12-01T00:48:31",
+  "updated_at": "2026-12-01T02:26:44",
   "articles": [
+    {
+      "id": "d4e892ecfd",
+      "title": "《GTA 6》原声带登顶 Billboard 200，成首张夺冠的游戏专辑",
+      "zh_desc": "《Grand Theft Auto 6: The Album》空降 Billboard 200 榜首，此前游戏原声从未进入该榜单前 20。这是游戏 IP 跨界音乐与大众文化的标志性事件，对研究 IP 泛娱乐联动与品牌营销的从业者有参考价值。",
+      "url": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T17:26:40",
+      "fetched_at": "2026-12-01T02:26:44",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "开放世界动作冒险游戏，文章讨论其原声带成为首张登顶 Billboard 200 的游戏专辑，并提及其发售后的行业影响。"
+        },
+        {
+          "name": "Clair Obscur: Expedition 33",
+          "desc": "回合制角色扮演游戏，其原声带曾进入 Billboard 200 前 50 并最高达到第 29 名。"
+        },
+        {
+          "name": "BTS World",
+          "desc": "以 BTS 为主题的移动端养成/经营游戏，其原声带曾进入 Billboard 200 并最高达到第 26 名。"
+        },
+        {
+          "name": "Halo 4",
+          "desc": "科幻第一人称射击游戏，其原声带曾进入 Billboard 200 并最高达到第 50 名。"
+        }
+      ]
+    },
+    {
+      "id": "a7efcbbe09",
+      "title": "CD Projekt Red 的《巫师》IP 第三季度收入增长 44%",
+      "zh_desc": "CDPR 第三季度整体营收与净利润下滑，但《巫师》IP 游戏收入同比增长 44%，受重制版与第三部资料片公布推动。可作为 IP 长线运营与内容更新拉动收入的案例参考，但与休闲手游关联有限。",
+      "url": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T13:09:10",
+      "fetched_at": "2026-12-01T02:26:44",
+      "lang": "en",
+      "games": [
+        {
+          "name": "The Witcher 3: Wild Hunt remaster",
+          "desc": "开放世界动作角色扮演游戏重制版，文章称其首发周末并发峰值达 13.8 万，并推动《巫师》IP 收入增长。"
+        },
+        {
+          "name": "The Witcher 4",
+          "desc": "《巫师》系列新作，文章在 CDPR 第三季度新项目研发投入中提及。"
+        },
+        {
+          "name": "Cyberpunk 2077",
+          "desc": "开放世界科幻角色扮演游戏，第三季度主要销售驱动之一，并在 Steam 创下超过 18.7 万 concurrent 玩家纪录。"
+        },
+        {
+          "name": "Cyberpunk 2",
+          "desc": "《赛博朋克》系列续作，文章在 CDPR 第三季度新项目研发投入中提及。"
+        },
+        {
+          "name": "GTA 6",
+          "desc": "开放世界动作冒险游戏，文章分析其发售对 CDPR 主机端用户群的短期影响。"
+        }
+      ]
+    },
     {
       "id": "0fb27a6efd",
       "title": "《Spec Ops: The Line》开发商 Yager 申请破产",
