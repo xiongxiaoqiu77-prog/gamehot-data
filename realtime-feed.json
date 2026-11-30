@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-01T02:26:44",
+  "updated_at": "2026-12-01T02:59:25",
   "articles": [
+    {
+      "id": "9868c688bc",
+      "title": "Rayman Legends Retold 将为未来 Rayman 项目奠定新基础",
+      "zh_desc": "Ubisoft 称重制 Rayman Legends 旨在为未来 Rayman 项目建立新基础。对休闲游戏从业者而言，可观察经典休闲 IP 的重制与续作布局，但与手游/三消直接关联弱。",
+      "url": "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T13:10:10",
+      "fetched_at": "2026-12-01T02:59:25",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Rayman Legends Retold",
+          "desc": "2013年《Rayman Legends》的重制版，保留原版平台跳跃手感并加入2.5D新关卡，同时为未来Rayman项目奠定基础。"
+        },
+        {
+          "name": "Rayman Legends",
+          "desc": "2013年推出的2.5D平台跳跃游戏，以风格化视觉和核心操作手感著称，也是最后一部主线Rayman作品。"
+        },
+        {
+          "name": "Rayman Origins",
+          "desc": "Rayman系列的2D平台游戏，文中提到其与《Rayman Legends》由同一批开发者参与制作。"
+        },
+        {
+          "name": "The Last of Us",
+          "desc": "索尼第一方的高视觉保真游戏，2013年发售，2014年推出重制版，并于2022年推出完全重制版。"
+        }
+      ]
+    },
     {
       "id": "d4e892ecfd",
       "title": "《GTA 6》原声带登顶 Billboard 200，成首张夺冠的游戏专辑",
