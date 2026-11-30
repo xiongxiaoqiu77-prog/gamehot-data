@@ -1,6 +1,132 @@
 {
-  "updated_at": "2026-12-01T00:14:28",
+  "updated_at": "2026-12-01T00:48:31",
   "articles": [
+    {
+      "id": "0fb27a6efd",
+      "title": "《Spec Ops: The Line》开发商 Yager 申请破产",
+      "zh_desc": "德国工作室 Yager Development 已向德国当局提交初步破产申请。该公司自 2021 年起由腾讯游戏控股，是德国规模最大的游戏开发工作室之一。对休闲游戏从业者而言，这条消息主要提供了大厂控股海外工作室经营风险的参考。",
+      "url": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T16:43:50",
+      "fetched_at": "2026-12-01T00:48:31",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Spec Ops: The Line",
+          "desc": "Yager 为 2K Games 开发、2012 年发行的广受好评射击游戏。"
+        },
+        {
+          "name": "Dead Island 2",
+          "desc": "Yager 曾主导开发三年、2015 年被发行商移出项目，最终由 Dambuster 于 2023 年发行的作品。"
+        },
+        {
+          "name": "Dreadnought",
+          "desc": "Yager 参与联合开发的 2017 年战斗飞行模拟游戏。"
+        },
+        {
+          "name": "The Cycle: Frontier",
+          "desc": "Yager 自主发行的 PvE/PvP 多人射击游戏，开发中途转向 PvE 并于 2023 年因财务不可行关闭。"
+        },
+        {
+          "name": "Outriders",
+          "desc": "文章仅提及 Yager 曾参与联合开发的游戏之一，未展开类型说明。"
+        },
+        {
+          "name": "Hyenas",
+          "desc": "Creative Assembly 命运多舛的作品，Yager 曾参与联合开发。"
+        },
+        {
+          "name": "Dune: Awakening",
+          "desc": "Funcom 旗下《沙丘》游戏，Yager 自 2022 年起参与开发，也是 Funcom 裁员后重点专注的作品之一。"
+        },
+        {
+          "name": "Conan Exiles",
+          "desc": "Funcom 旗下游戏，文章提及其为 Funcom 重点专注的作品之一。"
+        }
+      ]
+    },
+    {
+      "id": "81270eef5a",
+      "title": "招聘动态：Outfit7、Original、Unity、Azur、Dream、Bit Odd 等公司人事变动",
+      "zh_desc": "本期汇总了 Outfit7、Unity、Spyke、Voodoo、Scopely 等移动游戏公司的人事任命与招聘信息。对关注休闲手游厂商组织变化与人才流动的从业者有一定参考价值。",
+      "url": "https://mobilegamer.biz/jobs-digest-moves-and-promotions-at-outfit7-original-unity-azur-dream-bit-odd-and-more/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T10:19:33",
+      "fetched_at": "2026-12-01T00:48:31",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Talking Tom",
+          "desc": "Outfit7 旗下知名移动游戏/角色系列，文章提及公司任命该系列高级副总裁。"
+        },
+        {
+          "name": "Angry Birds",
+          "desc": "Rovio 旗下知名移动游戏系列，文章仅作为 Tams 此前任职背景提及。"
+        },
+        {
+          "name": "Merge Inn",
+          "desc": "Original Games 旗下游戏，公司为其团队任命了新的用户获取负责人。"
+        },
+        {
+          "name": "Royal Match",
+          "desc": "Dream Games 旗下游戏，公司为该作团队任命了绩效营销专员。"
+        },
+        {
+          "name": "Field Day",
+          "desc": "Bit Odd 旗下游戏，公司为其团队聘请了玩家体验负责人。"
+        },
+        {
+          "name": "Yarn Loop",
+          "desc": "Spyke 旗下游戏，公司迎来前 Vertigo Games 数据分析师。"
+        },
+        {
+          "name": "Cube Smash",
+          "desc": "Spyke 旗下游戏，公司迎来前 Vertigo Games 数据分析师。"
+        },
+        {
+          "name": "Knock Out",
+          "desc": "Spyke 旗下游戏，公司迎来前 Vertigo Games 数据分析师。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "Scopely 旗下游戏，公司晋升了高级数据分析师。"
+        }
+      ]
+    },
+    {
+      "id": "fd9ea01722",
+      "title": "竞技格斗手游《Meme Wars》在 PGC Nordics 的 Big Indie Pitch 夺冠",
+      "zh_desc": "YoYo Studios 的竞技格斗游戏《Meme Wars》在 Pocket Gamer Connects Nordics 的 Big Indie Pitch 活动中获得第一名。该活动由 Xsolla 赞助，定位为开发者快速路演平台，属于独立手游融资与曝光动态。",
+      "url": "https://www.pocketgamer.biz/arena-brawler-meme-wars-takes-top-spot-during-the-big-indie-pitch-at-pgc-nordics/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T13:05:00",
+      "fetched_at": "2026-12-01T00:48:31",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Meme Wars",
+          "desc": "YoYo Studios 的 3D 移动竞技场格斗游戏，以网络迷因为角色进行快节奏在线对战并包含空中战斗。"
+        },
+        {
+          "name": "Deadman's Horizon",
+          "desc": "Outlast Games 的作品，在 PGC Nordics 的 Big Indie Pitch 中获得第二名。"
+        },
+        {
+          "name": "Trainimals",
+          "desc": "AJS Devs 的作品，在 PGC Nordics 的 Big Indie Pitch 中获得第三名。"
+        },
+        {
+          "name": "Elden Ring",
+          "desc": "FromSoftware 的《艾尔登法环》，其 Colosseum PvP 模式是 Meme Wars 的重要影响来源。"
+        }
+      ]
+    },
     {
       "id": "2814e059ff",
       "title": "为什么Riot希望你放下Teamfight Tactics",
