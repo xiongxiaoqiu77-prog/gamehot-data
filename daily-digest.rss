@@ -5,15 +5,222 @@
     <link>https://gamehot-gray.vercel.app</link>
     <description>游戏行业每日精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:00:13 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:01:39 +0800</lastBuildDate>
   <item>
-    <title>Unreal 放弃 Blueprints，以及为什么游戏行业需要 D2C 估算 | Week in Mobile Games 播客</title>
-    <link>https://www.pocketgamer.biz/unreal-drops-blueprints-and-why-the-games-industry-needs-d2c-estimates-week-in-mobile-games-podcast/</link>
-    <description>本期 Week in Mobile Games 播客讨论 Unreal 引擎放弃 Blueprints 的动向，以及游戏行业为何需要 D2C 估算。内容适合关注引擎技术变化与移动游戏商业模式的分析师和开发者快速了解行业动态。</description>
+    <title>为什么Riot希望你放下Teamfight Tactics</title>
+    <link>https://www.deconstructoroffun.com/blog/why-riot-wants-you-to-put-teamfight-tactics-down</link>
+    <description>文章拆解Teamfight Tactics如何刻意降低FOMO，让玩家离开时仍感到舒适，并安排可预期的回归节奏。对休闲手游的留存、回归与LiveOps节奏设计有参考价值。</description>
+    <category>深度拆解</category>
+    <author>Deconstructor of Fun</author>
+    <pubDate>Mon, 30 Nov 2026 08:45:54 +0800</pubDate>
+    <guid isPermaLink="true">https://www.deconstructoroffun.com/blog/why-riot-wants-you-to-put-teamfight-tactics-down</guid>
+  </item>
+  <item>
+    <title>Supercell负责人Ilkka Paananen谈AI、爆款制造、社区反弹与重新看待失败</title>
+    <link>https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/</link>
+    <description>Ilkka Paananen分享Supercell对AI、爆款概率、社区反弹和失败项目的思考，强调少而精的游戏策略。对手游发行、创意管理和LiveOps团队有参考价值。</description>
+    <category>行业资讯</category>
+    <author>Mobile Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 13:09:37 +0800</pubDate>
+    <guid isPermaLink="true">https://mobilegamer.biz/supercell-boss-ilkka-paananen-on-ai-hitmaking-community-backlash-and-thinking-differently-about-failures/</guid>
+  </item>
+  <item>
+    <title>Monster Hunter Outlanders首月收入2000万美元</title>
+    <link>https://www.pocketgamer.biz/monster-hunter-outlanders-makes-20m-in-first-month/</link>
+    <description>TiMi Studio Group的Monster Hunter Outlanders在iOS和Android首月净玩家支出达2000万美元。可作为动作手游新品首月变现表现的参考数据。</description>
     <category>行业资讯</category>
     <author>Pocket Gamer Biz</author>
-    <pubDate>Sun, 29 Nov 2026 15:00:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/unreal-drops-blueprints-and-why-the-games-industry-needs-d2c-estimates-week-in-mobile-games-podcast/</guid>
+    <pubDate>Mon, 30 Nov 2026 15:35:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/monster-hunter-outlanders-makes-20m-in-first-month/</guid>
+  </item>
+  <item>
+    <title>Hot Five：Monopoly Go收入突破80亿美元、Tencent利润下降11%、GTA 6如何影响手游</title>
+    <link>https://www.pocketgamer.biz/hot-five-monopoly-go-surpasses-8bn-tencents-earnings-fall-11-and-how-gta-6-is-impacting-mobile/</link>
+    <description>汇总一周手游大事，包括Monopoly Go累计收入超80亿美元、Tencent财报变化及GTA 6对手游的潜在影响。可作为休闲手游市场动态和周报参考。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 12:31:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/hot-five-monopoly-go-surpasses-8bn-tencents-earnings-fall-11-and-how-gta-6-is-impacting-mobile/</guid>
+  </item>
+  <item>
+    <title>Rockstar 员工谈工会承认投票未通过后的看法</title>
+    <link>https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides</link>
+    <description>报道 Rockstar 员工在工会承认投票未通过后的表态，部分投反对票者不满 IWGB 的声明。属于游戏公司劳工与组织动态，对休闲游戏设计、运营和变现无直接参考价值。</description>
+    <category>行业资讯</category>
+    <author>Game Developer</author>
+    <pubDate>Mon, 30 Nov 2026 16:55:06 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides</guid>
+  </item>
+  <item>
+    <title>Build a Rocket Boy 据称因 MindsEye 失败起诉 YouTuber 索赔近 2 亿美元</title>
+    <link>https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure</link>
+    <description>报道 Build a Rocket Boy 据称起诉一名英国 YouTuber，索赔近 2 亿美元（1.5 亿英镑），管理层希望借诉讼偿还债权人。属于公司法律与行业动态，对休闲游戏从业者仅有一般行业参考。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Mon, 30 Nov 2026 20:53:30 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure</guid>
+  </item>
+  <item>
+    <title>英国游戏媒体品牌 GameCentral 运营 23 年后关闭</title>
+    <link>https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years</link>
+    <description>Metro 关闭旗下游戏版块 GameCentral，结束 23 年运营。属于游戏媒体行业变动，与休闲游戏设计、运营和变现无直接关系。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Mon, 30 Nov 2026 14:49:40 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years</guid>
+  </item>
+  <item>
+    <title>Level Up Interactive 与 TechTown 推出叙利亚首个 Game Jam，奖金 1 万美元</title>
+    <link>https://www.pocketgamer.biz/level-up-interactive-and-techtown-launch-syrias-first-game-jam-with-10000-in-prizes/</link>
+    <description>大马士革 TechTown 联合 Level Up Interactive、Evolite Studio 举办为期四天的 ChamJam，围绕叙利亚主题创作可玩游戏，奖金 1 万美元。属于区域游戏生态活动资讯，对休闲游戏分析参考有限。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 10:40:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/level-up-interactive-and-techtown-launch-syrias-first-game-jam-with-10000-in-prizes/</guid>
+  </item>
+  <item>
+    <title>通过区域报告了解全球顶尖游戏产业中心的关键洞察</title>
+    <link>https://www.pocketgamer.biz/get-key-insights-on-the-worlds-top-games-industry-hubs-with-our-region-reports/</link>
+    <description>PocketGamer.biz 与 Xsolla 发布多份区域游戏产业中心报告，覆盖全球主要游戏枢纽。属于行业数据与报告推广，可作为市场背景参考，但并非休闲游戏深度分析。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 10:00:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/get-key-insights-on-the-worlds-top-games-industry-hubs-with-our-region-reports/</guid>
+  </item>
+  <item>
+    <title>Pocket Gamer Awards 2027 将在伦敦现场揭晓获奖者</title>
+    <link>https://www.pocketgamer.biz/6438542/</link>
+    <description>第 13 届 Pocket Gamer Awards 2027 已开放公众投票，颁奖典礼将于 1 月 19 日在伦敦 Barbican Cinema 1 举行。属于手游行业奖项活动宣传，对休闲游戏从业者了解行业曝光机会有一定参考。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 09:30:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/6438542/</guid>
+  </item>
+  <item>
+    <title>GTA 6 发售首周占美国 PS5 和全球 Xbox Series 总游玩时长超 40%</title>
+    <link>https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week</link>
+    <description>GTA 6 发售首周在美国 PS5 与全球 Xbox Series 总游玩时长中占比超过 40%，显示头部大作对平台时长的虹吸效应。对手游和休闲品类从业者而言，可作为观察用户时间竞争与档期风险的参照。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Mon, 30 Nov 2026 18:35:30 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week</guid>
+  </item>
+  <item>
+    <title>Mark Darrah：EA 收购 BioWare 是为打造「World of Warcraft 杀手」，Mass Effect 与 Dragon Age 团队只是附赠</title>
+    <link>https://gameworldobserver.com/2026/11/30/mark-darrah-ea-acquired-bioware-for-the-sake-of-a-world-of-warcraft-killer-with-the-mass-effect-and-dragon-age-teams-coming-along-as-a-bonus</link>
+    <description>前 BioWare 制作人 Mark Darrah 称 EA 收购 BioWare 主要目的是打造「World of Warcraft 杀手」，Mass Effect 和 Dragon Age 团队只是附带收获。该文提供大型游戏公司并购史视角，但与休闲手游设计关联较弱。</description>
+    <category>行业资讯</category>
+    <author>Game World Observer</author>
+    <pubDate>Mon, 30 Nov 2026 12:02:26 +0800</pubDate>
+    <guid isPermaLink="true">https://gameworldobserver.com/2026/11/30/mark-darrah-ea-acquired-bioware-for-the-sake-of-a-world-of-warcraft-killer-with-the-mass-effect-and-dragon-age-teams-coming-along-as-a-bonus</guid>
+  </item>
+  <item>
+    <title>Rayman Legends Retold 将为未来 Rayman 项目奠定新基础</title>
+    <link>https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects</link>
+    <description>Ubisoft 称重制 Rayman Legends 旨在为未来 Rayman 项目建立新基础。对休闲游戏从业者而言，可观察经典休闲 IP 的重制与续作布局，但与手游/三消直接关联弱。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Mon, 30 Nov 2026 13:10:10 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-foundations-for-future-rayman-projects</guid>
+  </item>
+  <item>
+    <title>《GTA 6》原声带登顶 Billboard 200，成首张夺冠的游戏专辑</title>
+    <link>https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200</link>
+    <description>《Grand Theft Auto 6: The Album》空降 Billboard 200 榜首，此前游戏原声从未进入该榜单前 20。这是游戏 IP 跨界音乐与大众文化的标志性事件，对研究 IP 泛娱乐联动与品牌营销的从业者有参考价值。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Mon, 30 Nov 2026 17:26:40 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200</guid>
+  </item>
+  <item>
+    <title>CD Projekt Red 的《巫师》IP 第三季度收入增长 44%</title>
+    <link>https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3</link>
+    <description>CDPR 第三季度整体营收与净利润下滑，但《巫师》IP 游戏收入同比增长 44%，受重制版与第三部资料片公布推动。可作为 IP 长线运营与内容更新拉动收入的案例参考，但与休闲手游关联有限。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Mon, 30 Nov 2026 13:09:10 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3</guid>
+  </item>
+  <item>
+    <title>《Spec Ops: The Line》开发商 Yager 申请破产</title>
+    <link>https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy</link>
+    <description>德国工作室 Yager Development 已向德国当局提交初步破产申请。该公司自 2021 年起由腾讯游戏控股，是德国规模最大的游戏开发工作室之一。对休闲游戏从业者而言，这条消息主要提供了大厂控股海外工作室经营风险的参考。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Mon, 30 Nov 2026 16:43:50 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy</guid>
+  </item>
+  <item>
+    <title>招聘动态：Outfit7、Original、Unity、Azur、Dream、Bit Odd 等公司人事变动</title>
+    <link>https://mobilegamer.biz/jobs-digest-moves-and-promotions-at-outfit7-original-unity-azur-dream-bit-odd-and-more/</link>
+    <description>本期汇总了 Outfit7、Unity、Spyke、Voodoo、Scopely 等移动游戏公司的人事任命与招聘信息。对关注休闲手游厂商组织变化与人才流动的从业者有一定参考价值。</description>
+    <category>行业资讯</category>
+    <author>Mobile Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 10:19:33 +0800</pubDate>
+    <guid isPermaLink="true">https://mobilegamer.biz/jobs-digest-moves-and-promotions-at-outfit7-original-unity-azur-dream-bit-odd-and-more/</guid>
+  </item>
+  <item>
+    <title>竞技格斗手游《Meme Wars》在 PGC Nordics 的 Big Indie Pitch 夺冠</title>
+    <link>https://www.pocketgamer.biz/arena-brawler-meme-wars-takes-top-spot-during-the-big-indie-pitch-at-pgc-nordics/</link>
+    <description>YoYo Studios 的竞技格斗游戏《Meme Wars》在 Pocket Gamer Connects Nordics 的 Big Indie Pitch 活动中获得第一名。该活动由 Xsolla 赞助，定位为开发者快速路演平台，属于独立手游融资与曝光动态。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 13:05:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/arena-brawler-meme-wars-takes-top-spot-during-the-big-indie-pitch-at-pgc-nordics/</guid>
+  </item>
+  <item>
+    <title>市场观察：MENA地区快速增长的 games industry</title>
+    <link>https://www.pocketgamer.biz/state-of-play-menas-fast-growing-games-industry/</link>
+    <description>介绍MENA地区游戏产业增长、Pocket Gamer Connects迪拜与约旦活动，以及区域Top 30厂商。对关注新兴手游市场的从业者有基础参考。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 15:47:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/state-of-play-menas-fast-growing-games-industry/</guid>
+  </item>
+  <item>
+    <title>「我们需要继续做自己文化的作者」：Geogrify的Kate Edwards谈AI与游戏未来</title>
+    <link>https://www.pocketgamer.biz/we-need-to-remain-the-authors-of-our-culture-why-former-microsoft-strategist-kate-edwards-is-wary-of-ai-in-games/</link>
+    <description>Kate Edwards讨论本地化与文化化、AI对游戏文化表达的影响。内容偏游戏文化与行业观点，与休闲手游机制分析关联较弱。</description>
+    <category>泛游戏</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 15:46:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/we-need-to-remain-the-authors-of-our-culture-why-former-microsoft-strategist-kate-edwards-is-wary-of-ai-in-games/</guid>
+  </item>
+  <item>
+    <title>Tamatem与Xsolla签约，探索Azerbaijan和中亚支付</title>
+    <link>https://www.pocketgamer.biz/tamatem-signs-xsolla-deal-to-explore-payments-in-azerbaijan-and-central-asia/</link>
+    <description>Tamatem与Xsolla合作探索Tamatem Plus支付方案在Azerbaijan和中亚的落地。对手游出海支付基础设施有一般性参考。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 15:01:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/tamatem-signs-xsolla-deal-to-explore-payments-in-azerbaijan-and-central-asia/</guid>
+  </item>
+  <item>
+    <title>Sphere Studios谈ChronosWorlds成功与国际扩张计划</title>
+    <link>https://www.pocketgamer.biz/huawei-chronos-world-interview/</link>
+    <description>Sphere Studios介绍ChronosWorlds从单机转向多人社交体验的历程，以及通过Huawei AppGallery等渠道扩张。属于手游产品与发行访谈，分析深度一般。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 14:00:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/huawei-chronos-world-interview/</guid>
+  </item>
+  <item>
+    <title>Outfit7任命Miika Tams领导Talking Tom &amp; Friends franchise</title>
+    <link>https://www.pocketgamer.biz/outfit7-appoints-miika-tams-to-lead-talking-tom-and-friends-franchise/</link>
+    <description>Outfit7任命Miika Tams为Talking Tom &amp; Friends franchise高级副总裁，负责拓展粉丝和IP运营。对休闲手游IP管理有一般性参考。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 11:09:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/outfit7-appoints-miika-tams-to-lead-talking-tom-and-friends-franchise/</guid>
+  </item>
+  <item>
+    <title>全球Top Game Makers在Top 50 Global与Top 30 Regional指南中揭晓</title>
+    <link>https://www.pocketgamer.biz/the-worlds-top-game-makers-revealed-in-our-top-50-global-and-top-30-regional-guides/</link>
+    <description>介绍PocketGamer.biz与Xsolla合作的全球及区域游戏厂商榜单和报告。可作为手游行业厂商格局的入门参考，但摘要未提供具体分析。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Mon, 30 Nov 2026 11:00:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/the-worlds-top-game-makers-revealed-in-our-top-50-global-and-top-30-regional-guides/</guid>
   </item>
   </channel>
 </rss>
