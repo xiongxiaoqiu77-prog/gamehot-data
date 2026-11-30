@@ -1,6 +1,109 @@
 {
-  "updated_at": "2026-12-01T04:04:19",
+  "updated_at": "2026-12-01T05:09:05",
   "articles": [
+    {
+      "id": "da68c3c9cf",
+      "title": "Rockstar 员工谈工会承认投票未通过后的看法",
+      "zh_desc": "报道 Rockstar 员工在工会承认投票未通过后的表态，部分投反对票者不满 IWGB 的声明。属于游戏公司劳工与组织动态，对休闲游戏设计、运营和变现无直接参考价值。",
+      "url": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T16:55:06",
+      "fetched_at": "2026-12-01T05:09:05",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "Rockstar Games 的开放世界动作冒险系列新作，文章提到其在工会投票同周发布。"
+        }
+      ]
+    },
+    {
+      "id": "b0919c489a",
+      "title": "Build a Rocket Boy 据称因 MindsEye 失败起诉 YouTuber 索赔近 2 亿美元",
+      "zh_desc": "报道 Build a Rocket Boy 据称起诉一名英国 YouTuber，索赔近 2 亿美元（1.5 亿英镑），管理层希望借诉讼偿还债权人。属于公司法律与行业动态，对休闲游戏从业者仅有一般行业参考。",
+      "url": "https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T20:53:30",
+      "fetched_at": "2026-12-01T05:09:05",
+      "lang": "en",
+      "games": [
+        {
+          "name": "MindsEye",
+          "desc": "Build a Rocket Boy 开发的游戏，文章围绕其失败及后续诉讼与债务追偿展开。"
+        }
+      ]
+    },
+    {
+      "id": "3c933921ee",
+      "title": "英国游戏媒体品牌 GameCentral 运营 23 年后关闭",
+      "zh_desc": "Metro 关闭旗下游戏版块 GameCentral，结束 23 年运营。属于游戏媒体行业变动，与休闲游戏设计、运营和变现无直接关系。",
+      "url": "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T14:49:40",
+      "fetched_at": "2026-12-01T05:09:05",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "Rockstar 的开放世界动作冒险系列作品，文章提到 GameCentral 最后一期 Games Inbox 聚焦其发售。"
+        }
+      ]
+    },
+    {
+      "id": "acfe0fe362",
+      "title": "Level Up Interactive 与 TechTown 推出叙利亚首个 Game Jam，奖金 1 万美元",
+      "zh_desc": "大马士革 TechTown 联合 Level Up Interactive、Evolite Studio 举办为期四天的 ChamJam，围绕叙利亚主题创作可玩游戏，奖金 1 万美元。属于区域游戏生态活动资讯，对休闲游戏分析参考有限。",
+      "url": "https://www.pocketgamer.biz/level-up-interactive-and-techtown-launch-syrias-first-game-jam-with-10000-in-prizes/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T10:40:00",
+      "fetched_at": "2026-12-01T05:09:05",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Noor",
+          "desc": "Evolite Studio 正在开发的下一款游戏，相关链接提到其获得 30 万美元以加速开发。"
+        }
+      ]
+    },
+    {
+      "id": "83e30604c5",
+      "title": "通过区域报告了解全球顶尖游戏产业中心的关键洞察",
+      "zh_desc": "PocketGamer.biz 与 Xsolla 发布多份区域游戏产业中心报告，覆盖全球主要游戏枢纽。属于行业数据与报告推广，可作为市场背景参考，但并非休闲游戏深度分析。",
+      "url": "https://www.pocketgamer.biz/get-key-insights-on-the-worlds-top-games-industry-hubs-with-our-region-reports/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T10:00:00",
+      "fetched_at": "2026-12-01T05:09:05",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "917535348d",
+      "title": "Pocket Gamer Awards 2027 将在伦敦现场揭晓获奖者",
+      "zh_desc": "第 13 届 Pocket Gamer Awards 2027 已开放公众投票，颁奖典礼将于 1 月 19 日在伦敦 Barbican Cinema 1 举行。属于手游行业奖项活动宣传，对休闲游戏从业者了解行业曝光机会有一定参考。",
+      "url": "https://www.pocketgamer.biz/6438542/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T09:30:00",
+      "fetched_at": "2026-12-01T05:09:05",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Heart and Harmony",
+          "desc": "一款吟游诗人神秘 RPG，相关链接称其赢得 PGC Montreal 2026 的 Big Indie Pitch。"
+        }
+      ]
+    },
     {
       "id": "a8c7686a71",
       "title": "腾讯旗下 Yager 在十余年动荡项目后申请破产",
