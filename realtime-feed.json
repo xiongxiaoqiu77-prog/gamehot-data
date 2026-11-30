@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-11-30T06:48:41",
+  "updated_at": "2026-11-30T21:28:40",
   "articles": [
+    {
+      "id": "7201a383ed",
+      "title": "中国的捉宠游戏攻势",
+      "zh_desc": "Naavik 拆解腾讯《Roco Kingdom: World》在多端上线后的表现，并回溯其 2010 年页游原作累计约 3 亿注册用户的 IP 基础。文章关注这款 AAA 级免费开放世界捉宠 RPG 的差异化定位与研发承诺，对关注中国手游市场竞争格局与 IP 长线运营的从业者有参考价值。",
+      "url": "https://naavik.co/weekly-digest/chinas-creature-collector-push/",
+      "source": "Naavik",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-11-29T10:49:59",
+      "fetched_at": "2026-11-30T21:28:40",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Roco Kingdom: World",
+          "desc": "腾讯推出的开放世界捉宠 RPG，登陆 PC、Android、iOS 和 HarmonyOS，承诺不做捉宠抽卡、不出售宠物或属性加成，400 多只宠物均可免费捕捉。"
+        },
+        {
+          "name": "Aniimo",
+          "desc": "Pawprint Studio 的捉宠游戏，与《Roco Kingdom: World》一同被文章作为中国 F2P 捉宠新浪潮的代表提及。"
+        },
+        {
+          "name": "Honkai: Nexus Anima",
+          "desc": "miHoYo 正在开发中的捉宠游戏，被文章列为即将推出的中国大型捉宠新作之一。"
+        },
+        {
+          "name": "Palworld",
+          "desc": "海外捉宠游戏代表之一，文章称其在 7 月 1.0 更新前已有 4000 万玩家。"
+        },
+        {
+          "name": "SEER",
+          "desc": "2010 年代早期中国浏览器捉宠游戏，被视为中国捉宠游戏基础的一部分。"
+        },
+        {
+          "name": "Roco Kingdom",
+          "desc": "2010 年代早期中国浏览器捉宠游戏，为后来《Roco Kingdom: World》等作品奠定用户基础。"
+        },
+        {
+          "name": "Pokémon GO",
+          "desc": "宝可梦系列衍生的海外捉宠游戏，被文章作为 premium 系列衍生捉宠游戏提及。"
+        },
+        {
+          "name": "Pokémon TCG Pocket",
+          "desc": "宝可梦系列衍生的海外捉宠/卡牌游戏，被文章作为 premium 系列衍生作品提及。"
+        },
+        {
+          "name": "Temtem",
+          "desc": "西班牙工作室 Crema 的 premium 捉宠 MMO，曾尝试持续内容更新，但于 2024 年停止新内容开发。"
+        }
+      ]
+    },
+    {
+      "id": "ace6718cc6",
+      "title": "分析机构估算《GTA6》首周销量约 5300 万份；《影之刃零》新增战斗辅助与视角调节｜游戏早参",
+      "zh_desc": "游戏行业早间简讯，包含分析机构对《GTA6》首周销量的估算，以及《影之刃零》新增战斗辅助与视角调节选项等信息。属于一般性行业动态，可快速了解头部产品市场预期与主机动作游戏的可访问性设计动向，但与休闲消除品类关联较弱。",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hU2V4bFRldnFQN2xtaUxvMU9ERkxNc2owNnZjS0c0U3MzcDhoU0NMbmt1c3ZYMEpJWXpSQzlISENPZzhld1RCdHQ4NTJsd0xLdHotRzlONTBNcmVmVkdqR3VNWnJRQQ?oc=5",
+      "source": "Google News",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-29T22:30:08",
+      "fetched_at": "2026-11-30T21:28:40",
+      "lang": "zh",
+      "games": [
+        {
+          "name": "GTA6",
+          "desc": "标题提及的分析机构估算首周销量约 5300 万份的游戏。"
+        },
+        {
+          "name": "影之刃零",
+          "desc": "标题提及新增战斗辅助与视角调节功能的游戏。"
+        }
+      ]
+    },
     {
       "id": "a888788eaf",
       "title": "Unreal 放弃 Blueprints，以及为什么游戏行业需要 D2C 估算 | Week in Mobile Games 播客",
