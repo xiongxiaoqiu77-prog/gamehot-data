@@ -1,6 +1,120 @@
 {
-  "updated_at": "2026-12-01T02:59:25",
+  "updated_at": "2026-12-01T04:04:19",
   "articles": [
+    {
+      "id": "a8c7686a71",
+      "title": "腾讯旗下 Yager 在十余年动荡项目后申请破产",
+      "zh_desc": "腾讯控股的德国工作室 Yager 在经历十余年项目波动后向德国当局申请破产，尽管仍有项目在研。对从业者而言，这是观察大厂海外工作室治理、项目风险与欧洲游戏人才流动的案例。",
+      "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T19:15:00",
+      "fetched_at": "2026-12-01T04:04:19",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Spec Ops: The Line",
+          "desc": "Yager开发、2012年由2K发行的射击游戏。"
+        },
+        {
+          "name": "Dune: Awakening",
+          "desc": "Yager自2022年起共同开发并维护的游戏。"
+        },
+        {
+          "name": "Dead Island 2",
+          "desc": "Yager曾多年担任开发主导、后因创意分歧被移出、最终由Dambuster于2023年发行的游戏。"
+        },
+        {
+          "name": "Hyenas",
+          "desc": "Sega与Creative Assembly旗下、2023年被取消且据称预算巨大的游戏。"
+        },
+        {
+          "name": "Exoborne",
+          "desc": "Yager与Sharkmob共同开发、尚未发售的Level Infinite射击游戏。"
+        }
+      ]
+    },
+    {
+      "id": "cc94797e63",
+      "title": "GTA 6 发售首周占美国 PS5 和全球 Xbox Series 总游玩时长超 40%",
+      "zh_desc": "GTA 6 发售首周在美国 PS5 与全球 Xbox Series 总游玩时长中占比超过 40%，显示头部大作对平台时长的虹吸效应。对手游和休闲品类从业者而言，可作为观察用户时间竞争与档期风险的参照。",
+      "url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T18:35:30",
+      "fetched_at": "2026-12-01T04:04:19",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "Rockstar开放世界大作，发售首周占美国PS5和全球Xbox Series总游玩时长40%以上。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "在GTA 6发售首周两大平台游玩时长榜均排名第二的多人游戏。"
+        },
+        {
+          "name": "Call of Duty",
+          "desc": "在GTA 6发售首周美国PS5榜排名第三、Xbox Series榜排名第四的射击游戏。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "在GTA 6发售首周美国PS5榜排名第四、Xbox Series榜排名第三的平台/游戏。"
+        },
+        {
+          "name": "GTA 5",
+          "desc": "在GTA 6发售首周两大平台游玩时长榜均排名第五的游戏。"
+        },
+        {
+          "name": "GTA 5 Enhanced",
+          "desc": "GTA 5的增强版，在GTA 6尚未登陆PC时于美国Steam周活榜从第41升至第15。"
+        },
+        {
+          "name": "Counter-Strike 2",
+          "desc": "GTA 6缺席PC时美国Steam周活榜排名第一的射击游戏。"
+        },
+        {
+          "name": "Deadlock",
+          "desc": "美国Steam周活榜排名第二的游戏。"
+        },
+        {
+          "name": "Slay the Spire 2",
+          "desc": "美国Steam周活榜排名第三的游戏。"
+        }
+      ]
+    },
+    {
+      "id": "8e73ea495b",
+      "title": "Mark Darrah：EA 收购 BioWare 是为打造「World of Warcraft 杀手」，Mass Effect 与 Dragon Age 团队只是附赠",
+      "zh_desc": "前 BioWare 制作人 Mark Darrah 称 EA 收购 BioWare 主要目的是打造「World of Warcraft 杀手」，Mass Effect 和 Dragon Age 团队只是附带收获。该文提供大型游戏公司并购史视角，但与休闲手游设计关联较弱。",
+      "url": "https://gameworldobserver.com/2026/11/30/mark-darrah-ea-acquired-bioware-for-the-sake-of-a-world-of-warcraft-killer-with-the-mass-effect-and-dragon-age-teams-coming-along-as-a-bonus",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-30T12:02:26",
+      "fetched_at": "2026-12-01T04:04:19",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Star Wars: The Old Republic",
+          "desc": "BioWare Austin开发的MMO，EA曾希望其成为能复制《魔兽世界》成功的产品。"
+        },
+        {
+          "name": "World of Warcraft",
+          "desc": "当时著名的MMO，EA收购BioWare时想打造能与其匹敌的“魔兽世界杀手”。"
+        },
+        {
+          "name": "Dragon Age",
+          "desc": "BioWare著名的单人RPG，随BioWare被EA收购而被视为附带资产。"
+        },
+        {
+          "name": "Mass Effect",
+          "desc": "BioWare著名的单人RPG，随BioWare被EA收购而被视为附带资产。"
+        }
+      ]
+    },
     {
       "id": "9868c688bc",
       "title": "Rayman Legends Retold 将为未来 Rayman 项目奠定新基础",
