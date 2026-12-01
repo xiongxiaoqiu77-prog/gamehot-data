@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-02T00:08:59",
+  "updated_at": "2026-12-02T01:14:53",
   "articles": [
+    {
+      "id": "9118aed7e7",
+      "title": "Bath City 足球队以 600 万英镑被收购后更名为“Mobile Games FC”",
+      "zh_desc": "由前 Rovio 高管 Andrew Stalbow 领衔的移动游戏投资人团队收购 Bath City 足球俱乐部，并将其更名为 Mobile Games FC。属于移动游戏资本与品牌跨界趣闻，对休闲游戏从业者有行业关注价值但无直接设计启示。",
+      "url": "https://mobilegamer.biz/bath-citys-football-team-is-now-mobile-games-fc-after-6m-takeover/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T12:01:31",
+      "fetched_at": "2026-12-02T01:14:53",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Best Fiends",
+          "desc": "一款由 Seriously 开发的移动游戏，文中称 Seriously 为 Best Fiends 的开发商。"
+        }
+      ]
+    },
     {
       "id": "f8b0dc2e0e",
       "title": "Niko Partners：预计2026年亚洲与MENA玩家支出增长4.5%至928亿美元",
