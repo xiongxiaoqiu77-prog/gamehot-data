@@ -1,6 +1,107 @@
 {
-  "updated_at": "2026-12-01T20:51:01",
+  "updated_at": "2026-12-02T00:08:59",
   "articles": [
+    {
+      "id": "f8b0dc2e0e",
+      "title": "Niko Partners：预计2026年亚洲与MENA玩家支出增长4.5%至928亿美元",
+      "zh_desc": "报告预测亚洲与MENA游戏市场2026年玩家支出达928亿美元，同比增长4.5%，玩家数达17.6亿。为出海和休闲手游从业者提供区域市场增长参考。",
+      "url": "https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending-forecast-to-grow-45-to-928bn-in-2026",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-01T15:12:30",
+      "fetched_at": "2026-12-02T00:08:59",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "开放世界动作冒险游戏，是《GTA》系列新作，文章称其PC/主机上线将推动玩家支出增长。"
+        }
+      ]
+    },
+    {
+      "id": "f600639ca9",
+      "title": "Voodoo和Hungry Studio推出自有广告产品",
+      "zh_desc": "Voodoo与Hungry Studio效仿Miniclip，面向更广泛业务推出广告技术产品。反映休闲手游发行商将广告能力产品化，对变现策略有参考。",
+      "url": "https://mobilegamer.biz/voodoo-and-hungry-studio-have-launched-their-own-ad-products/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-01T10:38:40",
+      "fetched_at": "2026-12-02T00:08:59",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Block Blast",
+          "desc": "休闲益智方块消除手游，为Hungry Studio旗舰产品，文章称其2025年12月达7000万DAU和3亿MAU。"
+        }
+      ]
+    },
+    {
+      "id": "9ce6fb4de9",
+      "title": "Helix在Voodoo运营三年后向手游发行商开放广告网络",
+      "zh_desc": "Voodoo旗下Helix作为独立实体向所有手游发行商开放，实施统一规则并隔离Voodoo工作室数据。对休闲手游广告变现与中介选择有参考。",
+      "url": "https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-01T15:55:00",
+      "fetched_at": "2026-12-02T00:08:59",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "f926dc543b",
+      "title": "为什么在TikTok上更响亮的广告并不总能胜出",
+      "zh_desc": "AdQuantum创意负责人分析TikTok广告中“越响越好”的误区。对休闲手游买量与广告创意优化有参考，但非游戏设计拆解。",
+      "url": "https://www.pocketgamer.biz/why-louder-ads-dont-always-win-on-tiktok-6154878/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-01T15:50:00",
+      "fetched_at": "2026-12-02T00:08:59",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "76ccc9ec64",
+      "title": "The Sandbox Studio作为AI原生多人游戏创作平台上线",
+      "zh_desc": "Animoca Brands推出AI原生多人游戏创作平台，帮助创作者解决多人基础设施、变现、资产管理和分发等发布难题，并支持手游开发。对关注AI与UGC休闲游戏开发的从业者有参考。",
+      "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T15:00:00",
+      "fetched_at": "2026-12-02T00:08:59",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "e030cf3718",
+      "title": "当快速转化给广告算法错误信号时",
+      "zh_desc": "文章通过快速小额付费与延迟大额付费玩家对比，说明广告算法若过度依赖早期转化会误判高质量用户。对休闲手游用户获取、ROAS与LTV优化有参考。",
+      "url": "https://www.pocketgamer.biz/when-fast-conversions-give-ad-algorithms-the-wrong-signals/",
+      "source": "Pocket Gamer Biz",
+      "category": "深度拆解",
+      "score": 8,
+      "published_at": "2026-12-01T14:00:00",
+      "fetched_at": "2026-12-02T00:08:59",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "13186d88aa",
+      "title": "Google Play与Unity合作通过GameUp Academy培训500名非洲游戏开发者",
+      "zh_desc": "免费五个月项目在尼日利亚、肯尼亚和南非提供Unity开发技能、导师辅导和认证。对关注新兴市场手游人才生态的从业者有参考。",
+      "url": "https://www.pocketgamer.biz/google-play-and-unity-partner-to-train-500-african-game-developers-via-gameup-academy/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T12:00:00",
+      "fetched_at": "2026-12-02T00:08:59",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "6ff97e38a1",
       "title": "Huuuge Games 广告收入与玩家支出下滑，但 D2C 收入创历史新高",
