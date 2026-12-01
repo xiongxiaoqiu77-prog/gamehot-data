@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-02T01:14:53",
+  "updated_at": "2026-12-02T02:54:21",
   "articles": [
+    {
+      "id": "d669286ff6",
+      "title": "Apps Business Summit 加入 PG Connects London",
+      "zh_desc": "Apps Business Summit 将并入 2027 年 1 月 18-19 日举行的 PG Connects London，活动预计汇聚约 3000 名参会者和 290 位演讲者。该资讯适合了解移动应用/游戏行业会议与商务拓展机会，但不涉及玩法或变现拆解。",
+      "url": "https://www.pocketgamer.biz/apps-business-summit-joins-pg-connects-london/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T09:30:00",
+      "fetched_at": "2026-12-02T02:54:21",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "9118aed7e7",
       "title": "Bath City 足球队以 600 万英镑被收购后更名为“Mobile Games FC”",
