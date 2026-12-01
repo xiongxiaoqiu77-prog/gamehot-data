@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-01T05:09:05",
+  "updated_at": "2026-12-01T17:44:29",
   "articles": [
+    {
+      "id": "f04d605795",
+      "title": "Gears of War 本应成为微软的 Helldivers",
+      "zh_desc": "文章分析 Gears of War: E-Day 为何试图追赶 Helldivers 2 却未能成功，指出 Horde Siege 具备撤离冒险的形态，但缺少沙盒式体验。对从业者而言，可作为跨品类玩法结构对照与设计取舍参考。",
+      "url": "https://www.deconstructoroffun.com/blog/gears-of-war-microsofts-helldivers",
+      "source": "Deconstructor of Fun",
+      "category": "深度拆解",
+      "score": 6,
+      "published_at": "2026-12-01T07:30:46",
+      "fetched_at": "2026-12-01T17:44:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Gears of War",
+          "desc": "微软第三人称掩体射击系列，文章批评其IP价值下滑并讨论其未能转型为类似《Helldivers》的合作撤离冒险服务型游戏。"
+        },
+        {
+          "name": "Gears of War: E-Day",
+          "desc": "《Gears of War》前传新作，文章称其试图追赶《Helldivers 2》但Steam表现明显落后。"
+        },
+        {
+          "name": "Gears 5",
+          "desc": "《Gears of War》主线作品，文中作为系列长期空档和销量不佳的参照。"
+        },
+        {
+          "name": "Helldivers 2",
+          "desc": "合作撤离射击服务型游戏，文章将其作为微软希望《Gears of War》达成的成功标杆。"
+        },
+        {
+          "name": "Helldivers",
+          "desc": "文章标题与正文提及的系列/作品名，作为《Gears of War》应对标的合作PvE撤离冒险方向。"
+        },
+        {
+          "name": "Escape from Tarkov",
+          "desc": "硬核撤离射击游戏，文中以“Tarkov-style extraction”对比《Gears of War: E-Day》的关卡结构。"
+        }
+      ]
+    },
     {
       "id": "da68c3c9cf",
       "title": "Rockstar 员工谈工会承认投票未通过后的看法",
