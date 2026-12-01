@@ -1,6 +1,136 @@
 {
-  "updated_at": "2026-12-02T03:26:53",
+  "updated_at": "2026-12-02T04:00:14",
   "articles": [
+    {
+      "id": "f69647e2ee",
+      "title": "《Grand Theft Auto VI》原声带登顶 Billboard Top 100，创游戏行业先例",
+      "zh_desc": "报道《Grand Theft Auto VI》原声带登顶 Billboard Top 100，成为首张达成该成绩的游戏专辑。它体现顶级游戏 IP 的音乐商业化与跨界营销能力，但对三消/消除类手游的直接设计运营参考有限。",
+      "url": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T18:31:00",
+      "fetched_at": "2026-12-02T04:00:14",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "Rockstar Games 的系列新作，其原声带《Grand Theft Auto VI: The Album》成为首个登顶 Billboard 200 的游戏原声带。"
+        },
+        {
+          "name": "Clair Obscur: Expedition 33",
+          "desc": "一款其原声带曾进入 Billboard Top 50 的游戏，文中列为少数达到该成绩的游戏专辑之一。"
+        },
+        {
+          "name": "BTS World",
+          "desc": "一款其原声带曾进入 Billboard Top 50 的游戏，文中列为少数达到该成绩的游戏专辑之一。"
+        },
+        {
+          "name": "Halo 4",
+          "desc": "一款其原声带曾进入 Billboard Top 50 的游戏，文中列为少数达到该成绩的游戏专辑之一。"
+        }
+      ]
+    },
+    {
+      "id": "da2aa342f2",
+      "title": "报道称《Star Wars Eclipse》团队受 Quantic Dream 重组影响",
+      "zh_desc": "报道 Quantic Dream 重组波及《Star Wars Eclipse》项目员工，反映大型叙事游戏公司的成本与项目调整。对休闲手游团队的组织风险与项目管理有间接参考，直接相关性低。",
+      "url": "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T12:25:30",
+      "fetched_at": "2026-12-02T04:00:14",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Star Wars Eclipse",
+          "desc": "Quantic Dream 开发的《星球大战》动作冒险游戏，采用分支叙事，报道称其团队受重组影响。"
+        },
+        {
+          "name": "Spellcasters Chronicles",
+          "desc": "Quantic Dream 推出的免费游玩 MOBA，上线三个月后停服并引发工作室重组。"
+        },
+        {
+          "name": "Gang of Dragon",
+          "desc": "Nagoshi Studio 开发的一款游戏，文中作为该工作室因 NetEase 撤资而关闭的背景被提及。"
+        }
+      ]
+    },
+    {
+      "id": "02a710757c",
+      "title": "Fenris Creations 裁减雷克雅未克团队，并计划在伦敦裁员",
+      "zh_desc": "《Eve Online》开发商 Fenris Creations 在雷克雅未克裁员，并计划在伦敦采取类似措施以恢复可持续经营。属于公司经营动态，对休闲品类设计运营无直接价值，仅反映行业景气。",
+      "url": "https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T10:48:00",
+      "fetched_at": "2026-12-02T04:00:14",
+      "lang": "en",
+      "games": [
+        {
+          "name": "EVE Online",
+          "desc": "Fenris Creations 自 2003 年运营的科幻 MMO，将继续更新。"
+        },
+        {
+          "name": "EVE Frontier",
+          "desc": "EVE 系列游戏，计划进入公开测试后正式上线。"
+        },
+        {
+          "name": "EVE Vanguard",
+          "desc": "EVE 系列游戏，计划进入 Steam 抢先体验。"
+        }
+      ]
+    },
+    {
+      "id": "955d11d14f",
+      "title": "法国独立工作室 Runes Studio 完成 200 万欧元融资，将共同投资游戏项目",
+      "zh_desc": "法国独立工作室 Runes Studio 获 200 万欧元融资，将共同投资并持有项目权益，计划到 2031 年每年发行一款游戏。对关注独立游戏投融资与发行合作的手游从业者有一般参考，但与休闲消除玩法关联弱。",
+      "url": "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T10:00:50",
+      "fetched_at": "2026-12-02T04:00:14",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Wardens of Avalon",
+          "desc": "Runes Studio 的沙盒游戏首作，将由 Dotemu 旗下 The Arcade Crew 发行。"
+        },
+        {
+          "name": "Endless Space",
+          "desc": "Amplitude Studios 的科幻策略游戏，文中作为该开发商身份被提及。"
+        }
+      ]
+    },
+    {
+      "id": "0e594ed9a0",
+      "title": "Fenris Creations 裁撤雷克雅未克团队，并提议伦敦裁员",
+      "zh_desc": "Fenris Creations 裁撤雷克雅未克团队并提议伦敦裁员，伦敦方案仍处咨询阶段。与第 3 条为同一事件，属于公司裁员动态，对休闲游戏从业者仅有行业环境参考。",
+      "url": "https://www.pocketgamer.biz/fenris-creations-cuts-reykjavk-team-and-proposes-london-layoffs/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T13:15:00",
+      "fetched_at": "2026-12-02T04:00:14",
+      "lang": "en",
+      "games": [
+        {
+          "name": "EVE Online",
+          "desc": "Fenris Creations 的长线科幻 MMO，2027 年计划继续更新并推出 Conquests。"
+        },
+        {
+          "name": "EVE Frontier",
+          "desc": "EVE 系列游戏，计划先进入公开测试再正式上线。"
+        },
+        {
+          "name": "EVE Vanguard",
+          "desc": "EVE 系列游戏，计划进入 Steam 抢先体验。"
+        }
+      ]
+    },
     {
       "id": "391657ee2f",
       "title": "Valve 取消 Steam Next Fest，并承诺在 AI 游戏泛滥后改进提交流程",
