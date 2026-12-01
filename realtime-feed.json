@@ -1,6 +1,88 @@
 {
-  "updated_at": "2026-12-02T02:54:21",
+  "updated_at": "2026-12-02T03:26:53",
   "articles": [
+    {
+      "id": "391657ee2f",
+      "title": "Valve 取消 Steam Next Fest，并承诺在 AI 游戏泛滥后改进提交流程",
+      "zh_desc": "Valve 因 Steam 游戏数量暴增、审核与上架流程承压，取消下一届 Steam Next Fest，并计划改进提交机制。该动态反映平台生态与独立游戏曝光环境变化，但与三消/休闲手游设计运营的直接关联有限。",
+      "url": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T16:01:14",
+      "fetched_at": "2026-12-02T03:26:53",
+      "lang": "en",
+      "games": [
+        {
+          "name": "League of Legends",
+          "desc": "多人在线战术竞技（MOBA）游戏，文中以“Riot unveils New Dawn”相关新闻提及。"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "开放世界动作冒险游戏，在页面底部“More News”中提及。"
+        },
+        {
+          "name": "Brazen Blaze",
+          "desc": "MyDearest 的 VR 多人动作游戏，在作者简介中作为其参与制作的作品提及。"
+        }
+      ]
+    },
+    {
+      "id": "77e343a2f0",
+      "title": "业界回应 Valve 取消 Steam Next Fest：“他们砍掉了其他人的腿，而不是解决真正问题”",
+      "zh_desc": "文章汇总业界对 Valve 取消 Steam Next Fest 的批评与讨论，焦点在 Steam 曝光机制和独立游戏发现难题。属于平台生态行业资讯，与休闲手游的直接设计运营关联较弱。",
+      "url": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T17:53:20",
+      "fetched_at": "2026-12-02T03:26:53",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Descenders",
+          "desc": "极限下坡山地自行车游戏，文中作为 No More Robots 旗下作品提及。"
+        },
+        {
+          "name": "Another Door",
+          "desc": "No More Robots 即将推出的新作，文中仅提及其名称与发行商。"
+        },
+        {
+          "name": "Dumpster Gang",
+          "desc": "Curve 发行的游戏，在十月 Next Fest 约 8,000 款游戏中进入前 20，文中未说明类型。"
+        },
+        {
+          "name": "Wyldheart",
+          "desc": "Curve 发行的游戏，在十月 Next Fest 约 8,000 款游戏中进入前 20，文中未说明类型。"
+        }
+      ]
+    },
+    {
+      "id": "3726d075b3",
+      "title": "Valve 取消 2027 年 2 月 Steam Next Fest，以应对审核与入驻流程延迟",
+      "zh_desc": "Valve 因游戏及相关内容大幅增加导致提交审核延迟，取消 2027 年 2 月 Steam Next Fest。该资讯反映平台运营压力，对关注独立游戏与 PC 发行环境的从业者有参考，但与休闲手游核心业务关联一般。",
+      "url": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T09:20:40",
+      "fetched_at": "2026-12-02T03:26:53",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "1bfbbbbf61",
+      "title": "Valve 取消 2 月 Steam Next Fest",
+      "zh_desc": "Valve 因大量新游戏涌入导致审核与上架问题，取消原定 2027 年 2 月 22 日至 3 月 1 日举行的 Steam Next Fest。该资讯对了解 PC 独立游戏曝光环境有参考，但与休闲手游核心业务关联一般。",
+      "url": "https://gameworldobserver.com/2026/12/01/valve-has-canceled-the-february-steam-next-fest",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T13:53:05",
+      "fetched_at": "2026-12-02T03:26:53",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "d669286ff6",
       "title": "Apps Business Summit 加入 PG Connects London",
