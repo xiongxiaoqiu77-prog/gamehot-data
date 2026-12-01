@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-02T04:32:41",
+  "updated_at": "2026-12-02T05:05:11",
   "articles": [
+    {
+      "id": "2fdf70bc26",
+      "title": "Blizzard 成立专门团队管理老游戏",
+      "zh_desc": "Blizzard 成立专门团队管理旗下老旧游戏，显示其开始系统化维护历史产品与 IP。该团队的具体职责和运营方式仍有待披露，对休闲手游从业者直接参考有限，但可观察大厂老产品长线维护思路。",
+      "url": "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T20:15:00",
+      "fetched_at": "2026-12-02T05:05:11",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Warcraft",
+          "desc": "暴雪基础性的奇幻游戏系列，文章将其列为需要专门团队维护的 legacy 游戏之一。"
+        },
+        {
+          "name": "StarCraft",
+          "desc": "暴雪经典科幻即时战略游戏，文章将其列为 legacy 游戏之一。"
+        },
+        {
+          "name": "Diablo",
+          "desc": "暴雪经典动作角色扮演游戏系列，文章将其列为 legacy 游戏之一。"
+        },
+        {
+          "name": "Heroes of the Storm",
+          "desc": "暴雪多人在线竞技游戏，文章提到其回归可玩并被纳入 legacy 游戏维护范围。"
+        },
+        {
+          "name": "World of Warcraft",
+          "desc": "暴雪长期运营的大型多人在线角色扮演游戏，文章通过前执行制作人身份提及。"
+        },
+        {
+          "name": "World of Warcraft: Forever",
+          "desc": "《魔兽世界》的平行宇宙版本，文章称其作为老牌 MMORPG 的新演绎取得巨大成功。"
+        }
+      ]
+    },
     {
       "id": "1c1f062ad5",
       "title": "Playstack 的 Harvey Elliott 将在 PGC London 演讲",
