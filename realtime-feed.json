@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-01T17:44:29",
+  "updated_at": "2026-12-01T20:51:01",
   "articles": [
+    {
+      "id": "6ff97e38a1",
+      "title": "Huuuge Games 广告收入与玩家支出下滑，但 D2C 收入创历史新高",
+      "zh_desc": "Huuuge Games 2026 年第三季度营收 5180 万美元，同比下降 7%；毛利润 4220 万美元，调整后 EBITDA 2210 万美元。广告收入与玩家支出下滑，但 D2C 收入创历史新高，可作为移动游戏变现结构变化的参考。",
+      "url": "https://www.pocketgamer.biz/ad-revenue-and-player-spending-decline-at-huuuge-games-but-d2c-reaches-record-high/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-11-30T17:29:00",
+      "fetched_at": "2026-12-01T20:51:01",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "7490fd6628",
+      "title": "社交游戏增长正从获客转向用户参与",
+      "zh_desc": "文章指出社交游戏增长策略正从买量获客转向用户参与和留存。对休闲游戏而言，这意味着 LiveOps、社群和长期 engagement 的重要性上升，但摘要未提供具体数据或案例。",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbmp5YkYwaUZNSzlDd1JRWUlLazlSNTI4bHVWUjc3VUZ4VXp5Z1BFcHVnNlRfUlhlQ0tpdWR0OVB3elJOUVlndGtxWGExRFlPd0VGWDhrMk9GYW1DYjgxd2VkOVNISzAzQ1Z6QkhwSmIxclhwVW81anh6eEdXX1dZSGlxRG5Pdw?oc=5",
+      "source": "Google News",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-01T12:31:54",
+      "fetched_at": "2026-12-01T20:51:01",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "cb4cb04f41",
+      "title": "游戏市场规模、份额与行业报告（至 2034 年）",
+      "zh_desc": "该报告提供全球游戏市场规模、份额与至 2034 年的行业预测。可作为休闲游戏市场背景资料，但摘要未显示对三消/消除品类或具体玩法、变现的深入分析。",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMR1p6RUxFdDMzaTY2ZW9YVlU2SDd1anJKMzlDemUzMWc0Sy1LbWFYR0JTM0ZaVy12b0tiS2Vva3hGREVNZ2JyYTFEbEJPRkIwQXZ1aklDaDFDNkpuT0Zxd2ZraFlPSW9adlFPcQ?oc=5",
+      "source": "Google News",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-11-26T08:00:00",
+      "fetched_at": "2026-12-01T20:51:01",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "f04d605795",
       "title": "Gears of War 本应成为微软的 Helldivers",
