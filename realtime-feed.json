@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-02T04:00:14",
+  "updated_at": "2026-12-02T04:32:41",
   "articles": [
+    {
+      "id": "1c1f062ad5",
+      "title": "Playstack 的 Harvey Elliott 将在 PGC London 演讲",
+      "zh_desc": "发行《Balatro》《Abiotic Factor》的英国发行商 Playstack 首席执行官 Harvey Elliott 将于 1 月出席 PGC London 并演讲，其同时担任 UKIE 主席。属于手游发行与行业活动资讯，可供关注独立爆款发行策略的从业者跟踪。",
+      "url": "https://www.pocketgamer.biz/playstacks-harvey-elliott-to-speak-at-pgc-london/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T15:45:00",
+      "fetched_at": "2026-12-02T04:32:41",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Balatro",
+          "desc": "文章称其为 Playstack 发行的热门作品之一，未展开说明具体类型或特点。"
+        },
+        {
+          "name": "Abiotic Factor",
+          "desc": "文章称其为 Playstack 发行的热门作品之一，未展开说明具体类型或特点。"
+        }
+      ]
+    },
     {
       "id": "f69647e2ee",
       "title": "《Grand Theft Auto VI》原声带登顶 Billboard Top 100，创游戏行业先例",
