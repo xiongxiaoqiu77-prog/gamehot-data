@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-02T11:01:13",
+  "updated_at": "2026-12-02T13:09:54",
   "articles": [
+    {
+      "id": "d5d359211d",
+      "title": "DromEd 与 ShockEd 幕后：打造《Thief》和《System Shock》的工具",
+      "zh_desc": "设计师兼程序员 Marc LeBlanc 回顾 Looking Glass Studios 的 DromEd 与 ShockEd 引擎工具的由来，讲述《Thief》和《System Shock》关卡构建工具的设计取舍。对关注关卡编辑器与工具链如何影响关卡设计质量的从业者有一定参考价值，但与休闲消除品类关联较弱。",
+      "url": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
+      "source": "Game Developer",
+      "category": "泛游戏",
+      "score": 5,
+      "published_at": "2026-12-01T15:08:23",
+      "fetched_at": "2026-12-02T13:09:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Thief",
+          "desc": "Looking Glass 经典潜行/沉浸式模拟游戏系列，本文回顾其 DromEd 编辑器与相关工具。"
+        },
+        {
+          "name": "System Shock",
+          "desc": "Looking Glass 经典科幻第一人称沉浸式模拟游戏系列，本文回顾其 ShockEd 编辑器与相关工具。"
+        },
+        {
+          "name": "Deus Ex",
+          "desc": "经典沉浸式模拟/第一人称角色扮演游戏，文中仅作为该工具史系列此前采访的关联游戏提及。"
+        },
+        {
+          "name": "Ultima Underworld",
+          "desc": "Blue Sky Productions 开发的第一人称地牢探索角色扮演游戏，文中作为 Looking Glass 前身团队的代表作提及。"
+        },
+        {
+          "name": "Underworld 2",
+          "desc": "《Ultima Underworld》续作，文中提到作者修复自动地图高程显示的问题可能随该作发布。"
+        },
+        {
+          "name": "D&D",
+          "desc": "经典桌面角色扮演游戏，文中仅作为 Paul Shawcross 组织的跑团活动提及。"
+        }
+      ]
+    },
     {
       "id": "bb428b25df",
       "title": "报道：Xbox 即将完成 Arkane Lyon 出售交易",
