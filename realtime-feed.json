@@ -1,6 +1,112 @@
 {
-  "updated_at": "2026-12-03T00:04:06",
+  "updated_at": "2026-12-03T00:38:59",
   "articles": [
+    {
+      "id": "46d4a0a26f",
+      "title": "Sensor Tower：Candy Crush Saga 累计内购收入突破 150 亿美元",
+      "zh_desc": "Sensor Tower 估算 King 的这款三消产品生命周期内购收入已超 150 亿美元、累计下载 19.4 亿次，并有望在 2027 年 7 月前突破 20 亿下载。这是消除品类长线变现与用户规模的关键基准数据，可作为研究超长生命周期 LiveOps 与买量策略的参照。",
+      "url": "https://mobilegamer.biz/candy-crush-saga-has-passed-15bn-in-lifetime-iap-revenue-says-sensor-tower/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 8,
+      "published_at": "2026-12-02T16:32:03",
+      "fetched_at": "2026-12-03T00:38:59",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Candy Crush Saga",
+          "desc": "King 旗下的三消益智手游，累计内购收入突破 150 亿美元。"
+        },
+        {
+          "name": "Honor of Kings",
+          "desc": "腾讯的移动端 MOBA 游戏，是少数累计内购收入超过 150 亿美元的游戏之一。"
+        },
+        {
+          "name": "Block Blast",
+          "desc": "方块消除类益智手游，按 MAU 计为超过 Candy Crush Saga 的头部益智游戏。"
+        }
+      ]
+    },
+    {
+      "id": "416401bb94",
+      "title": "2026 年 12 月人事变动盘点：SciPlay、Scopely、Outfit7、Take-Two、Apple 等",
+      "zh_desc": "汇总近期手游行业的高管招聘、晋升与离职信息，涉及 SciPlay、Scopely、Outfit7、Take-Two、Apple 等公司。属于常规人事动态汇编，对具体产品设计与运营决策帮助有限。",
+      "url": "https://www.pocketgamer.biz/december-2026s-movers-and-shakers/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T15:24:00",
+      "fetched_at": "2026-12-03T00:38:59",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Pokémon Go",
+          "desc": "AR 地理定位手游，玩家在现实地图中捕捉和收集宝可梦。"
+        },
+        {
+          "name": "Stumble Guys",
+          "desc": "多人在线淘汰派对游戏，以闯关综艺式玩法为特点。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "大富翁题材的移动端棋盘游戏，强调掷骰、建造和社交互动。"
+        }
+      ]
+    },
+    {
+      "id": "113caefab5",
+      "title": "IO Interactive 的 Sandra Mondahl：007 First Light 证明领导者不必坐镇总部",
+      "zh_desc": "IO Interactive 全球工作室战略高级经理谈跨五个工作室、无总部模式开发 007 First Light 的协作经验与 IP 压力。属于跨国团队管理类访谈，与休闲手游的玩法与变现关联较弱。",
+      "url": "https://www.pocketgamer.biz/how-io-interactive-built-007-first-light-across-five-studios-with-no-hq/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T15:23:00",
+      "fetched_at": "2026-12-03T00:38:59",
+      "lang": "en",
+      "games": [
+        {
+          "name": "007 First Light",
+          "desc": "IO Interactive 开发的詹姆斯·邦德动作冒险游戏，由五个工作室协作完成并在三个月内售出 400 万份。"
+        }
+      ]
+    },
+    {
+      "id": "b0ce37b85d",
+      "title": "Roblox 在 Chrome 上开启浏览器版游戏公开测试",
+      "zh_desc": "Roblox 开始公测无需下载客户端、通过 Chrome 浏览器直接启动游戏的能力，初期覆盖桌面与 Android，后续将支持更多浏览器。对关注 Web 端获客与降低安装门槛的平台型产品有一定参考价值。",
+      "url": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T11:26:00",
+      "fetched_at": "2026-12-03T00:38:59",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容游戏平台，正在 Chrome 上公测浏览器直接进入游戏的功能。"
+        }
+      ]
+    },
+    {
+      "id": "70366eecd3",
+      "title": "Street Fighter: Duel 将于 2027 年 3 月停服",
+      "zh_desc": "Crunchyroll Games 宣布 Street Fighter: Duel 将于 2027 年 3 月 1 日结束服务，运营团队发帖致谢玩家。属于 IP 改编手游生命周期终结的资讯，可作为长线运营收缩的案例参考。",
+      "url": "https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T11:25:00",
+      "fetched_at": "2026-12-03T00:38:59",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Street Fighter: Duel",
+          "desc": "街霸 IP 的移动端卡牌/RPG 游戏，将于 2027 年 3 月停服。"
+        }
+      ]
+    },
     {
       "id": "71ed0a2bf0",
       "title": "Unity Spark——公司的 AI 游戏制作工具——现已进入封闭测试",
