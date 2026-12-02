@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-03T02:16:54",
+  "updated_at": "2026-12-03T03:21:40",
   "articles": [
+    {
+      "id": "21cf7c0a5e",
+      "title": "Xbox 公布多项开发者功能：更快审批、AI 就绪工作流与更便捷的测试分发",
+      "zh_desc": "微软宣布移除游戏提交的初始审批步骤、将零售主机转为开发机、提供免费 PlayFab 服务，并推出面向测试者和评测者的 Playtest 系统。对关注平台发行效率的从业者有参考，但与三消/消除品类直接关系不大。",
+      "url": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T19:00:00",
+      "fetched_at": "2026-12-03T03:21:40",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA 6",
+          "desc": "文章中提及的《GTA 6》是一款游戏，文中称其可借助 AMD FSR 4.1.2/4.1.2 Lite 在 Xbox Series S 上以 1080p 分辨率运行。"
+        }
+      ]
+    },
     {
       "id": "6c4074e758",
       "title": "2026 年谁在买卖和投资游戏（谁没有）",
