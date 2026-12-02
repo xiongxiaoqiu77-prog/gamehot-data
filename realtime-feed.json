@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-03T01:11:56",
+  "updated_at": "2026-12-03T01:44:23",
   "articles": [
+    {
+      "id": "97ccaa7073",
+      "title": "69% 的 Steam 用户会在平台外购买游戏；近半数减少购买全价游戏",
+      "zh_desc": "调查称 69% 的 Steam 用户会在平台外购买游戏，近半数用户比去年更少购买全价游戏。该数据对理解玩家价格敏感度、折扣与跨平台发行有参考，但对三消手游的内购与广告变现只有间接启发。",
+      "url": "https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T15:30:40",
+      "fetched_at": "2026-12-03T01:44:23",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "2ec4b51524",
       "title": "Jagex、Roblox、Square Enix、Starbreeze、Unity 等将在 PGC London 2027 演讲",
