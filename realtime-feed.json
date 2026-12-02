@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-02T05:05:11",
+  "updated_at": "2026-12-02T11:01:13",
   "articles": [
+    {
+      "id": "bb428b25df",
+      "title": "报道：Xbox 即将完成 Arkane Lyon 出售交易",
+      "zh_desc": "报道称交易将允许 Arkane 完成《Marvel's Blade》，并在 Xbox Game Pass 首发。属于主机/PC 游戏公司交易资讯，对三消休闲手游的玩法与运营参考有限。",
+      "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-01T21:13:48",
+      "fetched_at": "2026-12-02T11:01:13",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Dishonored",
+          "desc": "Arkane Lyon 开发的知名游戏作品。"
+        },
+        {
+          "name": "Deathloop",
+          "desc": "Arkane Lyon 开发的游戏作品。"
+        },
+        {
+          "name": "Marvel's Blade",
+          "desc": "Arkane Lyon 正在开发、计划在 Xbox Game Pass 首日上线的游戏。"
+        }
+      ]
+    },
     {
       "id": "2fdf70bc26",
       "title": "Blizzard 成立专门团队管理老游戏",
