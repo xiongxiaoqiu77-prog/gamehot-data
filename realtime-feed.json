@@ -1,6 +1,265 @@
 {
-  "updated_at": "2026-12-03T03:21:40",
+  "updated_at": "2026-12-03T04:26:54",
   "articles": [
+    {
+      "id": "88eb96aefd",
+      "title": "Undead Labs 与 Star Wars: Galactic Racer 发行商 Secret Mode 合作发行 State of Decay 3",
+      "zh_desc": "原 Xbox Game Studios 作品 State of Decay 3 将改由 Secret Mode 发行，并计划于 3 月开启抢先体验。该消息属于发行商变动资讯，与休闲/消除手游关联较弱，对从业者参考价值有限。",
+      "url": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T19:13:27",
+      "fetched_at": "2026-12-03T04:26:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "State of Decay 3",
+          "desc": "开放世界丧尸生存游戏，将由 Secret Mode 发行并于 2027 年 3 月进入 Steam 抢先体验和 Xbox PC Game Preview。"
+        },
+        {
+          "name": "State of Decay",
+          "desc": "State of Decay 系列首作，开放世界生存游戏，发行权已转给 Secret Mode。"
+        },
+        {
+          "name": "State of Decay 2",
+          "desc": "State of Decay 系列续作，开放世界生存游戏，发行权已转给 Secret Mode。"
+        },
+        {
+          "name": "Star Wars: Galactic Racer",
+          "desc": "Secret Mode 发行的星球大战题材竞速游戏，被视为其独立后最大发行作品。"
+        },
+        {
+          "name": "Chained Together",
+          "desc": "Secret Mode 此前较知名的平台/合作攀爬游戏。"
+        }
+      ]
+    },
+    {
+      "id": "82c81eb1a5",
+      "title": "MindsEye 开发商 Build a Rocket Boy 据报起诉 YouTuber 涉嫌破坏",
+      "zh_desc": "Build a Rocket Boy 据称起诉一名 YouTuber，指控其传播机密信息并破坏游戏。该诉讼属于公司法律动态，与休闲/消除手游设计运营无直接关系。",
+      "url": "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T17:06:52",
+      "fetched_at": "2026-12-03T04:26:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "MindsEye",
+          "desc": "Build a Rocket Boy 开发的 2025 年动作游戏，因口碑争议和泄密诉讼受到关注。"
+        }
+      ]
+    },
+    {
+      "id": "214fed85b8",
+      "title": "Microsoft 最新开发者更新调整 Xbox 成就系统",
+      "zh_desc": "Microsoft 在开发者更新中修改游戏发放成就与 Gamerscore 的方式。该变化涉及成就系统设计，但主要面向 Xbox 生态，对休闲手游的直接参考有限。",
+      "url": "https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-02T19:00:00",
+      "fetched_at": "2026-12-03T04:26:54",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "4edc98ee93",
+      "title": "Drop Duchy 发行商 The Arcade Crew 并入母公司 Dotemu",
+      "zh_desc": "Dotemu 将旗下独立厂牌 The Arcade Crew 并入主品牌，整合独立新作与授权作品，且不涉及裁员。该消息为发行商组织调整，与休闲/消除手游关联较弱。",
+      "url": "https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T16:00:00",
+      "fetched_at": "2026-12-03T04:26:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Abyssus",
+          "desc": "合作式水下射击/roguelite 游戏，由 The Arcade Crew 发行。"
+        },
+        {
+          "name": "Drop Duchy",
+          "desc": "方块放置式 roguelike 解谜游戏，由 The Arcade Crew 发行。"
+        },
+        {
+          "name": "Streets of Rage 4",
+          "desc": "经典横版清关格斗游戏续作，由 Dotemu 参与开发/发行。"
+        },
+        {
+          "name": "Marvel Cosmic Invasion",
+          "desc": "漫威题材横版清关动作游戏，由 Dotemu 开发/发行。"
+        },
+        {
+          "name": "Ninja Gaiden Ragebound",
+          "desc": "忍者龙剑传系列 2D 横版动作游戏，由 Dotemu 开发/发行。"
+        },
+        {
+          "name": "Absolum",
+          "desc": "Dotemu 以自身品牌发行的原创非 IP 横版动作/roguelite 游戏。"
+        },
+        {
+          "name": "Theos: Cities of Myth",
+          "desc": "Dotemu 以自身品牌发行的原创非 IP 新作，具体类型文中未详述。"
+        },
+        {
+          "name": "Chivalware",
+          "desc": "由 Regal Pigeon Games 开发、将转由 Dotemu 发行的新作，具体类型文中未详述。"
+        },
+        {
+          "name": "Bad House",
+          "desc": "Andrew Morrish 开发、将转由 Dotemu 发行的新作，具体类型文中未详述。"
+        },
+        {
+          "name": "Wardens of Avalon",
+          "desc": "Runes Studio 开发、将转由 Dotemu 发行的新作，具体类型文中未详述。"
+        },
+        {
+          "name": "Acornia: Mirror Worlds",
+          "desc": "Splashteam 开发、将转由 Dotemu 发行的新作，具体类型文中未详述。"
+        },
+        {
+          "name": "Ironclad",
+          "desc": "Trash Planet Games 开发、将转由 Dotemu 发行的新作，具体类型文中未详述。"
+        },
+        {
+          "name": "Warhammer Age of Sigmar: Deathmaster",
+          "desc": "Dotemu 即将发行的战锤 Age of Sigmar 题材游戏，具体类型文中未详述。"
+        },
+        {
+          "name": "Dungeons & Dragons: Long Rest Tavern",
+          "desc": "Dotemu 即将发行的龙与地下城题材游戏，具体类型文中未详述。"
+        }
+      ]
+    },
+    {
+      "id": "8093cbb20b",
+      "title": "前 Id Software 员工解释新工作室 Hidden Horses 为何采用员工所有制",
+      "zh_desc": "约 20 名前 Id Software 开发者创立员工所有制工作室 Hidden Horses，并计划通过众筹开发首款游戏。文章聚焦团队文化与所有权模式，对休闲游戏团队管理有间接启发，但非玩法/变现分析。",
+      "url": "https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-far-more-valuable-than-a-ceo-former-id-software-staff-explain-why-their-new-studio-hidden-horses-is-employee-owned",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T15:00:00",
+      "fetched_at": "2026-12-03T04:26:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Doom",
+          "desc": "Id Software 开发的经典第一人称射击游戏系列，文中作为工作室代表作品被提及。"
+        }
+      ]
+    },
+    {
+      "id": "0ba4b04d4b",
+      "title": "Steam Next Fest 取消后，Itch.io 推出新游戏与试玩首秀节",
+      "zh_desc": "Itch.io 在 Steam Next Fest 取消后推出面向新游戏和 Demo 的节日活动。该动态对独立游戏曝光渠道有参考意义，但与休闲/消除手游的发行运营关联有限。",
+      "url": "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T14:30:40",
+      "fetched_at": "2026-12-03T04:26:54",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "57651763d7",
+      "title": "观点：发行商应设立慈善捆绑包，为被裁游戏开发者筹款",
+      "zh_desc": "文章以 Call of Duty 从业经历为引，呼吁发行商通过慈善捆绑包援助被裁开发者。内容属于行业生态与观点讨论，对休闲游戏从业者有人文与行业观察价值，但无直接设计/变现分析。",
+      "url": "https://www.gamesindustry.biz/publishers-should-create-charity-bundles-to-raise-money-for-laid-off-game-developers-opinion",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T14:00:00",
+      "fetched_at": "2026-12-03T04:26:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Call of Duty",
+          "desc": "大型第一人称射击游戏系列，作者以自身参与该系列 21 年经历为背景讨论行业裁员。"
+        },
+        {
+          "name": "Call of Duty: Black Ops 6",
+          "desc": "2024 年发售的 Call of Duty 系列作品，文中作为作者参与过的作品被提及。"
+        }
+      ]
+    },
+    {
+      "id": "ceb64273f6",
+      "title": "Dan Houser 的 Absurd Ventures 与韩国开发商 Smilegate 合作开发另一款 AAA 游戏",
+      "zh_desc": "Absurd Ventures 将基于 Absurdaverse 喜剧 IP，与 Smilegate 开发另一款开放世界 AAA 游戏。该消息为 AAA 合作动态，与休闲/消除手游领域关联较弱。",
+      "url": "https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T14:00:00",
+      "fetched_at": "2026-12-03T04:26:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "A Better Paradise",
+          "desc": "Smilegate 将发行的 AAA 开放世界科幻游戏，改编自 Absurd Ventures 的同名 IP。"
+        },
+        {
+          "name": "Untitled Absurdaverse game",
+          "desc": "Dan Houser 主导的未定名 AAA 开放世界喜剧游戏，基于 Absurdaverse IP。"
+        }
+      ]
+    },
+    {
+      "id": "daa383dfab",
+      "title": "Xbox 据报为 Arkane Studios 找到买家",
+      "zh_desc": "Xbox 在 2026 年 7 月启动咨询期后，据报已为 Arkane Studios 找到买家，属于重组进展。该消息为大型发行商组织动态，对休闲手游从业者参考有限。",
+      "url": "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T11:09:40",
+      "fetched_at": "2026-12-03T04:26:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Marvel's Blade",
+          "desc": "Arkane Lyon 开发的漫威超级英雄动作游戏，若交易完成将继续开发并以 Xbox Game Pass 首发。"
+        }
+      ]
+    },
+    {
+      "id": "06a70abd30",
+      "title": "GameMaker 采用 Godot Engine Project 的 AI 贡献指南以保护引擎稳定性",
+      "zh_desc": "GameMaker 引入 Godot 的 AI 贡献指南，以维护引擎稳定性和可维护性。该动态对使用引擎开发休闲游戏的团队有间接参考，但文章本身不是玩法/数值拆解。",
+      "url": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T08:50:20",
+      "fetched_at": "2026-12-03T04:26:54",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "8d72e4d906",
+      "title": "报道：Arkane Lyon 已找到买家，且不是 Ubisoft",
+      "zh_desc": "据 The Verge 消息，Microsoft 接近完成将 Arkane Lyon 出售给非 Ubisoft 买家的交易，工作室或免于关闭。该消息为发行商重组动态，与休闲/消除手游关联较弱。",
+      "url": "https://gameworldobserver.com/2026/12/02/report-a-buyer-has-been-found-for-arkane-lyon-and-its-not-ubisoft",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T14:47:26",
+      "fetched_at": "2026-12-03T04:26:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Marvel's Blade",
+          "desc": "Arkane Lyon 开发的漫威动作游戏，据报预算超支且计划于 2028 年发售。"
+        }
+      ]
+    },
     {
       "id": "21cf7c0a5e",
       "title": "Xbox 公布多项开发者功能：更快审批、AI 就绪工作流与更便捷的测试分发",
