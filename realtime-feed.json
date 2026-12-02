@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-03T00:38:59",
+  "updated_at": "2026-12-03T01:11:56",
   "articles": [
+    {
+      "id": "2ec4b51524",
+      "title": "Jagex、Roblox、Square Enix、Starbreeze、Unity 等将在 PGC London 2027 演讲",
+      "zh_desc": "Pocket Gamer Connects London 2027 公布首批演讲阵容，涵盖 Jagex、Roblox、Square Enix、Starbreeze、Unity 等公司，并强调线上 networking 与决策者对接。该文是手游行业会议预告，对从业者了解行业活动有价值，但缺少实质设计或运营分析。",
+      "url": "https://www.pocketgamer.biz/jagexrobloxsquare-enixstarbreezeunity-and-more-to-speak-at-pgc-london-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T09:30:00",
+      "fetched_at": "2026-12-03T01:11:56",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "46d4a0a26f",
       "title": "Sensor Tower：Candy Crush Saga 累计内购收入突破 150 亿美元",
