@@ -1,6 +1,245 @@
 {
-  "updated_at": "2026-12-02T13:09:54",
+  "updated_at": "2026-12-03T00:04:06",
   "articles": [
+    {
+      "id": "71ed0a2bf0",
+      "title": "Unity Spark——公司的 AI 游戏制作工具——现已进入封闭测试",
+      "zh_desc": "Unity Spark 的 AI 游戏制作工具进入封闭测试，用户可通过浏览器和提示词生成游戏。它可能影响手游原型与内容生产效率，但目前仍是工具进展新闻，缺少设计/变现拆解。",
+      "url": "https://mobilegamer.biz/unity-spark-the-firms-ai-game-making-tool-is-now-in-closed-beta/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T15:05:56",
+      "fetched_at": "2026-12-03T00:04:06",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "51492ee261",
+      "title": "在移动端悄悄赚取数百万美元的独立游戏",
+      "zh_desc": "AppMagic 数据显示 Among Us、Terraria、Stardew Valley、Balatro、Monument Valley 等独立游戏在移动端收入达数百万美元。对关注手游长线变现和 indie 商业模式的人有参考，但文章偏数据汇总而非深度拆解。",
+      "url": "https://mobilegamer.biz/the-indie-games-quietly-making-millions-on-mobile/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-02T11:54:05",
+      "fetched_at": "2026-12-03T00:04:06",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Among Us",
+          "desc": "Innersloth的免费内购制多人游戏，移动端下载9.31亿次、收入5220万美元，文章称未计入榜单总额。"
+        },
+        {
+          "name": "Terraria",
+          "desc": "Re-Logic的沙盒冒险游戏，移动版由505 Games发行，移动端收入3180万美元、下载2410万次。"
+        },
+        {
+          "name": "Stardew Valley",
+          "desc": "ConcernedApe的独立游戏，移动端收入2630万美元、下载820万次，在统计中排名第二。"
+        },
+        {
+          "name": "Balatro",
+          "desc": "Playstack的独立游戏，下载量约340万但定价较高，移动端收入2220万美元。"
+        },
+        {
+          "name": "Monument Valley",
+          "desc": "Ustwo Games的独立游戏，2014年起上架应用商店，移动端收入1860万美元、下载1110万次。"
+        },
+        {
+          "name": "Slay the Spire",
+          "desc": "移动端收入1250万美元的独立游戏移植作品。"
+        },
+        {
+          "name": "Inside",
+          "desc": "Playdead的独立游戏，移动端收入1030万美元。"
+        },
+        {
+          "name": "Don't Starve: Pocket Edition",
+          "desc": "移动版独立生存游戏，移动端收入760万美元，中国占其收入22%。"
+        },
+        {
+          "name": "Limbo",
+          "desc": "Playdead的独立游戏，移动端收入700万美元，中国占其收入19%。"
+        },
+        {
+          "name": "Dead Cells",
+          "desc": "移动端收入610万美元的独立动作游戏移植作品。"
+        },
+        {
+          "name": "Reigns",
+          "desc": "移动端收入510万美元的独立游戏。"
+        },
+        {
+          "name": "Mini Metro",
+          "desc": "移动端收入500万美元的独立游戏，位列前十之外。"
+        },
+        {
+          "name": "Papers, Please",
+          "desc": "移动端收入496万美元、下载不足90万的独立游戏。"
+        },
+        {
+          "name": "Brotato",
+          "desc": "移动端收入280万美元的独立游戏移植作品。"
+        },
+        {
+          "name": "Northgard",
+          "desc": "移动端收入230万美元的独立游戏移植作品。"
+        },
+        {
+          "name": "Townscaper",
+          "desc": "移动端收入230万美元的独立游戏移植作品。"
+        },
+        {
+          "name": "Vampire Survivors",
+          "desc": "移动端收入230万美元的独立游戏移植作品。"
+        },
+        {
+          "name": "Kingdom Two Crowns",
+          "desc": "移动端收入200万美元的独立游戏移植作品。"
+        },
+        {
+          "name": "Dredge",
+          "desc": "移动端收入190万美元的独立游戏，亦登陆Apple Arcade。"
+        },
+        {
+          "name": "Unpacking",
+          "desc": "移动端收入160万美元的独立游戏移植作品。"
+        },
+        {
+          "name": "Gris",
+          "desc": "移动端收入110万美元的独立游戏移植作品。"
+        },
+        {
+          "name": "Peglin",
+          "desc": "移动端收入110万美元的独立游戏移植作品。"
+        },
+        {
+          "name": "Loop Hero",
+          "desc": "移动端收入92.9万美元的独立游戏移植作品。"
+        }
+      ]
+    },
+    {
+      "id": "ae0ceebff2",
+      "title": "数据摘要：GTA VI 影响下载量，AppLovin 主导应用内广告，Sled Surfers 数据等",
+      "zh_desc": "数据摘要汇总 GTA VI 对下载量的影响、AppLovin 在应用内广告的强势、Sled Surfers 数据，以及“room sort”品类和亚洲/MENA 市场趋势。对休闲/消除类从业者而言，room sort 趋势与广告变现信息较有价值，但深度有限。",
+      "url": "https://mobilegamer.biz/data-digest-gta-vi-dents-downloads-applovin-dominates-in-app-ads-sled-surfers-stats-more/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-02T10:56:55",
+      "fetched_at": "2026-12-03T00:04:06",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA VI",
+          "desc": "Rockstar的开放世界大作，其发售周末导致移动游戏下载量短期下滑。"
+        },
+        {
+          "name": "Whiteout Survival",
+          "desc": "移动游戏，11月其95%应用内广告曝光来自AppLovin。"
+        },
+        {
+          "name": "Block Blast",
+          "desc": "移动游戏，11月65%应用内广告曝光来自AppLovin。"
+        },
+        {
+          "name": "Coin Master",
+          "desc": "移动游戏，11月65%应用内广告曝光来自AppLovin。"
+        },
+        {
+          "name": "Royal Match",
+          "desc": "移动游戏，11月64%应用内广告曝光来自AppLovin。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "移动游戏，75%广告曝光来自Moloco，是广告网络分布中的例外。"
+        },
+        {
+          "name": "Candy Crush Saga",
+          "desc": "移动游戏，广告曝光分布最广，三分之一来自AppLovin、Moloco和Unity之外的网络。"
+        },
+        {
+          "name": "Sled Surfers",
+          "desc": "CrazyLabs的移动游戏，累计下载约4800万次、IAP收入约960万美元，并已出现克隆作品。"
+        }
+      ]
+    },
+    {
+      "id": "3a7b3e3ae9",
+      "title": "Imagine Island 与 Angry Birds 推出首个 IP 联动",
+      "zh_desc": "Magic Potion Games 为 Imagine Island 推出首个娱乐品牌联动，与 Angry Birds 做节日活动至 2027 年 1 月 4 日。这是休闲手游 IP 联动与 LiveOps 的案例新闻，可观察活动包装，但缺少效果数据与机制拆解。",
+      "url": "https://www.pocketgamer.biz/imagine-island-launches-first-ip-crossover-with-angry-birds/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-02T15:30:00",
+      "fetched_at": "2026-12-03T00:04:06",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Imagine Island",
+          "desc": "Magic Potion Games的在线游戏，玩家可建造主题岛屿、完成活动任务并体验故事。"
+        },
+        {
+          "name": "Angry Birds",
+          "desc": "Rovio的经典IP，联动中引入小鸟与绿猪、建设Piggy Island及弹弓玩法。"
+        }
+      ]
+    },
+    {
+      "id": "750f1674f9",
+      "title": "Meta 将应用内购买价值优化窗口延长至 28 天",
+      "zh_desc": "Meta 将应用内购买价值优化窗口从 7 天延长至 28 天，帮助广告主覆盖更长的付费周期。对依赖买量的休闲手游团队有 UA/变现优化参考，但文章本身是平台更新资讯。",
+      "url": "https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-02T15:00:00",
+      "fetched_at": "2026-12-03T00:04:06",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "a36e30e46d",
+      "title": "游戏行业有钱，但不一定是给你的游戏",
+      "zh_desc": "投资人 Kadri Harma 分析游戏行业资金分布：有钱，但不是每个游戏都能拿到。属于融资与投资逻辑的行业观点，对休闲游戏创业团队有一般性启发，缺少具体品类分析。",
+      "url": "https://www.pocketgamer.biz/there-is-money-for-games-just-not-necessarily-for-your-game/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T12:56:00",
+      "fetched_at": "2026-12-03T00:04:06",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Among Us",
+          "desc": "被提及为成功游戏之一，其开发团队正把资金回投游戏开发。"
+        },
+        {
+          "name": "Palworld",
+          "desc": "被提及为成功游戏之一，其开发团队正把资金回投游戏开发。"
+        },
+        {
+          "name": "Content Warning",
+          "desc": "被提及为成功游戏之一，其开发团队正把资金回投游戏开发。"
+        }
+      ]
+    },
+    {
+      "id": "c9d17aa592",
+      "title": "SciPlay 任命 Matt Labbat 为 CEO 兼执行副总裁",
+      "zh_desc": "SciPlay 任命 Matt Labbat 为 CEO 兼执行副总裁，负责运营与增长。SciPlay 属于休闲/社交 casino 领域，此为人事变动，对产品策略的直接信息有限。",
+      "url": "https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-02T11:31:00",
+      "fetched_at": "2026-12-03T00:04:06",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "d5d359211d",
       "title": "DromEd 与 ShockEd 幕后：打造《Thief》和《System Shock》的工具",
