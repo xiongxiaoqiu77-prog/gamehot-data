@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-04T04:11:11",
+  "updated_at": "2026-12-04T04:43:36",
   "articles": [
+    {
+      "id": "5fac252af6",
+      "title": "Activision 收购 Methodical Games，将开发下一款 Halo 游戏",
+      "zh_desc": "报道称 Activision 收购 Methodical Games，并由其主导未来 Halo 新作开发。该消息属于主机/3A 工作室动态，可作为游戏行业公司动态参考，但对三消与休闲手游的直接参考有限。",
+      "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T20:30:00",
+      "fetched_at": "2026-12-04T04:43:36",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Halo",
+          "desc": "Xbox 旗下经典科幻第一人称射击游戏系列，文中称下一款 Halo 游戏将由 Methodical Games 主导开发。"
+        },
+        {
+          "name": "Halo: Campaign Evolved",
+          "desc": "初代《Halo》的重制版，由 Halo Studios 于 2026 年推出。"
+        },
+        {
+          "name": "State of Decay 3",
+          "desc": "Undead Labs 的丧尸生存游戏，文中相关新闻称其将与 Secret Mode 合作发行。"
+        },
+        {
+          "name": "Star Wars: Galactic Racer",
+          "desc": "以星际赛车为题材的游戏，文中仅作为 Secret Mode 的关联发行作品在相关新闻标题中提及。"
+        },
+        {
+          "name": "Brazen Blaze",
+          "desc": "MyDearest 的 VR 游戏，文中仅在作者简介中提及。"
+        }
+      ]
+    },
     {
       "id": "bad3c16cb9",
       "title": "Dino Patti：Playdead 的律师是冷酷的斗牛犬，我有一本记满谎言、夸大和试图迷惑法官的笔记本",
