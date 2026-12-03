@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-04T00:57:20",
+  "updated_at": "2026-12-04T03:05:59",
   "articles": [
+    {
+      "id": "25f802153d",
+      "title": "Ustwo Games 等工作室成为首批使用 Google 新 AI 游戏开发工具的工作室",
+      "zh_desc": "Google 推出名为 Pillowfort 的实验性游戏创作工具，宣称可在数分钟内塑造出可玩的 2D 或 3D 游戏，Ustwo Games 等工作室率先试用。对关注 AI 提效与原型验证的休闲游戏团队具有参考价值。",
+      "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T15:55:13",
+      "fetched_at": "2026-12-04T03:05:59",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Monument Valley",
+          "desc": "由 Ustwo Games 开发的移动端解谜游戏，以视错觉关卡和极简美术风格为特色。"
+        },
+        {
+          "name": "MindsEye",
+          "desc": "由 Build a Rocket Boy 开发的第三人称动作冒险游戏，文中以相关新闻形式提及。"
+        }
+      ]
+    },
     {
       "id": "95b8f4ba68",
       "title": "Xbox 公布新的开发者计划，包括全面改革审核流程",
