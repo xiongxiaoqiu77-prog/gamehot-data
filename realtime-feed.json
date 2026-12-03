@@ -1,6 +1,82 @@
 {
-  "updated_at": "2026-12-04T03:05:59",
+  "updated_at": "2026-12-04T03:38:40",
   "articles": [
+    {
+      "id": "5b0e089042",
+      "title": "Activision QA测试员赢得胜利：工会合同正式批准",
+      "zh_desc": "Activision QA测试员的工会合同获得批准，为期三年，改善薪酬与工作条件，工会希望借此向其他游戏工作室传递信号。该消息属于游戏行业劳动关系动态，与三消/消除手游的玩法、变现和LiveOps无直接关系。",
+      "url": "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T19:30:00",
+      "fetched_at": "2026-12-04T03:38:40",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "884958dbc8",
+      "title": "Exel by Merak开放第四期游戏加速器申请",
+      "zh_desc": "沙特游戏加速器Exel by Merak开放第四期申请，入选初创企业可获得最高15万美元现金投资及15万美元战略实物支持。对关注中东手游创业生态和出海资源的从业者有一定资讯价值，但不涉及休闲游戏设计拆解。",
+      "url": "https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T10:39:00",
+      "fetched_at": "2026-12-04T03:38:40",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "e7e3953f3a",
+      "title": "2026 App Store Awards年度应用揭晓，我们与获奖开发者聊了聊",
+      "zh_desc": "2026年App Store Awards中国大陆地区编辑从19款入围作品中选出五款获奖应用，文章还采访了获奖开发者。内容偏平台年度应用与开发者故事，对休闲游戏机制、数值和变现的拆解价值有限。",
+      "url": "https://sspai.com/post/119984",
+      "source": "少数派",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T14:05:35",
+      "fetched_at": "2026-12-04T03:38:40",
+      "lang": "zh",
+      "games": [
+        {
+          "name": "BALL x PIT",
+          "desc": "用反弹的小球击退敌人，并把从深坑带回的资源用于重建城镇的街机式游戏。"
+        },
+        {
+          "name": "明日方舟：终末地",
+          "desc": "扮演终末地工业管理员，带领干员探索塔卫二、收集资源并搭建自动化产线的探索建造游戏。"
+        },
+        {
+          "name": "Big Walk",
+          "desc": "和朋友在开阔野外一起找路、解谜的多人合作探索游戏。"
+        },
+        {
+          "name": "PowerWash Simulator",
+          "desc": "拿起高压水枪清洗车辆和建筑污垢的模拟清洗游戏。"
+        },
+        {
+          "name": "Cueva de las Manos",
+          "desc": "把手影投到洞穴壁画上、推动画中动物并解开墙面谜题的VR游戏。"
+        },
+        {
+          "name": "Unedo",
+          "desc": "解开西语文字谜题并阅读西语地区文化故事的解谜类游戏。"
+        },
+        {
+          "name": "and Roger",
+          "desc": "以女孩视角经历客厅陌生人事件的叙事游戏。"
+        },
+        {
+          "name": "Consume Me",
+          "desc": "通过安排时间和吃饭等小游戏，讲述高中生面对学业与外貌压力的叙事游戏。"
+        },
+        {
+          "name": "Tiny Bookshop",
+          "desc": "在海边小镇经营二手书店，按当地人阅读喜好进货并向客人推荐书的模拟经营游戏。"
+        }
+      ]
+    },
     {
       "id": "25f802153d",
       "title": "Ustwo Games 等工作室成为首批使用 Google 新 AI 游戏开发工具的工作室",
