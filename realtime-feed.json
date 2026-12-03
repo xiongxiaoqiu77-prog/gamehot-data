@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-04T03:38:40",
+  "updated_at": "2026-12-04T04:11:11",
   "articles": [
+    {
+      "id": "bad3c16cb9",
+      "title": "Dino Patti：Playdead 的律师是冷酷的斗牛犬，我有一本记满谎言、夸大和试图迷惑法官的笔记本",
+      "zh_desc": "Playdead 联合创始人 Dino Patti 在三日庭审后讲述其被联合创始人 Arnt Jensen 提起 IP 诉讼的经历。内容属于游戏公司法律纠纷动态，对了解独立游戏团队版权与创始人对簿公堂有参考价值。",
+      "url": "https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T14:58:20",
+      "fetched_at": "2026-12-04T04:11:11",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Limbo",
+          "desc": "Limbo 是一款黑白剪影风格、以解谜和平台跳跃为核心的游戏。"
+        }
+      ]
+    },
+    {
+      "id": "e3816637fd",
+      "title": "Twitch CEO Dan Clancy 卸任，希望有时间探索其他事业",
+      "zh_desc": "Dan Clancy 在接替联合创始人 Emmett Shear 三年后宣布卸任 Twitch CEO。属于直播平台高层变动资讯，对关注游戏直播生态的从业者有参考意义。",
+      "url": "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T08:46:30",
+      "fetched_at": "2026-12-04T04:11:11",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "18a47d1c2c",
+      "title": "Twitch CEO Dan Clancy 将在近四年后卸任",
+      "zh_desc": "Dan Clancy 宣布将卸任 Twitch CEO，并在继任者到任前继续履职、协助过渡。该消息反映游戏直播平台管理层变动，与休闲消除游戏直接关联有限。",
+      "url": "https://www.pocketgamer.biz/twitch-ceo-dan-clancy-to-step-down-after-nearly-four-years/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T11:10:00",
+      "fetched_at": "2026-12-04T04:11:11",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "5b0e089042",
       "title": "Activision QA测试员赢得胜利：工会合同正式批准",
