@@ -1,6 +1,119 @@
 {
-  "updated_at": "2026-12-04T00:22:56",
+  "updated_at": "2026-12-04T00:57:20",
   "articles": [
+    {
+      "id": "95b8f4ba68",
+      "title": "Xbox 公布新的开发者计划，包括全面改革审核流程",
+      "zh_desc": "文章介绍 Xbox 面向开发者管线的技术与流程调整，重点在审核流程全面改革。对关注平台发行效率与开发者生态的从业者有参考价值，但与休闲手游设计、变现关联较弱。",
+      "url": "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T16:33:29",
+      "fetched_at": "2026-12-04T00:57:20",
+      "lang": "en",
+      "games": [
+        {
+          "name": "State of Decay 3",
+          "desc": "末日丧尸生存管理与动作游戏，文中在 Undead Labs 与 Secret Mode 合作的新闻标题中提及。"
+        },
+        {
+          "name": "Star Wars: Galactic Racer",
+          "desc": "星战题材竞速游戏，文中作为 Secret Mode 发行的作品被提及。"
+        },
+        {
+          "name": "Brazen Blaze",
+          "desc": "MyDearest 的 VR 多人动作游戏，文中在作者简介中提及。"
+        },
+        {
+          "name": "Control",
+          "desc": "Remedy 的超自然动作冒险游戏，文中仅在播客标题残句中出现。"
+        }
+      ]
+    },
+    {
+      "id": "98f3831cdb",
+      "title": "媒体出版商 Future 称旗下游戏品牌处于“转型期”，全年亏损 2.02 亿英镑",
+      "zh_desc": "Future PLC 公布全年亏损并剥离 B2B 业务，将 PC Gamer、GamesRadar+ 等游戏媒体品牌列为转型中。文章反映游戏媒体流量与内容策略变化，适合了解行业流量生态，但非休闲游戏玩法分析。",
+      "url": "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T16:11:20",
+      "fetched_at": "2026-12-04T00:57:20",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA 6",
+          "desc": "Rockstar 的开放世界犯罪动作游戏，文中指出其尚未推出 PC 版。"
+        }
+      ]
+    },
+    {
+      "id": "94311808c0",
+      "title": "游戏行业旧模式正在消亡——工作室集体制提供另一种前进路径",
+      "zh_desc": "文章讨论独立游戏工作室在融资与生存压力下，通过集体制或合作社模式寻找新路径。对理解中小团队组织与商业模式有参考，但不涉及休闲手游机制或变现。",
+      "url": "https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T15:51:40",
+      "fetched_at": "2026-12-04T00:57:20",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Clair Obscur: Expedition 33",
+          "desc": "回合制角色扮演游戏，以实时防御等机制为特点。"
+        },
+        {
+          "name": "Rematch",
+          "desc": "多人竞技足球游戏，强调团队配合与快节奏比赛。"
+        },
+        {
+          "name": "Pacific Drive",
+          "desc": "超自然生存驾驶游戏，围绕改装车辆探索禁区展开。"
+        },
+        {
+          "name": "Planet of Lana",
+          "desc": "手绘风解谜平台冒险游戏，讲述少女与伙伴的旅程。"
+        },
+        {
+          "name": "Destroy All Humans",
+          "desc": "外星人入侵题材的动作冒险游戏，文中作为 Black Forest Games 的代表作提及。"
+        }
+      ]
+    },
+    {
+      "id": "011a0a3ae3",
+      "title": "Miniclip CEO Saad Choudri 确认出席 PGC London",
+      "zh_desc": "Miniclip CEO Saad Choudri 将在 Pocket Gamer Connects London 发表演讲；他任内推动 Miniclip 从移动端扩展到 PC、主机与混合休闲，并主导 SYBO、Easybrain 等收购。对关注休闲与混合休闲厂商战略及并购的从业者有跟踪价值。",
+      "url": "https://www.pocketgamer.biz/miniclip-ceo-saad-choudri-confirmed-for-pgc-london/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-03T13:03:00",
+      "fetched_at": "2026-12-04T00:57:20",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "e0d9e56953",
+      "title": "害怕失去奖金与不信任活动人士——Schreier 揭示 Rockstar Games 员工为何投票反对成立工会",
+      "zh_desc": "Jason Schreier 梳理 Rockstar Games 英国员工拒绝承认工会的原因，包括奖金顾虑与对组织者的不信任。属于游戏行业劳工与公司治理报道，对休闲游戏专业议题关联有限。",
+      "url": "https://gameworldobserver.com/2026/12/03/the-fear-of-losing-bonuses-and-distrust-of-activists-schreier-found-out-why-rockstar-games-voted-against-forming-a-union",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T13:51:54",
+      "fetched_at": "2026-12-04T00:57:20",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA VI",
+          "desc": "Rockstar 的开放世界犯罪动作游戏，文中称其成功发售并影响员工对奖金的预期。"
+        }
+      ]
+    },
     {
       "id": "95cd431750",
       "title": "Sensor Tower：GTA 6 发售 11 天后，PlayStation 上其他游戏玩家数下降 38%，Xbox 下降 25%",
