@@ -5,240 +5,204 @@
     <link>https://gamehot-gray.vercel.app</link>
     <description>游戏行业每日精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:00:40 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:00:38 +0800</lastBuildDate>
   <item>
-    <title>Sensor Tower：Candy Crush Saga 累计内购收入突破 150 亿美元</title>
-    <link>https://mobilegamer.biz/candy-crush-saga-has-passed-15bn-in-lifetime-iap-revenue-says-sensor-tower/</link>
-    <description>Sensor Tower 估算 King 的这款三消产品生命周期内购收入已超 150 亿美元、累计下载 19.4 亿次，并有望在 2027 年 7 月前突破 20 亿下载。这是消除品类长线变现与用户规模的关键基准数据，可作为研究超长生命周期 LiveOps 与买量策略的参照。</description>
-    <category>行业资讯</category>
-    <author>Mobile Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 16:32:03 +0800</pubDate>
-    <guid isPermaLink="true">https://mobilegamer.biz/candy-crush-saga-has-passed-15bn-in-lifetime-iap-revenue-says-sensor-tower/</guid>
-  </item>
-  <item>
-    <title>数据摘要：GTA VI 影响下载量，AppLovin 主导应用内广告，Sled Surfers 数据等</title>
-    <link>https://mobilegamer.biz/data-digest-gta-vi-dents-downloads-applovin-dominates-in-app-ads-sled-surfers-stats-more/</link>
-    <description>数据摘要汇总 GTA VI 对下载量的影响、AppLovin 在应用内广告的强势、Sled Surfers 数据，以及“room sort”品类和亚洲/MENA 市场趋势。对休闲/消除类从业者而言，room sort 趋势与广告变现信息较有价值，但深度有限。</description>
-    <category>行业资讯</category>
-    <author>Mobile Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 10:56:55 +0800</pubDate>
-    <guid isPermaLink="true">https://mobilegamer.biz/data-digest-gta-vi-dents-downloads-applovin-dominates-in-app-ads-sled-surfers-stats-more/</guid>
-  </item>
-  <item>
-    <title>Microsoft 最新开发者更新调整 Xbox 成就系统</title>
-    <link>https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements</link>
-    <description>Microsoft 在开发者更新中修改游戏发放成就与 Gamerscore 的方式。该变化涉及成就系统设计，但主要面向 Xbox 生态，对休闲手游的直接参考有限。</description>
-    <category>行业资讯</category>
-    <author>GamesIndustry.biz</author>
-    <pubDate>Wed, 02 Dec 2026 19:00:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements</guid>
-  </item>
-  <item>
-    <title>在移动端悄悄赚取数百万美元的独立游戏</title>
-    <link>https://mobilegamer.biz/the-indie-games-quietly-making-millions-on-mobile/</link>
-    <description>AppMagic 数据显示 Among Us、Terraria、Stardew Valley、Balatro、Monument Valley 等独立游戏在移动端收入达数百万美元。对关注手游长线变现和 indie 商业模式的人有参考，但文章偏数据汇总而非深度拆解。</description>
-    <category>行业资讯</category>
-    <author>Mobile Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 11:54:05 +0800</pubDate>
-    <guid isPermaLink="true">https://mobilegamer.biz/the-indie-games-quietly-making-millions-on-mobile/</guid>
-  </item>
-  <item>
-    <title>Imagine Island 与 Angry Birds 推出首个 IP 联动</title>
-    <link>https://www.pocketgamer.biz/imagine-island-launches-first-ip-crossover-with-angry-birds/</link>
-    <description>Magic Potion Games 为 Imagine Island 推出首个娱乐品牌联动，与 Angry Birds 做节日活动至 2027 年 1 月 4 日。这是休闲手游 IP 联动与 LiveOps 的案例新闻，可观察活动包装，但缺少效果数据与机制拆解。</description>
+    <title>“最好在开发前就发现”：LEGO Digital Play 的 Vera Zaitceva 如何用小团队上线大功能</title>
+    <link>https://www.pocketgamer.biz/its-much-better-to-find-out-before-development-starts-how-lego-digital-plays-vera-zaitceva-ships-big-features-with-a-small-team/</link>
+    <description>LEGO Digital Play 游戏负责人 Vera Zaitceva 分享小团队在运营中的手游里交付大功能的经验，强调在开发前验证需求，避免半年工作上线数周即回滚。对休闲手游产品规划、LiveOps 迭代和小团队资源管理有实操参考。</description>
     <category>行业资讯</category>
     <author>Pocket Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 15:30:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/imagine-island-launches-first-ip-crossover-with-angry-birds/</guid>
+    <pubDate>Thu, 03 Dec 2026 15:45:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/its-much-better-to-find-out-before-development-starts-how-lego-digital-plays-vera-zaitceva-ships-big-features-with-a-small-team/</guid>
   </item>
   <item>
-    <title>Meta 将应用内购买价值优化窗口延长至 28 天</title>
-    <link>https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/</link>
-    <description>Meta 将应用内购买价值优化窗口从 7 天延长至 28 天，帮助广告主覆盖更长的付费周期。对依赖买量的休闲手游团队有 UA/变现优化参考，但文章本身是平台更新资讯。</description>
+    <title>Candy Crush Saga 累计应用内收入突破 150 亿美元</title>
+    <link>https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/</link>
+    <description>Sensor Tower 估算 Candy Crush Saga 于 2026 年 11 月 23 日达成 150 亿美元 lifetime 应用内购买收入。该里程碑对三消品类、长线运营和休闲手游变现研究具有重要基准价值。</description>
     <category>行业资讯</category>
     <author>Pocket Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 15:00:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/</guid>
+    <pubDate>Thu, 03 Dec 2026 11:39:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/</guid>
   </item>
   <item>
-    <title>Undead Labs 与 Star Wars: Galactic Racer 发行商 Secret Mode 合作发行 State of Decay 3</title>
-    <link>https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode</link>
-    <description>原 Xbox Game Studios 作品 State of Decay 3 将改由 Secret Mode 发行，并计划于 3 月开启抢先体验。该消息属于发行商变动资讯，与休闲/消除手游关联较弱，对从业者参考价值有限。</description>
+    <title>Miniclip CEO Saad Choudri 确认出席 PGC London</title>
+    <link>https://www.pocketgamer.biz/miniclip-ceo-saad-choudri-confirmed-for-pgc-london/</link>
+    <description>Miniclip CEO Saad Choudri 将在 Pocket Gamer Connects London 发表演讲；他任内推动 Miniclip 从移动端扩展到 PC、主机与混合休闲，并主导 SYBO、Easybrain 等收购。对关注休闲与混合休闲厂商战略及并购的从业者有跟踪价值。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Thu, 03 Dec 2026 13:03:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/miniclip-ceo-saad-choudri-confirmed-for-pgc-london/</guid>
+  </item>
+  <item>
+    <title>AI 克隆是否意味着简单游戏的终结？| 观点</title>
+    <link>https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion</link>
+    <description>文章讨论 AI 克隆如何改变独立/简单游戏的营销与发行方式，以及行业对同质化和竞争加剧的担忧。对关注超休闲、休闲游戏题材快速复制与获客策略的从业者有趋势参考。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Thu, 03 Dec 2026 11:00:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-games-opinion</guid>
+  </item>
+  <item>
+    <title>Chris Evans 与 Scarlett Johansson 再合体出演 Monopoly Go! 新广告</title>
+    <link>https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/</link>
+    <description>Scopely 为 Monopoly Go! 的全球“Friendship Pays”活动制作 30 多条原创视频，并让 Will Ferrell 回归饰演 Mr. Monopoly。文章聚焦休闲手游的明星营销与社交玩法传播。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Thu, 03 Dec 2026 16:10:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/</guid>
+  </item>
+  <item>
+    <title>2026 年 11 月手游榜：Honor of Kings 让出榜首，PUBG Mobile Flash 高飞，手游迎来七年最差月份</title>
+    <link>https://www.pocketgamer.biz/november-2026-mobile-game-charts/</link>
+    <description>AppMagic 数据复盘 2026 年 11 月手游下载与收入榜，包含 Honor of Kings、PUBG Mobile Flash 等表现及市场趋势。对了解手游大盘、品类竞争和头部产品动态有数据参考。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Thu, 03 Dec 2026 15:48:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/november-2026-mobile-game-charts/</guid>
+  </item>
+  <item>
+    <title>Playtika 将裁员 15%</title>
+    <link>https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/</link>
+    <description>Playtika 宣布再裁约 400 名员工，占员工总数 15%，为 2026 年第二轮大规模裁员。属于休闲/社交游戏公司经营动态，反映成本优化与产品表现压力。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Thu, 03 Dec 2026 14:10:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/</guid>
+  </item>
+  <item>
+    <title>英国电子竞技联合会与拉夫堡大学成立议会小组支持英国电竞</title>
+    <link>https://www.gamesindustry.biz/british-esports-federation-and-loughborough-university-form-parliamentary-group-to-support-uk-esports</link>
+    <description>英国电子竞技联合会与拉夫堡大学推动成立议会小组，以支持电竞及虚拟环境中的实体运动。该资讯对休闲游戏从业者价值有限，但可了解英国电竞政策动向。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Thu, 03 Dec 2026 10:26:30 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/british-esports-federation-and-loughborough-university-form-parliamentary-group-to-support-uk-esports</guid>
+  </item>
+  <item>
+    <title>Activision 收购 Methodical Games，将开发下一款 Halo 游戏</title>
+    <link>https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title</link>
+    <description>报道称 Activision 收购 Methodical Games，并由其主导未来 Halo 新作开发。该消息属于主机/3A 工作室动态，可作为游戏行业公司动态参考，但对三消与休闲手游的直接参考有限。</description>
     <category>行业资讯</category>
     <author>Game Developer</author>
-    <pubDate>Wed, 02 Dec 2026 19:13:27 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode</guid>
+    <pubDate>Thu, 03 Dec 2026 20:30:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title</guid>
   </item>
   <item>
-    <title>MindsEye 开发商 Build a Rocket Boy 据报起诉 YouTuber 涉嫌破坏</title>
-    <link>https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage</link>
-    <description>Build a Rocket Boy 据称起诉一名 YouTuber，指控其传播机密信息并破坏游戏。该诉讼属于公司法律动态，与休闲/消除手游设计运营无直接关系。</description>
+    <title>Dino Patti：Playdead 的律师是冷酷的斗牛犬，我有一本记满谎言、夸大和试图迷惑法官的笔记本</title>
+    <link>https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge</link>
+    <description>Playdead 联合创始人 Dino Patti 在三日庭审后讲述其被联合创始人 Arnt Jensen 提起 IP 诉讼的经历。内容属于游戏公司法律纠纷动态，对了解独立游戏团队版权与创始人对簿公堂有参考价值。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Thu, 03 Dec 2026 14:58:20 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-bulldogs-and-i-have-a-notebook-full-of-lies-exaggerations-and-attempts-to-confuse-the-judge</guid>
+  </item>
+  <item>
+    <title>Twitch CEO Dan Clancy 卸任，希望有时间探索其他事业</title>
+    <link>https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures</link>
+    <description>Dan Clancy 在接替联合创始人 Emmett Shear 三年后宣布卸任 Twitch CEO。属于直播平台高层变动资讯，对关注游戏直播生态的从业者有参考意义。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Thu, 03 Dec 2026 08:46:30 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures</guid>
+  </item>
+  <item>
+    <title>Activision QA测试员赢得胜利：工会合同正式批准</title>
+    <link>https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract</link>
+    <description>Activision QA测试员的工会合同获得批准，为期三年，改善薪酬与工作条件，工会希望借此向其他游戏工作室传递信号。该消息属于游戏行业劳动关系动态，与三消/消除手游的玩法、变现和LiveOps无直接关系。</description>
     <category>行业资讯</category>
     <author>Game Developer</author>
-    <pubDate>Wed, 02 Dec 2026 17:06:52 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage</guid>
+    <pubDate>Thu, 03 Dec 2026 19:30:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract</guid>
   </item>
   <item>
-    <title>Drop Duchy 发行商 The Arcade Crew 并入母公司 Dotemu</title>
-    <link>https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown</link>
-    <description>Dotemu 将旗下独立厂牌 The Arcade Crew 并入主品牌，整合独立新作与授权作品，且不涉及裁员。该消息为发行商组织调整，与休闲/消除手游关联较弱。</description>
+    <title>Exel by Merak开放第四期游戏加速器申请</title>
+    <link>https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort/</link>
+    <description>沙特游戏加速器Exel by Merak开放第四期申请，入选初创企业可获得最高15万美元现金投资及15万美元战略实物支持。对关注中东手游创业生态和出海资源的从业者有一定资讯价值，但不涉及休闲游戏设计拆解。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Thu, 03 Dec 2026 10:39:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/exel-by-merak-opens-applications-for-fourth-gaming-accelerator-cohort/</guid>
+  </item>
+  <item>
+    <title>2026 App Store Awards年度应用揭晓，我们与获奖开发者聊了聊</title>
+    <link>https://sspai.com/post/119984</link>
+    <description>2026年App Store Awards中国大陆地区编辑从19款入围作品中选出五款获奖应用，文章还采访了获奖开发者。内容偏平台年度应用与开发者故事，对休闲游戏机制、数值和变现的拆解价值有限。</description>
+    <category>行业资讯</category>
+    <author>少数派</author>
+    <pubDate>Thu, 03 Dec 2026 14:05:35 +0800</pubDate>
+    <guid isPermaLink="true">https://sspai.com/post/119984</guid>
+  </item>
+  <item>
+    <title>Ustwo Games 等工作室成为首批使用 Google 新 AI 游戏开发工具的工作室</title>
+    <link>https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort</link>
+    <description>Google 推出名为 Pillowfort 的实验性游戏创作工具，宣称可在数分钟内塑造出可玩的 2D 或 3D 游戏，Ustwo Games 等工作室率先试用。对关注 AI 提效与原型验证的休闲游戏团队具有参考价值。</description>
+    <category>行业资讯</category>
+    <author>Game Developer</author>
+    <pubDate>Thu, 03 Dec 2026 15:55:13 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort</guid>
+  </item>
+  <item>
+    <title>Xbox 公布新的开发者计划，包括全面改革审核流程</title>
+    <link>https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process</link>
+    <description>文章介绍 Xbox 面向开发者管线的技术与流程调整，重点在审核流程全面改革。对关注平台发行效率与开发者生态的从业者有参考价值，但与休闲手游设计、变现关联较弱。</description>
+    <category>行业资讯</category>
+    <author>Game Developer</author>
+    <pubDate>Thu, 03 Dec 2026 16:33:29 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiatives-including-an-overhauled-review-process</guid>
+  </item>
+  <item>
+    <title>媒体出版商 Future 称旗下游戏品牌处于“转型期”，全年亏损 2.02 亿英镑</title>
+    <link>https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss</link>
+    <description>Future PLC 公布全年亏损并剥离 B2B 业务，将 PC Gamer、GamesRadar+ 等游戏媒体品牌列为转型中。文章反映游戏媒体流量与内容策略变化，适合了解行业流量生态，但非休闲游戏玩法分析。</description>
     <category>行业资讯</category>
     <author>GamesIndustry.biz</author>
-    <pubDate>Wed, 02 Dec 2026 16:00:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown</guid>
+    <pubDate>Thu, 03 Dec 2026 16:11:20 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss</guid>
   </item>
   <item>
-    <title>前 Id Software 员工解释新工作室 Hidden Horses 为何采用员工所有制</title>
-    <link>https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-far-more-valuable-than-a-ceo-former-id-software-staff-explain-why-their-new-studio-hidden-horses-is-employee-owned</link>
-    <description>约 20 名前 Id Software 开发者创立员工所有制工作室 Hidden Horses，并计划通过众筹开发首款游戏。文章聚焦团队文化与所有权模式，对休闲游戏团队管理有间接启发，但非玩法/变现分析。</description>
+    <title>游戏行业旧模式正在消亡——工作室集体制提供另一种前进路径</title>
+    <link>https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward</link>
+    <description>文章讨论独立游戏工作室在融资与生存压力下，通过集体制或合作社模式寻找新路径。对理解中小团队组织与商业模式有参考，但不涉及休闲手游机制或变现。</description>
     <category>行业资讯</category>
     <author>GamesIndustry.biz</author>
-    <pubDate>Wed, 02 Dec 2026 15:00:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-far-more-valuable-than-a-ceo-former-id-software-staff-explain-why-their-new-studio-hidden-horses-is-employee-owned</guid>
+    <pubDate>Thu, 03 Dec 2026 15:51:40 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward</guid>
   </item>
   <item>
-    <title>Steam Next Fest 取消后，Itch.io 推出新游戏与试玩首秀节</title>
-    <link>https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest</link>
-    <description>Itch.io 在 Steam Next Fest 取消后推出面向新游戏和 Demo 的节日活动。该动态对独立游戏曝光渠道有参考意义，但与休闲/消除手游的发行运营关联有限。</description>
-    <category>行业资讯</category>
-    <author>GamesIndustry.biz</author>
-    <pubDate>Wed, 02 Dec 2026 14:30:40 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest</guid>
-  </item>
-  <item>
-    <title>观点：发行商应设立慈善捆绑包，为被裁游戏开发者筹款</title>
-    <link>https://www.gamesindustry.biz/publishers-should-create-charity-bundles-to-raise-money-for-laid-off-game-developers-opinion</link>
-    <description>文章以 Call of Duty 从业经历为引，呼吁发行商通过慈善捆绑包援助被裁开发者。内容属于行业生态与观点讨论，对休闲游戏从业者有人文与行业观察价值，但无直接设计/变现分析。</description>
-    <category>行业资讯</category>
-    <author>GamesIndustry.biz</author>
-    <pubDate>Wed, 02 Dec 2026 14:00:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/publishers-should-create-charity-bundles-to-raise-money-for-laid-off-game-developers-opinion</guid>
-  </item>
-  <item>
-    <title>Dan Houser 的 Absurd Ventures 与韩国开发商 Smilegate 合作开发另一款 AAA 游戏</title>
-    <link>https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate</link>
-    <description>Absurd Ventures 将基于 Absurdaverse 喜剧 IP，与 Smilegate 开发另一款开放世界 AAA 游戏。该消息为 AAA 合作动态，与休闲/消除手游领域关联较弱。</description>
-    <category>行业资讯</category>
-    <author>GamesIndustry.biz</author>
-    <pubDate>Wed, 02 Dec 2026 14:00:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate</guid>
-  </item>
-  <item>
-    <title>GameMaker 采用 Godot Engine Project 的 AI 贡献指南以保护引擎稳定性</title>
-    <link>https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine</link>
-    <description>GameMaker 引入 Godot 的 AI 贡献指南，以维护引擎稳定性和可维护性。该动态对使用引擎开发休闲游戏的团队有间接参考，但文章本身不是玩法/数值拆解。</description>
-    <category>行业资讯</category>
-    <author>GamesIndustry.biz</author>
-    <pubDate>Wed, 02 Dec 2026 08:50:20 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine</guid>
-  </item>
-  <item>
-    <title>报道：Arkane Lyon 已找到买家，且不是 Ubisoft</title>
-    <link>https://gameworldobserver.com/2026/12/02/report-a-buyer-has-been-found-for-arkane-lyon-and-its-not-ubisoft</link>
-    <description>据 The Verge 消息，Microsoft 接近完成将 Arkane Lyon 出售给非 Ubisoft 买家的交易，工作室或免于关闭。该消息为发行商重组动态，与休闲/消除手游关联较弱。</description>
+    <title>害怕失去奖金与不信任活动人士——Schreier 揭示 Rockstar Games 员工为何投票反对成立工会</title>
+    <link>https://gameworldobserver.com/2026/12/03/the-fear-of-losing-bonuses-and-distrust-of-activists-schreier-found-out-why-rockstar-games-voted-against-forming-a-union</link>
+    <description>Jason Schreier 梳理 Rockstar Games 英国员工拒绝承认工会的原因，包括奖金顾虑与对组织者的不信任。属于游戏行业劳工与公司治理报道，对休闲游戏专业议题关联有限。</description>
     <category>行业资讯</category>
     <author>Game World Observer</author>
-    <pubDate>Wed, 02 Dec 2026 14:47:26 +0800</pubDate>
-    <guid isPermaLink="true">https://gameworldobserver.com/2026/12/02/report-a-buyer-has-been-found-for-arkane-lyon-and-its-not-ubisoft</guid>
+    <pubDate>Thu, 03 Dec 2026 13:51:54 +0800</pubDate>
+    <guid isPermaLink="true">https://gameworldobserver.com/2026/12/03/the-fear-of-losing-bonuses-and-distrust-of-activists-schreier-found-out-why-rockstar-games-voted-against-forming-a-union</guid>
   </item>
   <item>
-    <title>Xbox 公布多项开发者功能：更快审批、AI 就绪工作流与更便捷的测试分发</title>
-    <link>https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers</link>
-    <description>微软宣布移除游戏提交的初始审批步骤、将零售主机转为开发机、提供免费 PlayFab 服务，并推出面向测试者和评测者的 Playtest 系统。对关注平台发行效率的从业者有参考，但与三消/消除品类直接关系不大。</description>
+    <title>Sensor Tower：GTA 6 发售 11 天后，PlayStation 上其他游戏玩家数下降 38%，Xbox 下降 25%</title>
+    <link>https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch</link>
+    <description>Sensor Tower 估算 GTA 6 上线后其他游戏玩家数在 PlayStation 和 Xbox 分别下降 38% 和 25%，Call of Duty 受影响更大。数据反映头部大作对用户时长的挤压，对休闲手游排期和买量竞争有间接参考。</description>
     <category>行业资讯</category>
     <author>GamesIndustry.biz</author>
-    <pubDate>Wed, 02 Dec 2026 19:00:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers</guid>
+    <pubDate>Thu, 03 Dec 2026 13:05:30 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-than-gta-6-dropped-38-on-playstation-and-25-on-xbox-11-days-following-launch</guid>
   </item>
   <item>
-    <title>2026 年谁在买卖和投资游戏（谁没有）</title>
-    <link>https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/</link>
-    <description>Aream &amp; Co 的 Kartik Prabhakara 在 Wiggin Games Summit 分享数据，称游戏业并购从2024/2025恢复，1亿美元以上内容交易回升但仍低于峰值。对休闲游戏从业者了解资本环境和并购趋势有价值。</description>
+    <title>Mobile Mavens 的 2026 年度游戏</title>
+    <link>https://www.pocketgamer.biz/the-mobile-mavens-games-of-the-year-2026/</link>
+    <description>Pocket Gamer 邀请行业专家分享 2026 年最喜欢的移动游戏。内容偏个人体验与年度盘点，对休闲游戏设计分析价值有限，但可观察从业者关注的产品。</description>
+    <category>泛游戏</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Thu, 03 Dec 2026 15:40:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/the-mobile-mavens-games-of-the-year-2026/</guid>
+  </item>
+  <item>
+    <title>Angry Birds 在第三部电影前扩展至 Fortnite、Roblox 等平台</title>
+    <link>https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/</link>
+    <description>Rovio 将 Angry Birds 带入 Fortnite、Roblox、Nex Playground 和 Imagine Island，配合 2026 年 12 月 23 日上映的第三部电影。文章展示休闲 IP 的跨平台联动与影游协同营销。</description>
     <category>行业资讯</category>
     <author>Pocket Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 17:50:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/who-is-buying-and-investing-and-who-isnt-in-games-in-2026/</guid>
-  </item>
-  <item>
-    <title>69% 的 Steam 用户会在平台外购买游戏；近半数减少购买全价游戏</title>
-    <link>https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles</link>
-    <description>调查称 69% 的 Steam 用户会在平台外购买游戏，近半数用户比去年更少购买全价游戏。该数据对理解玩家价格敏感度、折扣与跨平台发行有参考，但对三消手游的内购与广告变现只有间接启发。</description>
-    <category>行业资讯</category>
-    <author>GamesIndustry.biz</author>
-    <pubDate>Wed, 02 Dec 2026 15:30:40 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles</guid>
-  </item>
-  <item>
-    <title>Jagex、Roblox、Square Enix、Starbreeze、Unity 等将在 PGC London 2027 演讲</title>
-    <link>https://www.pocketgamer.biz/jagexrobloxsquare-enixstarbreezeunity-and-more-to-speak-at-pgc-london-2027/</link>
-    <description>Pocket Gamer Connects London 2027 公布首批演讲阵容，涵盖 Jagex、Roblox、Square Enix、Starbreeze、Unity 等公司，并强调线上 networking 与决策者对接。该文是手游行业会议预告，对从业者了解行业活动有价值，但缺少实质设计或运营分析。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 09:30:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/jagexrobloxsquare-enixstarbreezeunity-and-more-to-speak-at-pgc-london-2027/</guid>
-  </item>
-  <item>
-    <title>2026 年 12 月人事变动盘点：SciPlay、Scopely、Outfit7、Take-Two、Apple 等</title>
-    <link>https://www.pocketgamer.biz/december-2026s-movers-and-shakers/</link>
-    <description>汇总近期手游行业的高管招聘、晋升与离职信息，涉及 SciPlay、Scopely、Outfit7、Take-Two、Apple 等公司。属于常规人事动态汇编，对具体产品设计与运营决策帮助有限。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 15:24:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/december-2026s-movers-and-shakers/</guid>
-  </item>
-  <item>
-    <title>IO Interactive 的 Sandra Mondahl：007 First Light 证明领导者不必坐镇总部</title>
-    <link>https://www.pocketgamer.biz/how-io-interactive-built-007-first-light-across-five-studios-with-no-hq/</link>
-    <description>IO Interactive 全球工作室战略高级经理谈跨五个工作室、无总部模式开发 007 First Light 的协作经验与 IP 压力。属于跨国团队管理类访谈，与休闲手游的玩法与变现关联较弱。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 15:23:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/how-io-interactive-built-007-first-light-across-five-studios-with-no-hq/</guid>
-  </item>
-  <item>
-    <title>Roblox 在 Chrome 上开启浏览器版游戏公开测试</title>
-    <link>https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/</link>
-    <description>Roblox 开始公测无需下载客户端、通过 Chrome 浏览器直接启动游戏的能力，初期覆盖桌面与 Android，后续将支持更多浏览器。对关注 Web 端获客与降低安装门槛的平台型产品有一定参考价值。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 11:26:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/</guid>
-  </item>
-  <item>
-    <title>Street Fighter: Duel 将于 2027 年 3 月停服</title>
-    <link>https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/</link>
-    <description>Crunchyroll Games 宣布 Street Fighter: Duel 将于 2027 年 3 月 1 日结束服务，运营团队发帖致谢玩家。属于 IP 改编手游生命周期终结的资讯，可作为长线运营收缩的案例参考。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 11:25:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/</guid>
-  </item>
-  <item>
-    <title>Unity Spark——公司的 AI 游戏制作工具——现已进入封闭测试</title>
-    <link>https://mobilegamer.biz/unity-spark-the-firms-ai-game-making-tool-is-now-in-closed-beta/</link>
-    <description>Unity Spark 的 AI 游戏制作工具进入封闭测试，用户可通过浏览器和提示词生成游戏。它可能影响手游原型与内容生产效率，但目前仍是工具进展新闻，缺少设计/变现拆解。</description>
-    <category>行业资讯</category>
-    <author>Mobile Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 15:05:56 +0800</pubDate>
-    <guid isPermaLink="true">https://mobilegamer.biz/unity-spark-the-firms-ai-game-making-tool-is-now-in-closed-beta/</guid>
-  </item>
-  <item>
-    <title>游戏行业有钱，但不一定是给你的游戏</title>
-    <link>https://www.pocketgamer.biz/there-is-money-for-games-just-not-necessarily-for-your-game/</link>
-    <description>投资人 Kadri Harma 分析游戏行业资金分布：有钱，但不是每个游戏都能拿到。属于融资与投资逻辑的行业观点，对休闲游戏创业团队有一般性启发，缺少具体品类分析。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 12:56:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/there-is-money-for-games-just-not-necessarily-for-your-game/</guid>
-  </item>
-  <item>
-    <title>SciPlay 任命 Matt Labbat 为 CEO 兼执行副总裁</title>
-    <link>https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/</link>
-    <description>SciPlay 任命 Matt Labbat 为 CEO 兼执行副总裁，负责运营与增长。SciPlay 属于休闲/社交 casino 领域，此为人事变动，对产品策略的直接信息有限。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Wed, 02 Dec 2026 11:31:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/</guid>
+    <pubDate>Thu, 03 Dec 2026 12:23:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/angry-birds-expands-to-fortnite-roblox-and-more-ahead-of-third-movie/</guid>
   </item>
   </channel>
 </rss>
