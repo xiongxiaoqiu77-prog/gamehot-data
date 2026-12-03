@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-04T04:43:36",
+  "updated_at": "2026-12-04T05:15:43",
   "articles": [
+    {
+      "id": "5b44de4ee5",
+      "title": "英国电子竞技联合会与拉夫堡大学成立议会小组支持英国电竞",
+      "zh_desc": "英国电子竞技联合会与拉夫堡大学推动成立议会小组，以支持电竞及虚拟环境中的实体运动。该资讯对休闲游戏从业者价值有限，但可了解英国电竞政策动向。",
+      "url": "https://www.gamesindustry.biz/british-esports-federation-and-loughborough-university-form-parliamentary-group-to-support-uk-esports",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-03T10:26:30",
+      "fetched_at": "2026-12-04T05:15:43",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "5fac252af6",
       "title": "Activision 收购 Methodical Games，将开发下一款 Halo 游戏",
