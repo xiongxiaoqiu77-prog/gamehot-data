@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-05T02:09:21",
+  "updated_at": "2026-12-05T02:41:54",
   "articles": [
+    {
+      "id": "a5531ab3f9",
+      "title": "行业初现复苏迹象、Angry Birds 扩张、Monster Hunter 收入破 2000 万美元，以及打造 007 First Light｜一周观点",
+      "zh_desc": "PocketGamer.biz 每周观点汇总，讨论移动游戏行业回暖迹象、Angry Birds 的扩张、Monster Hunter 收入突破 2000 万美元，以及 007 First Light 的开发。对休闲游戏从业者而言，可用于把握移动游戏市场与 IP 动态，但缺乏三消/消除品类的深度拆解。",
+      "url": "https://www.pocketgamer.biz/week-in-views-007-first-light-industry-greenshoots-angry-birds-monster-hunter-outlanders/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T18:00:00",
+      "fetched_at": "2026-12-05T02:41:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Angry Birds",
+          "desc": "Rovio 旗下的休闲物理弹弓益智游戏/IP，文章称其借第三部电影上映扩展至 Fortnite、Roblox 等平台并推出两款新手游。"
+        },
+        {
+          "name": "Monster Hunter",
+          "desc": "卡普空的动作狩猎游戏系列，文章提到其收入突破 2000 万美元。"
+        },
+        {
+          "name": "007 First Light",
+          "desc": "詹姆斯·邦德题材游戏，文章标题提及正在打造该项目。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "Epic Games 的大逃杀与社交游戏平台，文章称 Angry Birds IP 将扩展至该平台。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容游戏平台，文章称 Angry Birds IP 将扩展至该平台。"
+        }
+      ]
+    },
     {
       "id": "482e3b7435",
       "title": "PUBG: Battlegrounds 创作者 Brendan Greene 的 PlayerUnknown Productions 申请破产",
