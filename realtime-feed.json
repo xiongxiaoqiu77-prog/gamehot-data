@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-05T00:28:29",
+  "updated_at": "2026-12-05T01:02:40",
   "articles": [
+    {
+      "id": "e5975c9666",
+      "title": "Activision 收购 Methodical Games，主导下一部 Halo 作品开发",
+      "zh_desc": "Activision 收购 Raleigh 的 Methodical Games，交易金额未披露，后者将主导下一部 Halo 的开发。该消息属于主机/3A 公司动态，与休闲三消手游的设计运营关联较弱。",
+      "url": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T14:15:50",
+      "fetched_at": "2026-12-05T01:02:40",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Halo",
+          "desc": "微软旗下科幻第一人称射击系列，下一部作品将由Activision旗下Methodical Games主导开发。"
+        },
+        {
+          "name": "Call of Duty",
+          "desc": "动视旗下第一人称射击系列，Methodical创始人曾在Infinity Ward负责其玩法工程。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "Epic的多人沙盒/大逃杀游戏，Methodical设计总监曾在Fortnite团队工作15年。"
+        },
+        {
+          "name": "Titanfall",
+          "desc": "Respawn的科幻机甲第一人称射击游戏，Methodical团队成员拥有其开发经验。"
+        },
+        {
+          "name": "Gears of War",
+          "desc": "微软第三人称射击系列，Methodical团队包含有该系列经验的资深开发者。"
+        },
+        {
+          "name": "Destiny",
+          "desc": "Bungie的科幻刷宝射击游戏，Methodical团队拥有相关开发经验。"
+        },
+        {
+          "name": "Apex Legends",
+          "desc": "Respawn的英雄大逃杀射击游戏，Methodical团队拥有相关开发经验。"
+        }
+      ]
+    },
+    {
+      "id": "b810c40029",
+      "title": "Godot 合作方 W4 Games 向 Godot Foundation 捐赠商业主机移植技术",
+      "zh_desc": "W4 Games 将其商业主机移植技术捐赠给 Godot Foundation，提升开源引擎在主机平台的支持能力。对使用 Godot 的休闲游戏开发者有间接工具生态价值，但不涉及玩法或变现分析。",
+      "url": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T11:14:00",
+      "fetched_at": "2026-12-05T01:02:40",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "004dd27f4a",
+      "title": "Steam 的 AI 垃圾游戏问题无法靠算法解决 | 观点",
+      "zh_desc": "文章讨论 AI 生成游戏大量涌入 Steam、Next Fest 质量受影响，以及 Valve 取消 2027 年 2 月 Next Fest 的事件。核心是平台治理与发行生态，对休闲游戏从业者有平台审核与买量环境参考。",
+      "url": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-04T11:10:00",
+      "fetched_at": "2026-12-05T01:02:40",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "8b31dce675",
       "title": "英国政府研究显示45%的英国儿童在战利品箱上花钱；四项计划加强保障",
