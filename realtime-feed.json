@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-05T02:41:54",
+  "updated_at": "2026-12-05T04:49:34",
   "articles": [
+    {
+      "id": "439f9f2ccd",
+      "title": "Century Games 正像做 4X 一样做消除游戏",
+      "zh_desc": "文章拆解 Century Games 如何凭借 4X 品类的资金与方法论搭建消除游戏业务，涵盖产品策略、买量、运营与品类扩张思路。对消除/三消从业者理解跨品类打法和头部厂商竞争格局有较高参考价值。",
+      "url": "https://www.deconstructoroffun.com/blog/century-games-playing-puzzle-like-its-4x",
+      "source": "Deconstructor of Fun",
+      "category": "深度拆解",
+      "score": 9,
+      "published_at": "2026-12-04T19:46:18",
+      "fetched_at": "2026-12-05T04:49:34",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Whiteout Survival",
+          "desc": "4X 策略手游，Century Games 最成功的 4X 产品，累计收入约 29 亿美元。"
+        },
+        {
+          "name": "Kingshot",
+          "desc": "4X 策略手游，与 Whiteout Survival 并列 Century Games 两大 4X 收入来源。"
+        },
+        {
+          "name": "Tasty Travels",
+          "desc": "合并类（merge-2）手游，Century Games 消除业务的主要收入来源，2026 年月收入达 3220 万美元。"
+        },
+        {
+          "name": "Family Farm",
+          "desc": "网页农场模拟游戏，Century Games 早期作为休闲发行商时的代表作。"
+        },
+        {
+          "name": "Truck Star",
+          "desc": "三消（match-3）手游，Century Games 在多次尝试后找到受众的产品。"
+        },
+        {
+          "name": "Travel Town",
+          "desc": "合并类手游，文中作为 Tasty Travels 的对比对象，称后者并非显著更优但靠营销规模放大。"
+        }
+      ]
+    },
     {
       "id": "a5531ab3f9",
       "title": "行业初现复苏迹象、Angry Birds 扩张、Monster Hunter 收入破 2000 万美元，以及打造 007 First Light｜一周观点",
