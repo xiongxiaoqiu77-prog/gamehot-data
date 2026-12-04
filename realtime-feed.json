@@ -1,6 +1,74 @@
 {
-  "updated_at": "2026-12-05T01:02:40",
+  "updated_at": "2026-12-05T01:35:52",
   "articles": [
+    {
+      "id": "f18e5833f2",
+      "title": "资深高管 Bing Gordon 与 Danny Bilson 谈 AI 工具、教育与好莱坞模式",
+      "zh_desc": "Bing Gordon 和 Danny Bilson 讨论 AI 工具、人才教育以及好莱坞式制作模式对游戏行业的启示，对休闲游戏团队评估 AI 工作流和工业化生产有间接参考。",
+      "url": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T17:05:00",
+      "fetched_at": "2026-12-05T01:35:52",
+      "lang": "en",
+      "games": [
+        {
+          "name": "The Sims",
+          "desc": "EA 的生活模拟游戏系列，Bilson 在 EA 期间曾参与相关作品。"
+        },
+        {
+          "name": "Harry Potter",
+          "desc": "基于《哈利·波特》IP 的游戏系列，Bilson 在 EA 期间曾参与相关作品。"
+        },
+        {
+          "name": "Medal of Honor",
+          "desc": "EA 的军事射击游戏系列，Bilson 在 EA 期间曾参与相关作品。"
+        },
+        {
+          "name": "Saints Row",
+          "desc": "THQ 旗下的开放世界犯罪题材游戏系列，Bilson 在 THQ 后期负责核心系列。"
+        },
+        {
+          "name": "Darksiders",
+          "desc": "THQ 旗下的动作冒险游戏系列，Bilson 在 THQ 后期负责核心系列。"
+        },
+        {
+          "name": "Metro 2033",
+          "desc": "末日生存射击游戏，Bilson 在 THQ 后期负责核心系列。"
+        },
+        {
+          "name": "World of Warcraft",
+          "desc": "暴雪的大型多人在线角色扮演游戏，文中称两人仍有游玩习惯。"
+        },
+        {
+          "name": "World of Warcraft Forever",
+          "desc": "文中提及的《魔兽世界》相关名称，称其让两人的魔兽游玩习惯重新燃起。"
+        },
+        {
+          "name": "GTA 6",
+          "desc": "Rockstar 的《侠盗猎车手》系列最新作，文中作为广泛话题之一被提及。"
+        }
+      ]
+    },
+    {
+      "id": "dfcd16c4f9",
+      "title": "球形 3D 球体三消游戏 Fruit Rabbit Orb Puzzle 发布",
+      "zh_desc": "报道一款以球形 3D 球体为棋盘的三消新游 Fruit Rabbit Orb Puzzle 发布，适合关注消除品类玩法差异化的从业者快速了解新品动态。",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzVVZqcmRMMUM5b0VNZzZNT3p4SDhVNl81b3NrZVNIajBzOHNpaFpxUHVZVERmaS1BaXBEWFlsLXRzVnFraUFHaWpFNWhjTXZnRDdzeVVLazVuY3Nn?oc=5",
+      "source": "Google News",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-04T08:35:36",
+      "fetched_at": "2026-12-05T01:35:52",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Fruit Rabbit Orb Puzzle",
+          "desc": "一款以球形3D空间为舞台的三消益智游戏，标题称其已发布。"
+        }
+      ]
+    },
     {
       "id": "e5975c9666",
       "title": "Activision 收购 Methodical Games，主导下一部 Halo 作品开发",
