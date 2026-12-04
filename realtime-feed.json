@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-05T04:49:34",
+  "updated_at": "2026-12-05T05:21:55",
   "articles": [
+    {
+      "id": "a4380f7c72",
+      "title": "使用 Godot Engine 的开发者现在无需通过 W4 Games 即可移植到主机",
+      "zh_desc": "W4 Games 将其主机移植技术捐赠给 Godot 基金会，相关移植工具将免费开放。对使用 Godot 的开发者而言，主机发行门槛和成本有望降低，但文章不涉及休闲游戏玩法、数值或变现分析。",
+      "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T18:09:10",
+      "fetched_at": "2026-12-05T05:21:55",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Thief",
+          "desc": "经典潜行类第一人称游戏，以光影隐蔽、偷窃与沉浸式关卡设计著称。"
+        },
+        {
+          "name": "System Shock",
+          "desc": "科幻沉浸式模拟/第一人称射击冒险游戏，强调探索、黑客与生存恐怖。"
+        },
+        {
+          "name": "Brazen Blaze",
+          "desc": "VR多人动作格斗游戏，主打快节奏近身对战与场景破坏。"
+        },
+        {
+          "name": "PUBG: Battlegrounds",
+          "desc": "战术竞技大逃杀射击游戏，以百人空降搜刮并争夺最后生存为核心。"
+        }
+      ]
+    },
     {
       "id": "439f9f2ccd",
       "title": "Century Games 正像做 4X 一样做消除游戏",
