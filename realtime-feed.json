@@ -1,6 +1,392 @@
 {
-  "updated_at": "2026-12-04T05:15:43",
+  "updated_at": "2026-12-05T00:28:29",
   "articles": [
+    {
+      "id": "8b31dce675",
+      "title": "英国政府研究显示45%的英国儿童在战利品箱上花钱；四项计划加强保障",
+      "zh_desc": "英国数字、文化、媒体和体育部（DCMS）在研究发现现有保护措施“未完全有效”后，呼吁游戏行业加强对战利品箱的保障。对休闲游戏从业者而言，需关注盲盒/战利品箱合规与未成年人保护对变现设计的影响。",
+      "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-04T15:12:20",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "7291643bf0",
+      "title": "Playtika 今年第二次裁员15%，约375个岗位受影响",
+      "zh_desc": "移动游戏开发商 Playtika 宣布进一步裁员，约375个岗位面临风险，这是其今年第二次裁员15%。对休闲手游从业者而言，反映头部休闲公司成本收缩与组织调整趋势。",
+      "url": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T12:15:50",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "June's Journey",
+          "desc": "Playtika旗下的一款长寿休闲游戏，被CEO称为公司最强、最持久的休闲作品之一。"
+        }
+      ]
+    },
+    {
+      "id": "73e1cfb9ad",
+      "title": "新游汇总：Petit Planet、Misfitz、Cut The Rope、两款 Century 新作、Mo.co 等",
+      "zh_desc": "本周手游新游汇总涵盖 Petit Planet、Misfitz、Cut The Rope、两款 Century 新作、Mo.co 等，并提及 My Hero Ultra Rumble、Godforge 及 Harry Potter: Magic Awakened 停运等消息。适合从业者快速扫描近期 mobile 新游与市场动态。",
+      "url": "https://mobilegamer.biz/new-game-digest-petit-planet-misfitz-cut-the-rope-two-new-century-games-mo-co-more/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-04T11:46:51",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Petit Planet",
+          "desc": "HoYoverse的“舒适银河生活模拟”游戏，已全球上线iOS、Android和PC并支持跨平台。"
+        },
+        {
+          "name": "Misfitz",
+          "desc": "Antihero Studios开发的类Brawl Stars提取射击游戏，计划12月8日上线。"
+        },
+        {
+          "name": "Cut the Rope Remastered",
+          "desc": "Zeptolab的移动解谜经典重制版，结束Apple Arcade独占后以2.99美元登陆App Store和Google Play。"
+        },
+        {
+          "name": "Revenge Coast",
+          "desc": "Century Games的合并加改造解谜游戏，似乎以分手后故事为背景。"
+        },
+        {
+          "name": "Lily Manor: Merge & Story",
+          "desc": "Century Games的合并加改造解谜游戏，叙事氛围看起来更阴森。"
+        },
+        {
+          "name": "Mo.co",
+          "desc": "Supercell的怪物狩猎游戏，回归测试后推出首个大型更新，包含Dragonling World和七区域战役。"
+        },
+        {
+          "name": "My Hero Ultra Rumble",
+          "desc": "Bandai Namco基于《我的英雄学院》的24人 battle royale 游戏，已在全球iOS和Android上线。"
+        },
+        {
+          "name": "Godforge",
+          "desc": "Fateless开发的类Raid: Shadow Legends游戏，12月8日起在iOS、Android和PC进行第二次测试。"
+        },
+        {
+          "name": "Harry Potter: Magic Awakened",
+          "desc": "网易的中国限定卡牌战斗游戏，运营约三年后即将关闭。"
+        },
+        {
+          "name": "Ghost on the Shore",
+          "desc": "Application Systems Heidelberg的第一人称冒险游戏，12月15日仅在iOS上线并免费开始。"
+        },
+        {
+          "name": "Brawl Stars",
+          "desc": "Supercell的多人竞技射击游戏，文中被用来形容Misfitz的风格。"
+        },
+        {
+          "name": "Raid: Shadow Legends",
+          "desc": "被用作Godforge竞品对比的回合制RPG/抽卡游戏。"
+        },
+        {
+          "name": "Genshin Impact",
+          "desc": "HoYoverse的开放世界动作RPG，文中以“Genshin Impact maker”指代HoYoverse的知名度。"
+        }
+      ]
+    },
+    {
+      "id": "91fa0fb03c",
+      "title": "土耳其新解谜工作室 Machina Games 融资525万美元",
+      "zh_desc": "由前 AppLovin 和 Lion Studios 成员创立的三位创始人，获得 E2VC、Arcadia 和 Play Ventures 投资。该融资将用于开发并发行新的移动解谜游戏，体现资本对 puzzle 赛道的持续关注。",
+      "url": "https://mobilegamer.biz/new-turkish-puzzle-studio-machina-games-raises-5-25m/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-04T11:00:17",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Card Shuffle",
+          "desc": "Machina创始团队此前在Lion Studios/AppLovin参与推出的游戏之一。"
+        },
+        {
+          "name": "Sort Dash",
+          "desc": "Machina创始团队此前在Lion Studios/AppLovin参与推出的游戏之一。"
+        }
+      ]
+    },
+    {
+      "id": "845291a810",
+      "title": "Ball x Pit 与 Arknights: Endfield 获评 Apple 年度游戏",
+      "zh_desc": "Devolver 的 Ball x Pit 与 Gryphline 的 Arknights: Endfield 分获 iPhone 和 iPad 年度游戏，PowerWash Simulator、Roger、Consume Me 和 Tiny Bookshop 等也获奖。属于移动游戏年度奖项资讯，可用于观察平台推荐与品类风向。",
+      "url": "https://mobilegamer.biz/ball-x-pit-and-arknights-endfield-are-apples-games-of-the-year/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T10:10:30",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Ball x Pit",
+          "desc": "Devolver的独立游戏，融合打砖块、动作、策略和复古风格，获Apple iPhone年度游戏。"
+        },
+        {
+          "name": "Arknights: Endfield",
+          "desc": "Gryphline的动作RPG与工厂建造混合游戏，获Apple iPad年度游戏。"
+        },
+        {
+          "name": "PowerWash Simulator",
+          "desc": "获Apple Arcade年度游戏。"
+        },
+        {
+          "name": "and Roger",
+          "desc": "被Apple列入文化影响力类别的独立游戏。"
+        },
+        {
+          "name": "Consume Me",
+          "desc": "被Apple列入文化影响力类别的独立游戏。"
+        },
+        {
+          "name": "Tony Bookshop",
+          "desc": "被Apple列入文化影响力类别的独立游戏（原文名如此）。"
+        },
+        {
+          "name": "Big Walk",
+          "desc": "Apple编辑评选的Mac年度游戏。"
+        },
+        {
+          "name": "Cueva de las Manos",
+          "desc": "Apple编辑评选的Vision Pro年度解谜游戏。"
+        }
+      ]
+    },
+    {
+      "id": "38e11c9461",
+      "title": "Machina Games 融资525万美元种子轮，用于开发解谜游戏",
+      "zh_desc": "Machina Games 从 E2VC、Arcadia 和 Play Ventures 获得525万美元种子轮融资，将在 Istanbul 和 London 开发并推出新的移动解谜游戏。资金将用于把最强原型推进到上线与 LiveOps，对 puzzle 赛道创业团队有参考价值。",
+      "url": "https://www.pocketgamer.biz/machina-games-raises-525m-seed-round-to-develop-puzzle-games/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-04T15:48:00",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Card Shuffle Sort",
+          "desc": "Machina创始团队此前在Lion Studios/AppLovin参与推出的游戏之一。"
+        },
+        {
+          "name": "Sort Dash",
+          "desc": "Machina创始团队此前在Lion Studios/AppLovin参与推出的游戏之一。"
+        }
+      ]
+    },
+    {
+      "id": "72e6a3bf12",
+      "title": "新游发布汇总：Petit Planet、My Hero Ultra Rumble、Tacet 等",
+      "zh_desc": "本期汇总近期值得关注的移动新游，包括 Petit Planet、My Hero Ultra Rumble、Tacet 等，并介绍开发商、发行商与入选理由。可作为从业者跟踪新游上线和品类变化的轻量资讯。",
+      "url": "https://www.pocketgamer.biz/new-release-roundup-petit-planet-my-hero-ultra-rumble-tacet-and-more/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T15:46:00",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Petit Planet",
+          "desc": "HoYoverse的舒适生活模拟游戏，玩家作为Planet Tender种植Luca Seed并发展星球生态。"
+        },
+        {
+          "name": "Tacet: A Musical Puzzle",
+          "desc": "Synthetica的音乐match-3解谜游戏，匹配石块会生成音乐短语并逐步组成乐曲。"
+        },
+        {
+          "name": "My Hero Ultra Rumble",
+          "desc": "Bandai Namco基于《我的英雄学院》的24人团队battle royale游戏，已登陆iOS和Android。"
+        },
+        {
+          "name": "Firsts",
+          "desc": "Bleppo Games推出的每日迷你填字/六边形网格解谜游戏。"
+        },
+        {
+          "name": "Word Salad",
+          "desc": "被提及为此前走红的文字游戏，Firsts紧随其热度推出。"
+        },
+        {
+          "name": "Genshin Impact",
+          "desc": "HoYoverse的开放世界动作RPG，文中以“Genshin Impact fame”指代公司知名度。"
+        },
+        {
+          "name": "Honkai: Star Rail",
+          "desc": "HoYoverse的太空幻想RPG，被提及为HoYoverse此前的动作类作品。"
+        },
+        {
+          "name": "Zenless Zone Zero",
+          "desc": "HoYoverse的都市动作RPG，被提及为HoYoverse此前的动作类作品。"
+        }
+      ]
+    },
+    {
+      "id": "214b633fd1",
+      "title": "仅五家游戏开发商和发行商回应《数字公平法案》公众咨询",
+      "zh_desc": "文章指出欧盟委员会《数字公平法案》公众咨询中仅有五家游戏开发商和发行商回应。对从业者而言，这反映游戏行业在消费者保护与数字公平监管议题上的参与度偏低，值得关注后续合规影响。",
+      "url": "https://www.pocketgamer.biz/just-five-games-developers-and-publishers-responded-to-the-digital-fairness-act-consultation/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T13:00:00",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "6ca04874b7",
+      "title": "GTA 6 发售后移动策略游戏玩家流失最明显，解谜与休闲品类继续增长",
+      "zh_desc": "Freecash 数据显示，在 GTA 6 发售周（11月16-22日），美国和英国移动策略与 RPG 品类玩家数下降，而 puzzle 和 casual 品类仍在增长。对休闲游戏从业者而言，这是观察大作发布对移动品类用户时间与买量竞争影响的有价值数据点。",
+      "url": "https://www.pocketgamer.biz/mobile-strategy-games-see-biggest-player-declines-following-gta-6-launch/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-04T11:15:00",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI（GTA 6）",
+          "desc": "Rockstar的开放世界动作游戏；文章分析其发售周导致美英移动策略和RPG玩家流失。"
+        }
+      ]
+    },
+    {
+      "id": "49250583ae",
+      "title": "HoYoverse 全球上线 Petit Planet",
+      "zh_desc": "HoYoverse 在 PC、iOS 和 Android 全球推出其首款舒适银河生活模拟游戏 Petit Planet，并支持跨平台。该作进入 cozy/life sim 赛道，对关注休闲化、跨平台和轻度模拟品类的从业者有参考意义。",
+      "url": "https://www.pocketgamer.biz/hoyoverse-launches-petit-planet-worldwide/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T10:44:00",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Petit Planet",
+          "desc": "HoYoverse的舒适银河生活模拟游戏，全球上线PC、iOS和Android并支持跨平台，计划2027年登陆Switch 2。"
+        },
+        {
+          "name": "Terraria",
+          "desc": "沙盒冒险游戏，文中作为与Petit Planet进行艺术交流/联动的IP之一。"
+        },
+        {
+          "name": "Story of Seasons",
+          "desc": "农场生活模拟游戏系列，文中作为与Petit Planet进行艺术交流/联动的IP之一。"
+        }
+      ]
+    },
+    {
+      "id": "10d65739cb",
+      "title": "Apple 公布2026年 App Store Awards 获奖名单",
+      "zh_desc": "Apple 公布2026年 App Store Awards 获奖应用与游戏，覆盖 iPhone、iPad、Mac、Apple Arcade、Vision Pro、Watch 和 TV 等平台，并包含文化影响力奖项。属于平台年度奖项资讯，可用于观察 Apple 推荐偏好与移动游戏风向。",
+      "url": "https://www.pocketgamer.biz/apple-reveals-winners-of-the-2026-app-store-awards/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T10:39:00",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Ball x Pit",
+          "desc": "结合打砖块玩法与动作、策略和复古风格的独立游戏，获iPhone年度游戏。"
+        },
+        {
+          "name": "Arknights: Endfield",
+          "desc": "融合动作RPG战斗与工厂建造的游戏，获iPad年度游戏。"
+        },
+        {
+          "name": "Big Walk",
+          "desc": "获Apple 2026 Mac年度游戏。"
+        },
+        {
+          "name": "PowerWash Simulator",
+          "desc": "获Apple Arcade年度游戏。"
+        },
+        {
+          "name": "Cueva de las Manos",
+          "desc": "获Apple Vision Pro年度游戏的解谜游戏。"
+        },
+        {
+          "name": "and Roger",
+          "desc": "关于痴呆症患者及其照护者的互动故事游戏，入选文化影响力类别。"
+        },
+        {
+          "name": "Consume Me",
+          "desc": "探讨青少年压力的半自传式生活模拟游戏，入选文化影响力类别。"
+        },
+        {
+          "name": "Tiny Bookshop",
+          "desc": "通过二手书店体验鼓励读者发现书籍和作者的游戏，入选文化影响力类别。"
+        }
+      ]
+    },
+    {
+      "id": "9e34c6137f",
+      "title": "BALL x PIT、Big Walk 等：Apple 公布2026年 App Store Awards 获奖名单",
+      "zh_desc": "Apple 公布2026年 App Store Awards 结果，BALL x PIT、Big Walk 等作品获奖，评选覆盖过去一年表现突出的应用与游戏。该文与第16条内容相近，属于移动游戏奖项资讯。",
+      "url": "https://gameworldobserver.com/2026/12/04/ball-x-pit-big-walk-and-others-apple-has-announced-the-winners-of-the-app-store-awards-2026",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T14:06:27",
+      "fetched_at": "2026-12-05T00:28:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "BALL x PIT",
+          "desc": "由Kenny Sun小团队开发的roguelike，融合打砖块等多种类型，获iPhone年度游戏。"
+        },
+        {
+          "name": "Arknights: Endfield",
+          "desc": "Hypergryph的中国抽卡动作游戏，设定在成为人类新家园的星球上，获iPad年度游戏。"
+        },
+        {
+          "name": "Big Walk",
+          "desc": "House House开发的合作开放世界冒险解谜游戏，具环境反应邻近语音，获Mac年度游戏。"
+        },
+        {
+          "name": "Cueva de las Manos",
+          "desc": "Philipp Stollenmayer的AR解谜游戏，把玩家房间变成有古代岩画的史前洞穴，获Vision Pro年度游戏。"
+        },
+        {
+          "name": "PowerWash Simulator",
+          "desc": "FuturLab的冥想式清洗模拟游戏，获Apple Arcade年度游戏。"
+        },
+        {
+          "name": "Tiny Bookshop",
+          "desc": "neoludic games的移动书店经营模拟游戏，入选文化影响力类别。"
+        },
+        {
+          "name": "Consume Me",
+          "desc": "五名独立开发者制作的幽默故事，讲述少女与自尊问题，入选文化影响力类别。"
+        },
+        {
+          "name": "and Roger",
+          "desc": "TearyHand Studio的视觉小说，讲述痴呆症患者及其照护者的艰难生活，入选文化影响力类别。"
+        },
+        {
+          "name": "Untitled Goose Game",
+          "desc": "House House此前开发的游戏，文中作为Big Walk开发团队背景被提及。"
+        }
+      ]
+    },
     {
       "id": "5b44de4ee5",
       "title": "英国电子竞技联合会与拉夫堡大学成立议会小组支持英国电竞",
