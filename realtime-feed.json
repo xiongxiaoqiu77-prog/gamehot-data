@@ -1,6 +1,89 @@
 {
-  "updated_at": "2026-12-05T01:35:52",
+  "updated_at": "2026-12-05T02:09:21",
   "articles": [
+    {
+      "id": "482e3b7435",
+      "title": "PUBG: Battlegrounds 创作者 Brendan Greene 的 PlayerUnknown Productions 申请破产",
+      "zh_desc": "报道称，Brendan Greene 在 PUBG 成功后创立的独立工作室 PlayerUnknown Productions 已申请破产并随后关闭。该消息属于游戏公司/工作室动态，与三消和消除类休闲游戏的设计、运营关联较弱，从业者可仅作行业风险观察。",
+      "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T17:00:06",
+      "fetched_at": "2026-12-05T02:09:21",
+      "lang": "en",
+      "games": [
+        {
+          "name": "PUBG: Battlegrounds",
+          "desc": "Brendan Greene 创作的大逃杀/战术竞技游戏。"
+        },
+        {
+          "name": "Preface: Undiscovered World",
+          "desc": "以 Early Access 形式推出的可玩演示，展示机器生成的真实尺度世界。"
+        },
+        {
+          "name": "Prologue: Go Wayback",
+          "desc": "基于 Preface 技术并加入生存玩法的免费游戏。"
+        },
+        {
+          "name": "Artemis",
+          "desc": "工作室计划中的高野心虚拟世界项目，破产时完成度约 30%。"
+        }
+      ]
+    },
+    {
+      "id": "a09f6d5d56",
+      "title": "2026年12月游戏业人事汇总：Twin Harbour Interactive 任命 Philip Brook 为 CEO",
+      "zh_desc": "GamesIndustry.biz 的常规人事汇总，记录 Twin Harbour Interactive 任命 Philip Brook 为 CEO 等高管变动。内容属于游戏公司人事动态，对休闲游戏玩法、变现和 LiveOps 的直接参考价值较低。",
+      "url": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T08:51:30",
+      "fetched_at": "2026-12-05T02:09:21",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Supremacy",
+          "desc": "Twin Harbour Interactive 旗下拥有长期玩家社区的游戏。"
+        }
+      ]
+    },
+    {
+      "id": "a44b854b6a",
+      "title": "Twitch 任命 Stephen Gillett 为新任 CEO",
+      "zh_desc": "Twitch 宣布由 Stephen Gillett 接任 CEO，他将于 2027 年 1 月上任，接替 Dan Clancy。该消息是平台公司高管变动，与休闲游戏研发运营关联有限。",
+      "url": "https://www.pocketgamer.biz/twitch-names-stephen-gillett-as-new-ceo/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T15:15:00",
+      "fetched_at": "2026-12-05T02:09:21",
+      "lang": "en",
+      "games": [
+        {
+          "name": "World of Warcraft",
+          "desc": "暴雪的大型多人在线角色扮演游戏。"
+        },
+        {
+          "name": "Overwatch",
+          "desc": "暴雪的团队英雄射击游戏。"
+        }
+      ]
+    },
+    {
+      "id": "949da5bbae",
+      "title": "PG Connects London：一张门票，两天，六场活动！",
+      "zh_desc": "介绍 Pocket Gamer Connects London 2027 的会议安排、规模与 networking/学习机会。属于行业会议资讯，未涉及三消或消除类休闲游戏的具体设计或商业化拆解。",
+      "url": "https://www.pocketgamer.biz/pg-connects-london-1-ticket-2-days-6-events/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-04T14:00:00",
+      "fetched_at": "2026-12-05T02:09:21",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "f18e5833f2",
       "title": "资深高管 Bing Gordon 与 Danny Bilson 谈 AI 工具、教育与好莱坞模式",
