@@ -1,6 +1,64 @@
 {
-  "updated_at": "2026-12-08T01:34:58",
+  "updated_at": "2026-12-08T02:07:30",
   "articles": [
+    {
+      "id": "9726d7e14c",
+      "title": "英国政府启动游戏产业现状调查",
+      "zh_desc": "英国文化、媒体和体育委员会启动调查，评估游戏产业对英国经济、文化和技术的贡献并征集证据；属于英国游戏行业政策资讯，对休闲手游设计运营的直接参考有限。",
+      "url": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T17:52:20",
+      "fetched_at": "2026-12-08T02:07:30",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Sea Hero Quest",
+          "desc": "一款由GLITCHERS开发的游戏，被提及用于支持痴呆症研究。"
+        },
+        {
+          "name": "GTA VI",
+          "desc": "侠盗猎车手系列新作，被引用为展示游戏巨大流行度及经济文化意义的例子。"
+        }
+      ]
+    },
+    {
+      "id": "be6c0e5797",
+      "title": "英国就本土游戏行业资金、儿童安全与人才展开调查",
+      "zh_desc": "英国数字、文化、媒体和体育委员会调查游戏行业资金、儿童保护措施和人才问题，重点关注年轻玩家安全；对手游合规、儿童用户运营和英国市场环境有间接参考价值。",
+      "url": "https://www.pocketgamer.biz/uk-opens-inquiry-into-funding-child-safety-and-talent-in-the-local-games-sector/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-07T17:28:00",
+      "fetched_at": "2026-12-08T02:07:30",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA 6",
+          "desc": "侠盗猎车手系列新作，被引用为展示游戏巨大流行度及经济文化意义的例子。"
+        }
+      ]
+    },
+    {
+      "id": "21c3a5a188",
+      "title": "CD PROJEKT RED 对收购其他公司持开放态度，但不计划出售自身",
+      "zh_desc": "CD PROJEKT RED CFO 谈及并购策略，表示未来可能收购其他公司但不计划出售自身；属于游戏公司动态，对休闲手游直接参考有限。",
+      "url": "https://gameworldobserver.com/2026/12/07/cd-projekt-red-is-open-to-acquiring-other-companies-but-does-not-plan-to-sell-itself",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T11:46:12",
+      "fetched_at": "2026-12-08T02:07:30",
+      "lang": "en",
+      "games": [
+        {
+          "name": "The Witcher 3: Wild Hunt — Remastered",
+          "desc": "《巫师3：狂猎》的重制版本，在文章配图说明中被明确提及。"
+        }
+      ]
+    },
     {
       "id": "d511b37bdb",
       "title": "行业老兵 Bing Gordon 与 Danny Bilson 谈 GTA 6、Saints Row 及游戏设计的永恒价值",
