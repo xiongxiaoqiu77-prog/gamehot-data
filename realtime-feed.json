@@ -1,6 +1,162 @@
 {
-  "updated_at": "2026-12-07T22:53:25",
+  "updated_at": "2026-12-08T00:30:03",
   "articles": [
+    {
+      "id": "662b65d47b",
+      "title": "过去四年超200家游戏工作室关闭，其中89%位于北美和欧洲",
+      "zh_desc": "过去四年全球超过200家游戏工作室关闭，89%集中在北美和欧洲；相比之下2017-2021年仅58家。行业收缩对休闲游戏公司的招聘、外包和并购环境形成压力，值得关注。",
+      "url": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-07T15:04:50",
+      "fetched_at": "2026-12-08T00:30:03",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "886de63019",
+      "title": "英国《2025年就业权利法案》：不公平解雇改革临近，将改变游戏公司招聘、管理和离职方式",
+      "zh_desc": "系列文章第三篇分析《2025年就业权利法案》对英国游戏企业用工的影响，重点涉及不公平解雇改革。对在英国有团队的休闲游戏公司有合规和人力资源管理参考价值。",
+      "url": "https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismissal-reform-is-almost-here-and-it-will-change-how-games-companies-hire-manage-and-part-ways-with-staff",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T09:00:00",
+      "fetched_at": "2026-12-08T00:30:03",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "7c1bc77bdb",
+      "title": "Playrix悄然大幅裁员，目标从4500人削减至900人以下",
+      "zh_desc": "Playrix曾在2022年达到4500人规模，管理层如今希望将员工数压到900人以下，并于10月进行了新一轮裁减。作为消除类头部厂商，其大幅收缩反映休闲手游市场的成本与增长压力。",
+      "url": "https://mobilegamer.biz/playrix-quietly-slashes-workforce-as-it-aims-to-get-from-4500-staff-to-under-900/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-07T13:01:53",
+      "fetched_at": "2026-12-08T00:30:03",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Cafescapes: Match & Story",
+          "desc": "Playrix新近软发布的三消解谜加装修/装饰元游戏手游。"
+        },
+        {
+          "name": "Snowbound Adventure",
+          "desc": "Playrix新近软发布的三消解谜加装修/装饰元游戏手游。"
+        },
+        {
+          "name": "Homescapes",
+          "desc": "Playrix旗下三消加房屋翻新/装饰手游，与《Gardenscapes》《Township》共同贡献约每月9600万美元内购收入。"
+        },
+        {
+          "name": "Gardenscapes",
+          "desc": "Playrix旗下三消加花园翻新/装饰手游，是公司主要营收产品之一。"
+        },
+        {
+          "name": "Township",
+          "desc": "Playrix旗下城镇建造/经营手游，与《Gardenscapes》《Homescapes》同为公司主要营收产品。"
+        }
+      ]
+    },
+    {
+      "id": "166476ddfc",
+      "title": "Spyke、Agave与Heron创始人加入PGC London土耳其力量座谈会",
+      "zh_desc": "土耳其三家领先手游公司Spyke Games、Agave Games和Heron Games的创始人将与投资人Akin Babayigit在PGC London同台。对关注新兴休闲手游团队和土耳其生态的从业者有会议信息价值。",
+      "url": "https://www.pocketgamer.biz/turkiye-power-panel-spyke-agave-heron-pgc-london/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T15:42:00",
+      "fetched_at": "2026-12-08T00:30:03",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Find the Cat",
+          "desc": "Agave Games旗下移动游戏，是该公司2024年底完成1800万美元A轮融资时被提及的产品。"
+        }
+      ]
+    },
+    {
+      "id": "188ec1069f",
+      "title": "英国政府要求加强对儿童的开箱保护",
+      "zh_desc": "英国政府委托研究调查了2300多名家长和近2500名儿童，发现现有开箱保护措施未充分保护儿童，因此要求行业加强保护。对手游开箱/抽卡变现和合规设计有直接影响。",
+      "url": "https://www.pocketgamer.biz/uk-government-demands-stronger-loot-box-protections-for-children/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-07T15:38:00",
+      "fetched_at": "2026-12-08T00:30:03",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "dc52fa6e87",
+      "title": "EA扩大与Coda合作，为EA App引入25种本地支付方式",
+      "zh_desc": "EA与Coda扩大合作，在亚洲和中东九个市场为EA App接入25种本地支付方式，并支持本地货币购买。该动态对游戏支付本地化和新兴市场变现策略有参考意义。",
+      "url": "https://www.pocketgamer.biz/ea-expands-coda-partnership-to-bring-25-local-payment-methods-to-ea-app/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T12:43:00",
+      "fetched_at": "2026-12-08T00:30:03",
+      "lang": "en",
+      "games": [
+        {
+          "name": "EA Sports FC",
+          "desc": "EA旗下足球体育游戏系列，可在EA App购买、下载和启动。"
+        },
+        {
+          "name": "Battlefield",
+          "desc": "EA旗下射击游戏系列，可在EA App购买、下载和启动。"
+        },
+        {
+          "name": "Apex Legends",
+          "desc": "EA旗下免费英雄射击/大逃杀游戏，可在EA App获取。"
+        },
+        {
+          "name": "The Sims",
+          "desc": "EA旗下生活模拟游戏系列，可在EA App购买和管理内容。"
+        }
+      ]
+    },
+    {
+      "id": "965b5bd41f",
+      "title": "Hot Five：Helix开放广告网络、Monster Hunter Outlanders收入2000万美元、Monopoly Go让Chris Evans与Scarlett Johansson重聚",
+      "zh_desc": "一周手游要闻汇总，涵盖Helix开放广告网络、Monster Hunter Outlanders收入表现，以及Monopoly Go的明星营销campaign。Monopoly Go的代言人联动对休闲手游品牌营销有参考价值。",
+      "url": "https://www.pocketgamer.biz/hot-five-helix-opens-ad-network-monster-hunter-outlanders-makes-20m-and-monopoly-go-reunites-chris-evans-and-scarlett-johansson/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-07T11:10:00",
+      "fetched_at": "2026-12-08T00:30:03",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Monopoly Go!",
+          "desc": "移动端大富翁主题社交棋盘游戏，通过明星广告和Doomsday联动活动突出社交玩法。"
+        },
+        {
+          "name": "Monster Hunter Outlanders",
+          "desc": "怪物猎人IP移动游戏，首月iOS/Android净玩家支出约2000万美元，采用高级货币、战斗通行证和抽卡变现。"
+        }
+      ]
+    },
+    {
+      "id": "f5728e0e37",
+      "title": "Almedia 2026年收入突破10亿美元",
+      "zh_desc": "柏林公司Almedia靠Freecash在2026年实现超过10亿美元收入，成立六年即达到该里程碑，且自成立以来保持盈利、未依赖外部融资。其激励广告和用户增长模式对手游买量与变现生态有参考意义。",
+      "url": "https://www.pocketgamer.biz/almedia-surpasses-1bn-in-revenue-for-2026/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-07T11:00:00",
+      "fetched_at": "2026-12-08T00:30:03",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "c97c399e36",
       "title": "GTA VI 与 Take-Two 的发布后未来",
