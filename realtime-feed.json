@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-05T05:21:55",
+  "updated_at": "2026-12-07T09:30:41",
   "articles": [
+    {
+      "id": "aa9f574373",
+      "title": "手游 D2C 收入揭秘与 UGC 的 AI 游戏创作玩法 | Week in Mobile Games 播客",
+      "zh_desc": "本期播客讨论手游 D2C 收入最新数据、UGC 与 AI 游戏创作等本周行业动态。适合从业者快速了解手游市场与变现趋势，但并非深度设计拆解。",
+      "url": "https://www.pocketgamer.biz/mobile-gamings-d2c-revenue-revealed-and-ugcs-ai-game-creation-play-week-in-mobile-games-podcast/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-06T15:00:00",
+      "fetched_at": "2026-12-07T09:30:41",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Angry Birds",
+          "desc": "经典移动游戏系列，文章提及其向UGC平台扩展并推进跨媒体布局。"
+        },
+        {
+          "name": "Monster Hunter Outlanders",
+          "desc": "怪物猎人IP手游，文章提及其上线首月收入达到2000万美元。"
+        }
+      ]
+    },
     {
       "id": "a4380f7c72",
       "title": "使用 Godot Engine 的开发者现在无需通过 W4 Games 即可移植到主机",
