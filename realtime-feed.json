@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-08T01:02:39",
+  "updated_at": "2026-12-08T01:34:58",
   "articles": [
+    {
+      "id": "d511b37bdb",
+      "title": "行业老兵 Bing Gordon 与 Danny Bilson 谈 GTA 6、Saints Row 及游戏设计的永恒价值",
+      "zh_desc": "访谈围绕延期一年的游戏往往更糟、GTA 6 与 Saints Row 等案例展开，并讨论毕业生技能、好莱坞式制作模式和 AI 对开发的影响。内容属行业观点与制作管理讨论，对休闲游戏从业者仅有间接参考价值。",
+      "url": "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T17:20:50",
+      "fetched_at": "2026-12-08T01:34:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA 6（Grand Theft Auto 6）",
+          "desc": "开放世界游戏，文中称其经多年延期打磨而达到近乎完美的完成度。"
+        },
+        {
+          "name": "Saints Row",
+          "desc": "文章回顾该系列从巅峰走向衰落的历程。"
+        },
+        {
+          "name": "Sid Meier's Alpha Centauri",
+          "desc": "EA 曾发行的 Firaxis 作品，文中作为 Sid Meier 相关项目被提及。"
+        },
+        {
+          "name": "Civilisation（Civilization）",
+          "desc": "Sid Meier 创作的策略游戏系列，文中提及其创作者曾长期尝试恐龙题材游戏。"
+        }
+      ]
+    },
     {
       "id": "43a76408f6",
       "title": "Epic称Drake的Fortnite演唱会吸引超1900万同时在线用户，创游戏史上最大活动纪录",
