@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-08T02:07:30",
+  "updated_at": "2026-12-08T02:39:46",
   "articles": [
+    {
+      "id": "26cec56aa5",
+      "title": "Rockstar 将 GTA 6 开发档案捐赠给法国国家图书馆",
+      "zh_desc": "Rockstar 向法国国家图书馆捐赠了 GTA 6 相关文档、草图、音乐和开发资料。该消息属于主机/开放世界大作的公司与文化遗产新闻，对三消/休闲手游的设计、运营和变现直接参考价值有限。",
+      "url": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T09:28:20",
+      "fetched_at": "2026-12-08T02:39:46",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI（GTA 6）",
+          "desc": "Rockstar 开发的开放世界动作冒险游戏，文章围绕其开发档案捐赠、配乐及发售表现展开。"
+        }
+      ]
+    },
     {
       "id": "9726d7e14c",
       "title": "英国政府启动游戏产业现状调查",
