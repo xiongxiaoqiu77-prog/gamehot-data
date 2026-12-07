@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-08T00:30:03",
+  "updated_at": "2026-12-08T01:02:39",
   "articles": [
+    {
+      "id": "43a76408f6",
+      "title": "Epic称Drake的Fortnite演唱会吸引超1900万同时在线用户，创游戏史上最大活动纪录",
+      "zh_desc": "Fortnite「Out of Time」章节收官活动以Drake虚拟演唱会压轴，同时在线用户突破1900万，刷新游戏内活动纪录。对休闲游戏从业者而言，这是观察大型LiveOps事件如何通过明星IP联动、章节节点制造流量峰值的典型案例，可作为活动节奏与内容排期的参考。",
+      "url": "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T12:26:00",
+      "fetched_at": "2026-12-08T01:02:39",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Fortnite",
+          "desc": "Epic Games旗下的大逃杀/沙盒生存游戏，支持跨平台并常举办大型虚拟演唱会与赛季活动。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容为主的游戏平台，支持玩家创建和参与虚拟世界及演唱会等活动。"
+        }
+      ]
+    },
+    {
+      "id": "00d81ac765",
+      "title": "Cognition收购健身手游开发商Talofa Games，正式进军游戏行业",
+      "zh_desc": "AI工具公司Cognition收购健身手游开发商Talofa Games，其创始人Jenny Xu将以Devin for Gaming切入游戏AI应用。文章展示了AI Agent在移动游戏研发与运营中的落地尝试，对关注AI降本增效的手游团队有一定参考价值。",
+      "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T12:15:00",
+      "fetched_at": "2026-12-08T01:02:39",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Monster Walk",
+          "desc": "Talofa Games开发的健身走路手游，采用计步器机制鼓励玩家日常步行。"
+        },
+        {
+          "name": "Run Legends",
+          "desc": "Talofa Games于2023年推出的健身手游，将运动与游戏玩法结合。"
+        },
+        {
+          "name": "Pokémon Go",
+          "desc": "Niantic开发的基于地理位置的AR手游，以在现实世界中捕捉宝可梦为核心玩法。"
+        }
+      ]
+    },
+    {
+      "id": "6152baf7f7",
+      "title": "Fortnite再创数字演唱会纪录：Drake活动吸引超1900万玩家",
+      "zh_desc": "Fortnite「Out of Time」活动以Drake登场收尾，超过1900万玩家参与，创下数字演唱会新纪录。可作为大体量游戏如何用明星IP与限时事件撬动用户回流的行业样本，但与休闲消除品类的直接相关性有限。",
+      "url": "https://www.pocketgamer.biz/fortnite-sets-digital-concert-record-as-drake-event-draws-over-19m-players/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-07T11:52:00",
+      "fetched_at": "2026-12-08T01:02:39",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Fortnite",
+          "desc": "Epic Games旗下的大逃杀游戏，以跨平台游玩、赛季更新和大型数字演唱会活动著称。"
+        }
+      ]
+    },
     {
       "id": "662b65d47b",
       "title": "过去四年超200家游戏工作室关闭，其中89%位于北美和欧洲",
