@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-07T09:30:41",
+  "updated_at": "2026-12-07T22:53:25",
   "articles": [
+    {
+      "id": "c97c399e36",
+      "title": "GTA VI 与 Take-Two 的发布后未来",
+      "zh_desc": "文章围绕 Rockstar 宣布的 GTA VI 首日 37.9 亿美元零售额展开，并结合 Take-Two 年报分析 GTA 系列在 FY2014-FY2026 约 85% 的收入来自长期运营。它讨论 GTA VI 发布后的商业化与内容更新前景，可为休闲游戏团队提供 AAA 长线运营的侧面参照，但与三消/消除玩法不直接相关。",
+      "url": "https://naavik.co/weekly-digest/gta-vi-and-take-twos-post-launch-future/",
+      "source": "Naavik",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-06T14:04:42",
+      "fetched_at": "2026-12-07T22:53:25",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA VI",
+          "desc": "Rockstar 的 GTA 系列新作，文章称其首日零售额达 37.9 亿美元，并被视为 Take-Two 未来十年增长的核心。"
+        },
+        {
+          "name": "GTA V",
+          "desc": "开放世界动作冒险游戏，文章称其三天销售额破 10 亿美元，终身销量近 2.35 亿份。"
+        },
+        {
+          "name": "GTA Online",
+          "desc": "GTA V 的在线服务模式，玩家可组队抢劫、经营业务、收集车辆房产，并通过定期更新和鲨鱼卡持续创收。"
+        },
+        {
+          "name": "Roco Kingdom: World",
+          "desc": "移动游戏，文章仅引用其中国 iOS 日收入数据（来源 Sensor Tower），未展开介绍类型与玩法。"
+        }
+      ]
+    },
     {
       "id": "aa9f574373",
       "title": "手游 D2C 收入揭秘与 UGC 的 AI 游戏创作玩法 | Week in Mobile Games 播客",
