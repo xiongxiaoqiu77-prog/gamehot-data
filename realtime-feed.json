@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-09T01:41:55",
+  "updated_at": "2026-12-09T03:51:58",
   "articles": [
+    {
+      "id": "75087dc28e",
+      "title": "Camouflaj 在 Meta 濒临关停后重整旗鼓",
+      "zh_desc": "报道 Camouflaj 在接近被 Meta 关停后如何恢复并继续推进项目，属于工作室与公司动态类资讯。对休闲游戏玩法、数值和变现没有直接拆解价值，从业者可作行业组织变化参考。",
+      "url": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T19:25:48",
+      "fetched_at": "2026-12-09T03:51:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Batman: Arkham Shadow",
+          "desc": "Camouflaj 开发的《蝙蝠侠》VR 动作冒险游戏。"
+        },
+        {
+          "name": "Marvel's Iron Man VR",
+          "desc": "Camouflaj 开发的《钢铁侠》VR 动作游戏。"
+        },
+        {
+          "name": "République",
+          "desc": "Camouflaj 开发的潜行/动作冒险游戏。"
+        },
+        {
+          "name": "Lumines Arise",
+          "desc": "Enhance 的音乐解谜游戏，Camouflaj 将推出其 Meta Quest 3 版本。"
+        }
+      ]
+    },
+    {
+      "id": "8532c3086a",
+      "title": "育碧开发者在 Rayman 新作中暗藏反 AI 信息",
+      "zh_desc": "Rayman Legends: Retold 被发现藏有可触发反 AI 文本的隐藏代码，表达对用 AI 替代人类开发者的抗议。该文反映游戏行业 AI 与劳工议题，但与休闲手游设计运营关联有限。",
+      "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T19:16:10",
+      "fetched_at": "2026-12-09T03:51:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Rayman Legends: Retold",
+          "desc": "育碧的新《雷曼》平台游戏，因隐藏反 AI 信息代码而被发现（正文亦写作 Rayman Legends: Untold）。"
+        }
+      ]
+    },
     {
       "id": "d39d11dc94",
       "title": "BAFTA 游戏奖长名单公布：HORSES、Mixtape、Big Walk 和 Galactic Racer 与 GTA 6、Ocarina of Time 一同入围",
