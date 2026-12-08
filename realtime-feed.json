@@ -1,6 +1,248 @@
 {
-  "updated_at": "2026-12-08T04:47:44",
+  "updated_at": "2026-12-09T00:35:32",
   "articles": [
+    {
+      "id": "1b8eee15b9",
+      "title": "IGN Entertainment 将于二月推出独立游戏展示活动，覆盖 IGN、Eurogamer 和 Rock Paper Shotgun",
+      "zh_desc": "在 Valve 取消二月 Steam Next Fest 后，IGN 推出独立游戏展示与媒体报道组合。对休闲游戏发行与营销节奏有间接参考。",
+      "url": "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T15:00:20",
+      "fetched_at": "2026-12-09T00:35:32",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "4d8fc8d2c4",
+      "title": "英国社交媒体禁令将游戏排除在外，但禁止16岁以下用户使用 YouTube、Twitch 和 Discord",
+      "zh_desc": "英国将于2027年5月26日实施未成年人社交媒体禁令，游戏被豁免但直播与社区平台受限。对休闲手游用户获取、社区运营和广告合规有间接影响。",
+      "url": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T12:55:50",
+      "fetched_at": "2026-12-09T00:35:32",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "624c15f775",
+      "title": "11月全球手游收入榜：Roblox、Monopoly Go、Gossip Harbor、Honor of Kings 等",
+      "zh_desc": "AppMagic 榜单显示 Honor of Kings 大幅下滑、Pokémon Go 上涨，Royal Match 与 Candy Crush 等三消竞品收入下降。对监测休闲品类头部变现趋势和竞品表现有参考价值。",
+      "url": "https://mobilegamer.biz/novembers-top-grossing-mobile-game-chart-roblox-monopoly-go-gossip-harbor-honor-of-kings-more/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-08T11:18:25",
+      "fetched_at": "2026-12-09T00:35:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Roblox",
+          "desc": "UGC 沙盒游戏平台，11月 IAP 收入约7700万美元居首，但环比下降。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "Scopely 的大富翁主题休闲棋盘手游，11月收入约7300万美元排名第二。"
+        },
+        {
+          "name": "Gossip Harbor",
+          "desc": "Microfun 的合并/剧情类手游，11月收入约7000万美元排名第三。"
+        },
+        {
+          "name": "Honor of Kings",
+          "desc": "腾讯的 MOBA 手游，11月收入约6300万美元，因年度性下滑排名第四。"
+        },
+        {
+          "name": "Royal Match",
+          "desc": "Dream Games 的三消益智手游，11月收入约5800万美元排名第五。"
+        },
+        {
+          "name": "Candy Crush Saga",
+          "desc": "King/Microsoft 的三消益智手游，11月收入约5100万美元排名第六。"
+        },
+        {
+          "name": "Pokémon Go",
+          "desc": "Scopely 的 AR 定位捕捉宝可梦手游，11月收入约5000万美元排名第七并出现增长。"
+        },
+        {
+          "name": "Whiteout Survival",
+          "desc": "Century Games 的冰雪生存策略手游，11月收入约4800万美元排名第八。"
+        },
+        {
+          "name": "Kingshot",
+          "desc": "Century Games 的移动策略游戏，11月收入约3900万美元排名第九。"
+        },
+        {
+          "name": "Coin Master",
+          "desc": "Moon Active 的社交老虎机/村庄建造手游，11月收入约3800万美元排名第十。"
+        }
+      ]
+    },
+    {
+      "id": "28658dbe52",
+      "title": "11月手游下载榜：Free Fire、Block Blast、Roblox、PUBG Mobile Flash 等",
+      "zh_desc": "AppMagic 下载榜显示吃鸡品类强势，Free Fire 全球下载第一。可了解休闲与超休闲流量格局，但对三消设计拆解价值有限。",
+      "url": "https://mobilegamer.biz/novembers-mobile-game-download-chart-free-fire-block-blast-roblox-pubg-mobile-flash-more/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-08T09:35:38",
+      "fetched_at": "2026-12-09T00:35:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Free Fire: Storm Arena",
+          "desc": "Garena 的大逃杀射击手游，11月下载约3330万居首，印度市场增长显著。"
+        },
+        {
+          "name": "Block Blast",
+          "desc": "Hungry Studio 的方块消除益智手游，11月下载约2320万排名第二。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "UGC 沙盒游戏平台，11月下载约2130万排名第三。"
+        },
+        {
+          "name": "PUBG Mobile Flash",
+          "desc": "腾讯的轻量版大逃杀手游，11月下载约1640万排名第四，受新兴市场推动。"
+        },
+        {
+          "name": "Bus Fever Party",
+          "desc": "Lumi Games 的休闲手游，11月下载约1490万并连续第三个月进入前十。"
+        },
+        {
+          "name": "Paper.io 2",
+          "desc": "Voodoo 的 io 类占地竞技手游，11月下载约1400万，创2019年1月以来最佳。"
+        },
+        {
+          "name": "Meowdoku",
+          "desc": "Oakever/Learnings 的猫咪主题数独/益智手游，11月下载约1200万。"
+        },
+        {
+          "name": "Subway Surfers",
+          "desc": "Miniclip/Tencent 的跑酷手游，11月下载约1150万。"
+        },
+        {
+          "name": "Ludo King",
+          "desc": "Gametion 的 Ludo 棋盘社交手游，11月下载约1130万。"
+        },
+        {
+          "name": "Sheru Bhai Life Simulator",
+          "desc": "Skorax 的生活模拟手游，11月新入榜下载约1010万。"
+        }
+      ]
+    },
+    {
+      "id": "8aa31bfc44",
+      "title": "2026年手游市场：为何整体下滑而益智品类仍在增长",
+      "zh_desc": "文章引用2026年1-11月数据：手游IAP支出同比下降4.9%、下载下降10%，但puzzle收入增长15%、下载增长3%。对理解休闲益智品类增长动力、赛道机会与市场结构有较高参考价值。",
+      "url": "https://www.pocketgamer.biz/the-mobile-games-market-in-2026-why-puzzle-is-growing-while-the-market-declines/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 8,
+      "published_at": "2026-12-08T15:45:00",
+      "fetched_at": "2026-12-09T00:35:32",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "2cb02236c8",
+      "title": "英国将电子游戏豁免于16岁以下社交媒体禁令，2027年5月26日生效",
+      "zh_desc": "英国提高社交媒体最低年龄至16岁，但游戏被明确排除。对面向未成年人的手游社区、广告与合规策略有参考意义。",
+      "url": "https://www.pocketgamer.biz/uk-exempts-video-games-from-under-16s-social-media-ban/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T15:40:00",
+      "fetched_at": "2026-12-09T00:35:32",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "1230007c72",
+      "title": "Playrix 据报将员工从4,500人裁至不足900人",
+      "zh_desc": "Gardenscapes 与 Township 开发商 Playrix 大幅裁员，并转向 AI 工具自动化更多工作。对休闲手游研发组织效率、成本结构与AI应用有重要参考。",
+      "url": "https://www.pocketgamer.biz/playrix-reportedly-cutting-staff-from-4500-to-under-900/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-08T15:35:00",
+      "fetched_at": "2026-12-09T00:35:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Gardenscapes",
+          "desc": "Playrix 的三消/装饰类手游。"
+        },
+        {
+          "name": "Township",
+          "desc": "Playrix 的城镇建造/农场经营手游。"
+        }
+      ]
+    },
+    {
+      "id": "a36d97a220",
+      "title": "Infinity Nikki 两年移动端玩家支出接近7,000万美元",
+      "zh_desc": "AppMagic 估算其移动端净收入达6,790万美元，未计网页商店、PC和PS5版本。与三消/消除品类关联较弱，但可观察内容型手游长线变现。",
+      "url": "https://www.pocketgamer.biz/infinity-nikki-nears-70m-in-player-spending-in-two-years-on-mobile/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T12:45:00",
+      "fetched_at": "2026-12-09T00:35:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Infinity Nikki",
+          "desc": "Infold Games 的开放世界换装 RPG，移动端两年净收入约6790万美元，3.0版本带动日收入飙升。"
+        }
+      ]
+    },
+    {
+      "id": "3d6021d1c3",
+      "title": "Riot Games 将 League of Legends 和 Teamfight Tactics 带到 Roblox",
+      "zh_desc": "Riot 将于12月9日推出 Roblox 原生版本，免费登陆移动、PC和主机。反映大IP进军UGC平台，但与休闲消除品类关联有限。",
+      "url": "https://www.pocketgamer.biz/riot-games-brings-league-of-legends-and-teamfight-tactics-to-roblox/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T12:03:00",
+      "fetched_at": "2026-12-09T00:35:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "League of Legends: Wreck the Nexus",
+          "desc": "Riot 与 Twin Atlas 为 Roblox 平台原生开发的 LoL 快节奏版本，12月9日免费上线。"
+        },
+        {
+          "name": "Teamfight Tactics: Spatula Smackdown",
+          "desc": "Riot 与 Twin Atlas 为 Roblox 平台原生开发的 TFT 版本，12月9日免费上线。"
+        },
+        {
+          "name": "League of Legends",
+          "desc": "原版 MOBA，是 Roblox 改编版的核心玩法来源。"
+        },
+        {
+          "name": "Teamfight Tactics",
+          "desc": "原版自走棋，是 Roblox 改编版的核心玩法来源。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "UGC 游戏平台，Riot 的改编版将登陆该平台并覆盖移动、PC 和主机。"
+        },
+        {
+          "name": "Creatures of Sonaria",
+          "desc": "Twin Atlas 开发的 Roblox 游戏，文章作为工作室背景提及。"
+        },
+        {
+          "name": "World // Zero",
+          "desc": "Twin Atlas 开发的 Roblox 游戏，文章作为工作室背景提及。"
+        }
+      ]
+    },
     {
       "id": "535a168436",
       "title": "Zynga CPO：我的日常就是被拒绝",
