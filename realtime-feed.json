@@ -1,6 +1,92 @@
 {
-  "updated_at": "2026-12-09T03:51:58",
+  "updated_at": "2026-12-09T06:00:29",
   "articles": [
+    {
+      "id": "3019b5572f",
+      "title": "Biddy Blas 在《Grand Theft Auto VI》主导的 BAFTA 提名中表现亮眼",
+      "zh_desc": "BAFTA 游戏奖提名公布，提名名单以《Grand Theft Auto VI》为焦点，Biddy Blas 表现突出。属于游戏行业奖项资讯，对休闲手游玩法、变现或 LiveOps 无直接分析价值。",
+      "url": "https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T21:42:35",
+      "fetched_at": "2026-12-09T06:00:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Star Wars: Galactic Racer",
+          "desc": "Fuse Games/Secret Mode 的《星球大战》题材竞速游戏，角色 Biddy Blas 因 BAFTA 提名受到关注。"
+        },
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "Rockstar Games 的开放世界犯罪动作游戏，主导本届 BAFTA 提名。"
+        },
+        {
+          "name": "007 First Light",
+          "desc": "IO Interactive 的詹姆斯·邦德题材动作冒险游戏，获 BAFTA 多项提名。"
+        },
+        {
+          "name": "Control Resonant",
+          "desc": "Remedy Entertainment 的科幻超能力动作游戏，获 BAFTA 多项提名。"
+        },
+        {
+          "name": "Big Walk",
+          "desc": "House House 的步行探索/合作类游戏，入围 BAFTA 提名讨论。"
+        },
+        {
+          "name": "Mixtape",
+          "desc": "Beethoven & Dinosaur 的音乐主题叙事冒险游戏，获 BAFTA 动画提名。"
+        },
+        {
+          "name": "Pragmata",
+          "desc": "Capcom 的科幻动作游戏，入围 BAFTA 提名名单。"
+        },
+        {
+          "name": "Resident Evil Requiem",
+          "desc": "Capcom 的生存恐怖游戏，获 BAFTA 提名。"
+        },
+        {
+          "name": "Forza Horizon 6",
+          "desc": "Playground Games 的开放世界竞速游戏，入围 BAFTA 提名名单。"
+        },
+        {
+          "name": "Call of Duty: Modern Warfare 4",
+          "desc": "Infinity Ward/Activision 的现代军事射击游戏，获 BAFTA 动画提名。"
+        },
+        {
+          "name": "Blood of the Dawnwalker",
+          "desc": "Rebel Wolves 的黑暗奇幻动作角色扮演游戏，入围 BAFTA 提名名单。"
+        },
+        {
+          "name": "PUBG: Battlegrounds",
+          "desc": "Brendan Greene 创作的大逃杀射击游戏，文中相关新闻提及。"
+        },
+        {
+          "name": "Cairn",
+          "desc": "The Game Bakers 的攀岩生存冒险游戏，获 BAFTA 动画提名。"
+        },
+        {
+          "name": "Wardogs",
+          "desc": "Bulkhead 的战争/战术射击类游戏，入围 BAFTA 提名名单。"
+        },
+        {
+          "name": "Star Wars Zero Company",
+          "desc": "BitReactor 的《星球大战》题材游戏，入围 BAFTA 提名名单。"
+        },
+        {
+          "name": "Mouse: P.I. For Hire",
+          "desc": "Fumi Games/PlaySide Studios 的复古卡通风格侦探射击游戏，获 BAFTA 动画提名。"
+        },
+        {
+          "name": "Onimusha: Way of the Sword",
+          "desc": "Capcom 的武士题材动作游戏，获 BAFTA 动画提名。"
+        },
+        {
+          "name": "Phantom Blade Zero",
+          "desc": "S-GAME 的武侠题材动作游戏，获 BAFTA 动画提名。"
+        }
+      ]
+    },
     {
       "id": "75087dc28e",
       "title": "Camouflaj 在 Meta 濒临关停后重整旗鼓",
