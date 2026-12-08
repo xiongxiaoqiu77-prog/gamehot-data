@@ -1,6 +1,128 @@
 {
-  "updated_at": "2026-12-09T00:35:32",
+  "updated_at": "2026-12-09T01:08:54",
   "articles": [
+    {
+      "id": "3cea249769",
+      "title": "暴雪老兵 Rob Pardo 的工作室在游戏上线十一天后宣布关闭",
+      "zh_desc": "Bonfire Studios 在首款游戏 Arkheron 上线后仅 11 天便宣布关闭，结束 Rob Pardo 离开暴雪后长达十年的创业历程。文章呈现新工作室首作未获市场关注后的快速失败，对评估产品上线表现与资金风险有参考意义。",
+      "url": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T16:23:45",
+      "fetched_at": "2026-12-09T01:08:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Arkheron",
+          "desc": "团队PvP游戏，Bonfire Studios首作，上线约11天后因收入不足宣布关闭。"
+        },
+        {
+          "name": "Starcraft",
+          "desc": "科幻即时战略游戏，文中提及Rob Pardo曾参与设计。"
+        },
+        {
+          "name": "Starcraft: Brood War",
+          "desc": "《星际争霸》资料片，文中提及Rob Pardo曾参与设计。"
+        },
+        {
+          "name": "Warcraft III: Reign of Chaos",
+          "desc": "奇幻即时战略游戏，文中提及Rob Pardo曾参与设计。"
+        },
+        {
+          "name": "World of Warcraft",
+          "desc": "大型多人在线角色扮演游戏，文中提及Rob Pardo曾参与设计。"
+        }
+      ]
+    },
+    {
+      "id": "2789fa0ca6",
+      "title": "Square Enix Collective 重启，将合作日本以外地区内容",
+      "zh_desc": "Square Enix 重新启动面向 A 到 AA 游戏的发行与投资标签 Square Enix Collective，明确希望与日本以外地区的内容团队合作。对关注中小体量游戏发行、投资和海外合作机会的从业者有资讯价值。",
+      "url": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T11:26:30",
+      "fetched_at": "2026-12-09T01:08:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Vaultbreakers",
+          "desc": "BetaDwarf开发的动作RPG，获Square Enix投资并成为Collective重启后的发行合作项目。"
+        },
+        {
+          "name": "PowerWash Simulator",
+          "desc": "清洁模拟游戏，文中提及Square Enix Collective曾与FuturLab就该IP合作。"
+        }
+      ]
+    },
+    {
+      "id": "e2d3605ea2",
+      "title": "前暴雪 CCO 宣布 Bonfire Studios 因资金耗尽关闭",
+      "zh_desc": "Rob Pardo 宣布其创办的 Bonfire Studios 关闭，首款作品 Arkheron 将于 2026 年 12 月 31 日下线。事件反映新工作室在产品未起量后面临的资金与运营压力，但与休闲消除品类直接关联有限。",
+      "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T09:09:00",
+      "fetched_at": "2026-12-09T01:08:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Arkheron",
+          "desc": "团队PvP游戏，Bonfire Studios首作，2026年Early Access上线后因玩家和收入不足将停服。"
+        }
+      ]
+    },
+    {
+      "id": "27c8fc08fe",
+      "title": "欧盟依据 DMA 将 Amazon 和 Microsoft 指定为云服务守门人",
+      "zh_desc": "欧盟委员会首次把 AWS 和 Microsoft Azure 纳入《数字市场法》的云服务守门人监管，并给出六个月合规期。对依赖云基础设施的游戏与手游公司而言，需关注云服务选择、合规成本和平台政策变化。",
+      "url": "https://www.pocketgamer.biz/eu-designates-amazon-and-microsoft-as-cloud-gatekeepers-under-dma/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T12:19:00",
+      "fetched_at": "2026-12-09T01:08:54",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "2ccb366d96",
+      "title": "PG Connects London 2027 上我们期待的五个专场",
+      "zh_desc": "Pocket Gamer Connects London 2027 将于 1 月 18-19 日举行，24 个主题轨道覆盖获客、Web Store 等手游话题。文章推荐五个值得关注的专场，可作为从业者安排行业学习和商务会面的参考。",
+      "url": "https://www.pocketgamer.biz/five-sessions-were-looking-forward-to-at-pg-connects-london-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T09:30:00",
+      "fetched_at": "2026-12-09T01:08:54",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "d76aeefeae",
+      "title": "Bonfire Studios 将在首款游戏上线后几乎立即关闭",
+      "zh_desc": "报道称 Bonfire Studios 首款团队 PvP 动作游戏 Arkheron 进入抢先体验后未能获得热度，联合创始人 Rob Pardo 宣布公司即将关闭。可作为观察新游上线表现、买量竞争与工作室现金流风险的行业案例。",
+      "url": "https://gameworldobserver.com/2026/12/08/bonfire-studios-will-close-almost-immediately-after-the-release-of-its-debut-game",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T13:53:53",
+      "fetched_at": "2026-12-09T01:08:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Arkheron",
+          "desc": "团队PvP动作游戏，Bonfire Studios首作，因上线后收入与受众不足将关闭服务器。"
+        },
+        {
+          "name": "World of Warcraft",
+          "desc": "大型多人在线角色扮演游戏，文中称Rob Pardo是其主要设计师之一。"
+        }
+      ]
+    },
     {
       "id": "1b8eee15b9",
       "title": "IGN Entertainment 将于二月推出独立游戏展示活动，覆盖 IGN、Eurogamer 和 Rock Paper Shotgun",
