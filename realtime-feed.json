@@ -1,6 +1,100 @@
 {
-  "updated_at": "2026-12-09T01:08:54",
+  "updated_at": "2026-12-09T01:41:55",
   "articles": [
+    {
+      "id": "d39d11dc94",
+      "title": "BAFTA 游戏奖长名单公布：HORSES、Mixtape、Big Walk 和 Galactic Racer 与 GTA 6、Ocarina of Time 一同入围",
+      "zh_desc": "60 款游戏入围 17 个类别，涵盖表演、艺术成就与游戏设计，既包括 GTA 6、Resident Evil Requiem 等大作，也有多款小体量作品。该资讯有助于了解行业评奖风向，但与休闲消除品类关联较弱。",
+      "url": "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-08T17:22:10",
+      "fetched_at": "2026-12-09T01:41:55",
+      "lang": "en",
+      "games": [
+        {
+          "name": "HORSES",
+          "desc": "Santa Ragione 开发的超现实恐怖游戏，因性内容从 Steam 下架后仍入围 Games Beyond Entertainment 长名单。"
+        },
+        {
+          "name": "Mixtape",
+          "desc": "Beethoven & Dinosaur 开发、Annapurna Interactive 发行的作品，入围最佳游戏与动画长名单。"
+        },
+        {
+          "name": "Big Walk",
+          "desc": "House House 开发的作品，入围最佳游戏与 Games Beyond Entertainment 长名单。"
+        },
+        {
+          "name": "Star Wars Galactic Racer（Galactic Racer）",
+          "desc": "星战题材竞速游戏，入围最佳游戏长名单。"
+        },
+        {
+          "name": "Grand Theft Auto VI（GTA 6）",
+          "desc": "Rockstar Games 的开放世界犯罪动作游戏，入围最佳游戏与动画长名单。"
+        },
+        {
+          "name": "Ocarina of Time",
+          "desc": "《塞尔达传说》系列经典动作冒险作品，标题中提及与本届 BAFTA 长名单一同出现。"
+        },
+        {
+          "name": "Resident Evil Requiem",
+          "desc": "生存恐怖游戏，文章列为 BAFTA 长名单热门作品并入围动画长名单。"
+        },
+        {
+          "name": "007: First Light",
+          "desc": "IO Interactive 开发的詹姆斯·邦德题材动作游戏，入围动画长名单。"
+        },
+        {
+          "name": "Mouse: P.I. For Hire",
+          "desc": "Fumi Games/PlaySide Studios 开发的侦探题材作品，入围动画长名单。"
+        },
+        {
+          "name": "Zero Parades: For Dead Spies",
+          "desc": "ZU/AM 继《Disco Elysium》后的作品，入围 Games Beyond Entertainment 长名单。"
+        },
+        {
+          "name": "Blood of the Dawnwalker",
+          "desc": "Rebel Wolves 的首部作品，入围最佳游戏长名单。"
+        },
+        {
+          "name": "Control Resonant",
+          "desc": "Remedy Entertainment 的动作游戏，入围最佳游戏与动画长名单。"
+        },
+        {
+          "name": "Forza Horizon 6",
+          "desc": "开放世界竞速游戏，入围最佳游戏长名单。"
+        },
+        {
+          "name": "Cairn",
+          "desc": "The Game Bakers 开发的作品，入围动画与 Games Beyond Entertainment 长名单。"
+        },
+        {
+          "name": "Clive Barker's Hellraiser: Revival",
+          "desc": "《猛鬼追魂》恐怖题材作品，入围 Games Beyond Entertainment 长名单。"
+        },
+        {
+          "name": "Penguin Colony",
+          "desc": "入围 Games Beyond Entertainment 长名单的作品，文中未展开具体类型。"
+        },
+        {
+          "name": "Disco Elysium",
+          "desc": "侦探题材角色扮演游戏，文中作为 Zero Parades: For Dead Spies 的关联前作提及。"
+        },
+        {
+          "name": "Call of Duty: Modern Warfare 4",
+          "desc": "Infinity Ward/Activision 的射击游戏，入围动画长名单。"
+        },
+        {
+          "name": "Onimusha: Way of the Sword",
+          "desc": "Capcom 的动作游戏，入围动画长名单。"
+        },
+        {
+          "name": "Phantom Blade Zero",
+          "desc": "S-GAME 的动作游戏，入围动画长名单。"
+        }
+      ]
+    },
     {
       "id": "3cea249769",
       "title": "暴雪老兵 Rob Pardo 的工作室在游戏上线十一天后宣布关闭",
