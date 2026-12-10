@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-10T10:46:16",
+  "updated_at": "2026-12-10T11:53:29",
   "articles": [
+    {
+      "id": "536f571a99",
+      "title": "游戏公司难以阻止亚马逊上泛滥的劣质复古掌机",
+      "zh_desc": "MobileGamer.biz 讨论亚马逊上内置大量盗版游戏的复古掌机问题及法律治理难点。内容涉及移动/游戏硬件与版权合规，但不是三消玩法或变现分析。",
+      "url": "https://mobilegamer.biz/game-companies-cant-stop-the-flood-of-dodgy-retro-handhelds-sold-through-amazon/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T14:45:15",
+      "fetched_at": "2026-12-10T11:53:29",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "ebf95a98bf",
       "title": "AI 如何改写游戏移植规则",
