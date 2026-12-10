@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-10T11:53:29",
+  "updated_at": "2026-12-10T13:00:30",
   "articles": [
+    {
+      "id": "9431568347",
+      "title": "讣告：LucasArts 资深开发者 Hal Barwood 去世，享年 86 岁",
+      "zh_desc": "Hal Barwood 曾以电影人和顾问身份参与 LucasArts 多款经典游戏制作，近日去世。文章回顾其职业生涯；这属于游戏行业人物动态，对休闲手游设计与运营的直接参考有限。",
+      "url": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T15:29:36",
+      "fetched_at": "2026-12-10T13:00:30",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Indiana Jones and the Fate of Atlantis",
+          "desc": "一款由 Hal Barwood 参与制作的、重剧情驱动的图形冒险游戏，充分发挥了他的叙事与电影化表达功底。"
+        },
+        {
+          "name": "Monkey Island 2",
+          "desc": "LucasArts 的经典冒险游戏，Barwood 在该作制作名单中被提及并留下“works like crazy!”的工作口头禅。"
+        },
+        {
+          "name": "Indiana Jones and his Desktop Adventures",
+          "desc": "Barwood 在 LucasArts 后期投入的较小规模项目之一。"
+        },
+        {
+          "name": "Star Wars: Yoda Stories",
+          "desc": "Barwood 在 LucasArts 参与的较小规模项目之一。"
+        },
+        {
+          "name": "RTX: Red Rock",
+          "desc": "Barwood 结束 LucasArts 时期参与的作品。"
+        }
+      ]
+    },
+    {
+      "id": "6a94e6aedb",
+      "title": "Unreal Engine 如何帮助这位叙事设计师打造高质量作品集",
+      "zh_desc": "文章以案例形式说明游戏叙事设计师如何借助 Unreal Engine 扩展技术能力并完成作品集。内容对开发者技能成长有参考，但与休闲消除游戏的玩法、数值和变现关联较弱。",
+      "url": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece",
+      "source": "Game Developer",
+      "category": "泛游戏",
+      "score": 5,
+      "published_at": "2026-12-08T15:00:00",
+      "fetched_at": "2026-12-10T13:00:30",
+      "lang": "en",
+      "games": [
+        {
+          "name": "The Ghosts of Evelyn Stone: Beyond",
+          "desc": "作者在 Unreal Engine 学习过程中制作的叙事设计作品集原型，发布在 itch.io 上。"
+        }
+      ]
+    },
+    {
+      "id": "48616f78e6",
+      "title": "《South of Midnight》将被奥巴马媒体公司 Higher Ground Productions 改编为电视剧",
+      "zh_desc": "Compulsion Games 的《South of Midnight》将改编为电视剧，由 Barack and Michelle Obama 创立的 Higher Ground Productions 制作。这是游戏跨媒体改编动态，对休闲手游直接分析价值有限。",
+      "url": "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T08:19:50",
+      "fetched_at": "2026-12-10T13:00:30",
+      "lang": "en",
+      "games": [
+        {
+          "name": "South of Midnight",
+          "desc": "Compulsion Games 开发、以美国南方腹地民俗与主角 Hazel 为核心的动作冒险游戏，将被 Higher Ground Productions 改编为电视剧。"
+        },
+        {
+          "name": "Mass Effect",
+          "desc": "正在被 Amazon 改编的科幻角色扮演游戏 IP，文章提到编剧 Greg Rucka 也参与其改编项目。"
+        },
+        {
+          "name": "Contrast",
+          "desc": "Compulsion Games 拥有的游戏 IP 之一，随工作室管理层收购而回归开发者。"
+        },
+        {
+          "name": "We Happy Few",
+          "desc": "Compulsion Games 拥有的反乌托邦生存冒险游戏 IP，随工作室管理层收购而回归开发者。"
+        }
+      ]
+    },
+    {
+      "id": "e9a071b0b1",
+      "title": "IGDA Foundation 迎来 20 周年，发起 3 万美元筹款活动",
+      "zh_desc": "国际游戏开发者协会基金会庆祝成立 20 周年，并启动 3 万美元筹款目标，目前已筹集过半。该消息属于行业组织动态，与休闲游戏设计、运营和变现无直接关系。",
+      "url": "https://www.pocketgamer.biz/igda-foundation-marks-20th-anniversary-with-30000-fundraising-campaign/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T11:11:00",
+      "fetched_at": "2026-12-10T13:00:30",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "536f571a99",
       "title": "游戏公司难以阻止亚马逊上泛滥的劣质复古掌机",
