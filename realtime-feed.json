@@ -1,6 +1,426 @@
 {
-  "updated_at": "2026-12-09T06:32:37",
+  "updated_at": "2026-12-10T10:11:58",
   "articles": [
+    {
+      "id": "d479797b46",
+      "title": "Dressmaker 是地狱中的一杯水",
+      "zh_desc": "文章分析移动游戏长期忽视女性玩家后留下的市场空白，以及亚洲工作室和西方创意团队的不同路径。五人团队用 Dressmaker 验证了女性向休闲游戏的需求，对休闲赛道选品与用户定位有参考价值。",
+      "url": "https://www.deconstructoroffun.com/blog/dressmaker-is-a-glass-of-water-in-hell",
+      "source": "Deconstructor of Fun",
+      "category": "行业资讯",
+      "score": 8,
+      "published_at": "2026-12-09T15:17:29",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Dressmaker",
+          "desc": "一款面向女性与设计爱好者的服装制作/设计游戏，被视为Steam独立游戏填补移动端设计品类空白的代表作。"
+        },
+        {
+          "name": "Design Home",
+          "desc": "移动端家居设计游戏，曾与Covet Fashion、Redecor共同达到收入峰值。"
+        },
+        {
+          "name": "Covet Fashion",
+          "desc": "西方移动端时尚换装游戏，与Design Home同属设计/时尚品类。"
+        },
+        {
+          "name": "Redecor",
+          "desc": "Design Home之后的移动端家居设计游戏，但未能继续增长。"
+        },
+        {
+          "name": "Garden Joy",
+          "desc": "移动端园艺/设计游戏，文中作为设计品类失败案例被提及。"
+        },
+        {
+          "name": "Love Nikki",
+          "desc": "Papergames的换装游戏，2017年进入美国市场并成为早期市场信号。"
+        },
+        {
+          "name": "Love and Deepspace",
+          "desc": "Papergames的恋爱游戏，2024年上线后在移动端收入显著。"
+        },
+        {
+          "name": "Infinity Nikki",
+          "desc": "Papergames的跨平台换装冒险游戏，2024年12月登陆PC、PS5和移动端，下载超2000万。"
+        },
+        {
+          "name": "Heartopia",
+          "desc": "XD的cozy生活/休闲游戏，移动端与PC同步推出。"
+        },
+        {
+          "name": "Petit Planet",
+          "desc": "HoYoverse的cozy新作，移动端与PC同步推出。"
+        }
+      ]
+    },
+    {
+      "id": "e16d153bfd",
+      "title": "报道：沙特私人投资基金寻求将 Electronic Arts 与 Savvy Games Group 合并",
+      "zh_desc": "报道称沙特PIF可能推动EA并入Savvy Games Group，并由Andrew Wilson继续执掌。该交易属于大型公司动态，对休闲手游格局的直接影响有限，但值得关注资本整合趋势。",
+      "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T18:41:15",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "4a9c0d1afc",
+      "title": "从游戏 YouTuber 到游戏开发工作室：Fateless 如何先建社区再为社区做游戏",
+      "zh_desc": "文章介绍Fateless从内容创作者转型游戏工作室，先积累社区再开发产品，并对比传统秘密开发模式的风险。对休闲游戏社区驱动发行有一定参考，但非玩法拆解。",
+      "url": "https://www.gamesindustry.biz/from-games-youtuber-to-game-dev-studio-how-fateless-built-a-community-first-then-made-a-game-for-them",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T13:47:10",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Arkheron",
+          "desc": "Bonfire Studios的早期访问首作，因未能吸引足够玩家而失败。"
+        },
+        {
+          "name": "Raid: Shadow Legends",
+          "desc": "英雄收集类游戏，也是HH Gaming网站早期专注的内容之一。"
+        },
+        {
+          "name": "Godforge",
+          "desc": "Fateless开发的英雄收集RPG，采用先建社区再围绕社区开发的模式，已进入第二轮测试。"
+        }
+      ]
+    },
+    {
+      "id": "04e62e86f6",
+      "title": "Paradox 解释开发流程中如何使用 AI，回应 Crusader Kings 3 DLC 争议",
+      "zh_desc": "Paradox多位负责人说明AI在开发中的具体用途，以回应Crusader Kings 3 DLC使用AI引发的反弹。内容属于大厂AI工作流与舆情管理，对休闲手游团队有间接参考。",
+      "url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T12:09:20",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Crusader Kings 3",
+          "desc": "Paradox的大战略游戏，其Silk & Silver DLC因AI使用引发争议。"
+        },
+        {
+          "name": "Stellaris",
+          "desc": "Paradox的科幻大战略游戏，团队用AI辅助开发并将AI用于生成语音。"
+        },
+        {
+          "name": "Victoria 3",
+          "desc": "Paradox的历史大战略游戏，团队使用AI辅助编程、原型和分析等工作。"
+        },
+        {
+          "name": "Afterworld",
+          "desc": "Paradox旗下游戏，团队使用AI辅助概念艺术等开发流程。"
+        }
+      ]
+    },
+    {
+      "id": "51145ba769",
+      "title": "“市场没有消失，只是更挑剔”——游戏招聘中的希望迹象",
+      "zh_desc": "文章通过新招聘公司Strand Talent Partners的视角，讨论游戏行业裁员背景下的人才市场变化。内容偏招聘与组织动态，与休闲游戏设计运营关联一般。",
+      "url": "https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-more-selective-the-signs-of-hope-in-games-recruitment-1",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T10:57:30",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "8ff07c811e",
+      "title": "Embracer 旗下 Deca 将以3000万美元收购 Stillfront 北美业务",
+      "zh_desc": "Stillfront退出北美市场，将BitLife开发商Candywriter以及Storm8、Kixeye、Simutronics、Super Free Games等出售给Deca。交易涉及多家移动/休闲游戏公司，对关注手游市场整合的从业者有参考价值。",
+      "url": "https://mobilegamer.biz/embracer-owned-deca-to-acquire-stillfronts-north-american-business-for-30m/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-09T22:57:20",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "BitLife",
+          "desc": "移动端人生模拟游戏，是Deca收购组合中最大作品，2018年上线以来下载超1.74亿。"
+        },
+        {
+          "name": "Home Design Makeover",
+          "desc": "家居设计移动游戏，属于Stillfront出售给Deca的产品组合。"
+        },
+        {
+          "name": "Property Brothers Home Design",
+          "desc": "与Property Brothers品牌关联的家居设计移动游戏。"
+        },
+        {
+          "name": "Battle Pirates",
+          "desc": "Kixeye的海盗题材策略/战斗游戏。"
+        },
+        {
+          "name": "War Commander",
+          "desc": "Kixeye的军事策略游戏。"
+        },
+        {
+          "name": "GemStone IV",
+          "desc": "长期运营的文字MUD/奇幻RPG。"
+        },
+        {
+          "name": "DragonRealms",
+          "desc": "长期运营的文字MUD/奇幻RPG。"
+        },
+        {
+          "name": "Trivia Star",
+          "desc": "问答/trivia移动游戏。"
+        },
+        {
+          "name": "Daily Bible Trivia",
+          "desc": "圣经主题问答移动游戏。"
+        },
+        {
+          "name": "Supremacy: Warhammer 40,000",
+          "desc": "Stillfront已取消的Warhammer 40,000软发布策略游戏。"
+        }
+      ]
+    },
+    {
+      "id": "54388d2b96",
+      "title": "数据摘要：Drake 的 Fortnite 演出、Hoyoverse 与 hybridcasual 数据、Meta 广告窗口等",
+      "zh_desc": "本周数据汇总涵盖hybridcasual统计、广告支出、M&A数据、UA融资以及Drake在Fortnite中的活动等。对休闲/混合休闲手游的买量与变现观察有实际参考价值。",
+      "url": "https://mobilegamer.biz/data-digest-drakes-fortnite-gig-hoyoverse-and-hybridcasual-stats-metas-ad-window-more/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-09T10:51:59",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Fortnite",
+          "desc": "Epic的大逃杀/直播活动游戏，Drake的Out of Time演出吸引1900万玩家创纪录。"
+        },
+        {
+          "name": "Petit Planet",
+          "desc": "HoYoverse新作，Sensor Tower在发布时用于回顾其产品数据。"
+        },
+        {
+          "name": "Genshin Impact",
+          "desc": "HoYoverse的开放世界动作RPG，移动端累计下载超2.46亿。"
+        },
+        {
+          "name": "Honkai: Star Rail",
+          "desc": "HoYoverse的回合制RPG，移动端安装量超6900万。"
+        },
+        {
+          "name": "Zenless Zone Zero",
+          "desc": "HoYoverse的都市动作RPG，移动端下载超3000万。"
+        },
+        {
+          "name": "Colony Flow",
+          "desc": "11月hybridcasual收入榜领先的混合休闲游戏。"
+        }
+      ]
+    },
+    {
+      "id": "1486373b4b",
+      "title": "从屏幕时间到游戏时间：BBC Studios、StoryToys 和 Nex 如何让家庭一起玩",
+      "zh_desc": "文章以PGC London圆桌预告形式，汇集BBC Studios、StoryToys、Aurora和Nex等嘉宾对家庭娱乐与亲子共玩的观点。对家庭向休闲游戏的产品定位和用户场景有启发。",
+      "url": "https://www.pocketgamer.biz/screen-time-to-play-time-bbc-studios-storytoys-nex-family-play/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-09T15:50:00",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "06ccbedb20",
+      "title": "报道：沙特 PIF 可能在未来数周宣布将 EA 与 Savvy Games Group 合并",
+      "zh_desc": "Pocket Gamer Biz报道称沙特PIF可能推进EA所有权转入Savvy Games Group，合并后或由Andrew Wilson继续担任CEO。该消息属于大型资本动态，对休闲手游的直接影响有限。",
+      "url": "https://www.pocketgamer.biz/report-saudi-arabias-pif-may-announce-deal-to-merge-ea-and-savvy-games-group-in-coming-weeks/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T15:49:00",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Monopoly Go",
+          "desc": "Scopely的移动端Monopoly改编游戏，三年多收入超80亿美元。"
+        }
+      ]
+    },
+    {
+      "id": "11651c41f6",
+      "title": "在 Roblox 上构建并持续运营一款游戏需要什么？",
+      "zh_desc": "文章以Crazy Pilots为例，介绍独立开发者在Roblox上快速做出月访问量超2000万的经验，并讨论上线后的持续运营挑战。对UGC平台和轻量休闲体验的开发者有参考价值。",
+      "url": "https://www.pocketgamer.biz/what-does-it-take-to-build-and-sustain-a-game-on-roblox/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-09T15:48:00",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Crazy Pilots",
+          "desc": "独立开发者在Roblox上制作的多人飞行运货游戏，以超大货物为特色，月访问超2000万。"
+        }
+      ]
+    },
+    {
+      "id": "1075bf0aef",
+      "title": "“用户已经在这里”：Roblox 的 Mohamed El Sheakh 希望阿拉伯玩家成为创作者",
+      "zh_desc": "Roblox高管在PGC Jordan分享阿拉伯市场玩家多、创作者少的现状，并指出上线后获取用户是最大挑战。内容偏区域生态与UGC平台发展，对休闲手游出海有间接参考。",
+      "url": "https://www.pocketgamer.biz/users-are-already-here-roblox-mohamed-el-sheakh-arab-builders/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T15:05:00",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Sarab",
+          "desc": "沙特开发的阿拉伯语恐怖游戏，在Roblox上六周获得7100万访问。"
+        }
+      ]
+    },
+    {
+      "id": "da8c4e6bf2",
+      "title": "2026年12月联动角：Drake 登陆 Fortnite、Zynga 环保活动、Angry Birds 筹备电影等",
+      "zh_desc": "月度汇总梳理手游领域的最新联动、品牌合作和营销动作，包括Drake在Fortnite中的活动、Zynga的环保主题合作以及Angry Birds电影筹备。对休闲手游LiveOps和品牌联动策划有参考价值。",
+      "url": "https://www.pocketgamer.biz/december-2026-collabs-corner/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-09T14:55:00",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Angry Birds",
+          "desc": "Rovio的经典弹射/休闲游戏IP，借《Angry Birds Movie 3》在多个平台展开联动。"
+        },
+        {
+          "name": "Angry Birds Tower Defense",
+          "desc": "Roblox上的Angry Birds塔防体验，用于宣传电影。"
+        },
+        {
+          "name": "Angry Birds: Egg Wars",
+          "desc": "Fortnite中使用UEFN制作的Angry Birds玩法，系列首个UEFN游戏。"
+        },
+        {
+          "name": "Angry Birds 2",
+          "desc": "Rovio的Angry Birds续作/弹射游戏，加入电影角色Fuzzy。"
+        },
+        {
+          "name": "Angry Birds Dream Blast",
+          "desc": "Angry Birds益智消除游戏，推出拼图挑战和Dream Album。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "Epic的大逃杀游戏，举办Drake Out of Time演出并加入Doki Doki Literature Club服装。"
+        },
+        {
+          "name": "Doki Doki Literature Club",
+          "desc": "Dan Salvato的心理恐怖视觉小说，其角色以服装形式加入Fortnite。"
+        },
+        {
+          "name": "FarmVille 2: Country Escape",
+          "desc": "Zynga的农场经营移动游戏，与Dots.eco开展环保合作。"
+        }
+      ]
+    },
+    {
+      "id": "12547505f0",
+      "title": "Tripo AI 推出 H3.5 模型，用于高面数游戏资产生成",
+      "zh_desc": "Tripo AI发布H3.5基础模型，可从参考图生成高面数3D游戏资产并保持比例、结构和细节。该工具可能影响休闲游戏美术生产管线，但文章本身偏产品发布信息。",
+      "url": "https://www.pocketgamer.biz/tripo-ai-launches-h35-model-for-high-poly-game-asset-generation/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T11:45:00",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Eggy Party",
+          "desc": "NetEase的派对游戏，集成Tripo技术让玩家把照片转为游戏内3D物体。"
+        },
+        {
+          "name": "Where Winds Meet",
+          "desc": "NetEase的开放世界武侠/动作RPG，同样集成Tripo的照片转3D功能。"
+        }
+      ]
+    },
+    {
+      "id": "db64a62a18",
+      "title": "调查：21%的德国游戏公司预计2027年员工规模将增长",
+      "zh_desc": "德国游戏行业调查显示，51%的公司对未来12个月业务发展持积极预期，21%预计员工规模增长。数据反映区域行业信心，与休闲手游的直接设计运营关联一般。",
+      "url": "https://www.pocketgamer.biz/survey-21-of-german-games-companies-expect-workforce-to-grow-in-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T10:45:00",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "7b67e6a50a",
+      "title": "MetaMob Studios 融资565万美元，在印度打造 UGC 游戏业务",
+      "zh_desc": "班加罗尔公司MetaMob Studios获得565万美元种子轮融资，将开发原创UGC游戏并收购现有产品做LiveOps。该消息反映印度UGC游戏创业趋势，对休闲手游市场观察有参考。",
+      "url": "https://www.pocketgamer.biz/metamob-studios-raises-565m-to-build-ugc-gaming-business-in-india/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T10:40:00",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "a594b5e1b5",
+      "title": "分析机构：2026年全球视频游戏市场收入将高于预期",
+      "zh_desc": "Newzoo修订2026年全球游戏市场年度预测，给出更高的收入估计。该数据对判断行业大盘和休闲手游市场环境有参考价值，但文章偏宏观数据。",
+      "url": "https://gameworldobserver.com/2026/12/09/in-2026-the-global-video-game-market-will-earn-more-than-expected-according-to-analytics",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-09T13:40:31",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA VI",
+          "desc": "Rockstar的开放世界犯罪动作游戏，2026年强势开局但对Newzoo上调整体预测影响有限。"
+        }
+      ]
+    },
+    {
+      "id": "17b5635894",
+      "title": "GameAnalytics 对2027年游戏行业的预测",
+      "zh_desc": "GameAnalytics从商业、技术和法律角度展望2027年，核心判断是游戏开发变得更便宜，但运营一款游戏几乎其他所有环节都更难。对休闲手游团队评估买量、运营和合规挑战有参考价值。",
+      "url": "https://www.gameanalytics.com/blog/gaming-industry-predictions-2027",
+      "source": "GameAnalytics",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-09T13:56:27",
+      "fetched_at": "2026-12-10T10:11:58",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "2a78f053c6",
       "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
