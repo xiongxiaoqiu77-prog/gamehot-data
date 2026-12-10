@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-10T13:00:30",
+  "updated_at": "2026-12-10T14:08:21",
   "articles": [
+    {
+      "id": "eea0e69f4b",
+      "title": "创纪录的发布与裁员：2026 年游戏行业回顾",
+      "zh_desc": "播客与 GamesIndustry.biz 编辑 Jon Hicks 讨论 2026 年游戏业创下最大娱乐发行纪录、同时裁员超过 2025 年全年。内容帮助从业者理解行业周期与风险，但对休闲游戏专项分析价值有限。",
+      "url": "https://naavik.co/podcast/record-launches-record-layoffs-games-in-2026/",
+      "source": "Naavik",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-09T05:59:19",
+      "fetched_at": "2026-12-10T14:08:21",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA IV",
+          "desc": "开放世界动作冒险游戏，文中提到Jon撰写了其首篇正式评测，并以其为参照讨论GTA 6的文化影响力。"
+        },
+        {
+          "name": "GTA 6",
+          "desc": "开放世界动作冒险游戏，文中称其成为GTA IV未能企及的文化时刻，下一阶段增长可能经由PC。"
+        },
+        {
+          "name": "High Tail",
+          "desc": "被Riot取消后由创始人复活、于1月开启抢先体验并吸引数百万玩家的游戏。"
+        },
+        {
+          "name": "Peak",
+          "desc": "销量达2300万份、并帮助Landfall拓展发行业务的游戏。"
+        },
+        {
+          "name": "Mecha Chameleon",
+          "desc": "由两名开发者制作、售价6美元并在不到一个月售出1500万份的游戏。"
+        },
+        {
+          "name": "Global",
+          "desc": "由Abe Train创作、已带来七位数收入的游戏。"
+        }
+      ]
+    },
+    {
+      "id": "2a74a4b776",
+      "title": "PG Connects London 独立游戏展门票超值优惠提醒",
+      "zh_desc": "介绍 2027 年 1 月 18-19 日伦敦 PG Connects 独立开发者补贴门票 276 英镑，约为成熟工作室 600 英镑的一半不到。门票包含会议、边缘活动和 networking，对了解行业活动有价值。",
+      "url": "https://www.pocketgamer.biz/pg-connects-london-indie-expo-tickets-absurd-value-offer-alert/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T09:30:00",
+      "fetched_at": "2026-12-10T14:08:21",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "9431568347",
       "title": "讣告：LucasArts 资深开发者 Hal Barwood 去世，享年 86 岁",
