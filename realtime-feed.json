@@ -1,6 +1,100 @@
 {
-  "updated_at": "2026-12-10T10:11:58",
+  "updated_at": "2026-12-10T10:46:16",
   "articles": [
+    {
+      "id": "ebf95a98bf",
+      "title": "AI 如何改写游戏移植规则",
+      "zh_desc": "文章梳理 2026 年 AI 辅助游戏混搭、智能体反编译，以及 GTA VI 主机独占后泄露 Xbox 构建文件等事件，讨论这些变化如何重塑游戏移植与逆向工程流程。对关注跨平台移植、AI 工具链和版权风险的从业者有参考价值，但与休闲三消设计关联有限。",
+      "url": "https://naavik.co/ai-gaming/how-ai-is-rewriting-the-game-porting-playbook/",
+      "source": "Naavik",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-08T13:14:49",
+      "fetched_at": "2026-12-10T10:46:16",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "开放世界动作冒险犯罪游戏，文中以其主机独占发售后的泄露与AI移植尝试为案例。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "大逃杀/多人沙盒游戏，Epic正测试AI移植并计划用AI辅助迁移至虚幻引擎6。"
+        },
+        {
+          "name": "Theme Park",
+          "desc": "90年代模拟经营游戏，Hassabis用Gemini 4 Carbon将其程序文件移植到网页并加入新设施。"
+        },
+        {
+          "name": "Hoomanz!",
+          "desc": "KoffeeCup借助Claude从主机和桌面版本移植到iPhone的游戏。"
+        },
+        {
+          "name": "Artifact",
+          "desc": "Flockbay的开源游戏，使用Claude Code与MCP从Unity移植到Godot。"
+        }
+      ]
+    },
+    {
+      "id": "8f2a6b043b",
+      "title": "Sony 为发行商设定新 PlayStation 游戏光盘订购截止日期",
+      "zh_desc": "Sony 要求发行商在 2027 年 12 月 1 日前订购新 PlayStation 游戏光盘，并计划在 2028 年 1 月结束实体生产。该动态反映平台发行与实体渠道变化，对以数字订阅和内购为主的休闲手游直接关联有限。",
+      "url": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T14:20:20",
+      "fetched_at": "2026-12-10T10:46:16",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "开放世界动作冒险犯罪游戏，文中以其无光盘发售仍占英国实体软件销量74%为案例。"
+        }
+      ]
+    },
+    {
+      "id": "af87c0319b",
+      "title": "CDPR 开发内部 AI 工具提升效率，但强调玩家所见内容均由人创作",
+      "zh_desc": "CD Projekt Red 正在开发内部 AI 工具以提升生产流程效率，同时强调玩家看到和体验到的内容仍由人类创作。文章体现大型游戏公司对 AI 提效与创作边界的取舍，可作为休闲游戏团队评估 AI 工作流的行业参考。",
+      "url": "https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-efficiency-everything-the-player-sees-and-experiences-is-created-by-people-for-people",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-09T09:59:40",
+      "fetched_at": "2026-12-10T10:46:16",
+      "lang": "en",
+      "games": [
+        {
+          "name": "The Witcher 4",
+          "desc": "奇幻动作角色扮演游戏，CDPR正开发并将其技术作为多项目共享基础。"
+        },
+        {
+          "name": "The Witcher remake",
+          "desc": "初代《巫师》的重制版，使用虚幻引擎并复用《巫师4》技术。"
+        },
+        {
+          "name": "Cyberpunk 2",
+          "desc": "科幻开放世界角色扮演游戏续作，CDPR在研项目之一。"
+        },
+        {
+          "name": "Hadar",
+          "desc": "CDPR代号为Hadar的新IP项目，具体类型未公开。"
+        },
+        {
+          "name": "Sirius",
+          "desc": "CDPR的多人项目，具体类型未公开。"
+        },
+        {
+          "name": "The Witcher 3",
+          "desc": "奇幻动作角色扮演游戏，其新扩展包将用AI调整杰洛特原波兰配音演员的声音。"
+        },
+        {
+          "name": "Cyberpunk 2077",
+          "desc": "科幻开放世界角色扮演游戏，文中提及其上订阅服务和Switch 2发售曾推高前期营收。"
+        }
+      ]
+    },
     {
       "id": "d479797b46",
       "title": "Dressmaker 是地狱中的一杯水",
