@@ -1,6 +1,233 @@
 {
-  "updated_at": "2026-12-11T09:34:09",
+  "updated_at": "2026-12-11T10:09:32",
   "articles": [
+    {
+      "id": "6deed1e4c8",
+      "title": "ESA 呼吁美国推出电子游戏税收抵免",
+      "zh_desc": "ESA 发布公开信，呼吁美国国会在好莱坞拟议税收抵免之外，也为电子游戏行业提供税收抵免。该文属于产业政策与游说动态，对关注美国市场政策环境与发行成本的从业者有一般参考价值。",
+      "url": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T20:03:24",
+      "fetched_at": "2026-12-11T10:09:32",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "ad5dd21ccb",
+      "title": "腾讯向 Ubisoft 注资近 5 亿美元",
+      "zh_desc": "腾讯追加近 5 亿美元投资，帮助 Ubisoft 在重组期间维持运营。属于大厂资本与公司动态，对关注 Ubisoft IP 合作及手游化机会的从业者有参考价值。",
+      "url": "https://www.gamedeveloper.com/business/tencent-infuses-ubisoft-with-nearly-500-million",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T16:07:27",
+      "fetched_at": "2026-12-11T10:09:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Assassin's Creed",
+          "desc": "育碧旗下的动作冒险/潜行游戏系列，以历史背景和刺客与圣殿骑士的冲突为特点。"
+        },
+        {
+          "name": "Far Cry",
+          "desc": "育碧旗下的第一人称射击/开放世界游戏系列，以野外环境和反派叙事为特点。"
+        },
+        {
+          "name": "Rainbow Six",
+          "desc": "育碧旗下的战术射击游戏系列，以团队协作和反恐作战为特点。"
+        }
+      ]
+    },
+    {
+      "id": "3e2261f613",
+      "title": "LightSpeed Studios 推出 AI 游戏创作平台 Kubee",
+      "zh_desc": "Kubee 支持用户构建、发布和 remix 游戏，目前先上线桌面网页，iOS 和 Android 应用后续推出。反映 AI 驱动 UGC 游戏平台趋势，对手游内容生产与平台竞争有间接参考。",
+      "url": "https://www.pocketgamer.biz/lightspeed-studios-launches-ai-powered-game-creation-platform-kubee/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T18:00:00",
+      "fetched_at": "2026-12-11T10:09:32",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "42689fecb8",
+      "title": "Angry Birds 的视觉识别：Classic 与 Movie 宇宙",
+      "zh_desc": "文章分析 Angry Birds 在经典游戏与电影宇宙中的美术方向、角色呈现和 UI 品牌策略。对休闲游戏 IP 的视觉一致性、跨媒体延展和商店页品牌表达有参考价值。",
+      "url": "https://www.pocketgamer.biz/angry-birds-visual-identity-and-the-classic-vs-movie-universe/",
+      "source": "Pocket Gamer Biz",
+      "category": "泛游戏",
+      "score": 7,
+      "published_at": "2026-12-10T15:55:00",
+      "fetched_at": "2026-12-11T10:09:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Angry Birds",
+          "desc": "《愤怒的小鸟》系列初代弹射解谜游戏，奠定球形小鸟造型和 Classic 视觉风格。"
+        },
+        {
+          "name": "Angry Birds 2",
+          "desc": "《愤怒的小鸟》系列旗舰续作，延续初代球形小鸟和弹射玩法，属于 Classic 宇宙。"
+        },
+        {
+          "name": "Isle of Pigs",
+          "desc": "《愤怒的小鸟》系列游戏之一，采用电影版拟人化角色设计。"
+        },
+        {
+          "name": "Angry Birds Dream Blast",
+          "desc": "《愤怒的小鸟》系列益智游戏，以自身方式采用电影版拟人化设计。"
+        },
+        {
+          "name": "Angry Birds Bounce",
+          "desc": "《愤怒的小鸟》系列游戏，视觉上与《Angry Birds 2》不同但同属 Classic 宇宙。"
+        }
+      ]
+    },
+    {
+      "id": "4945035fe5",
+      "title": "Mobile Mavens 评选 2026 年杰出游戏公司 | 第 1 部分",
+      "zh_desc": "行业专家盘点 2026 年表现突出的手游公司，覆盖大厂与中小工作室。可用于观察年度公司格局与标杆案例，但整体偏资讯盘点，缺少具体玩法或变现拆解。",
+      "url": "https://www.pocketgamer.biz/the-mobile-mavens-standout-games-companies-of-2026-part-1/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T15:52:00",
+      "fetched_at": "2026-12-11T10:09:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA6",
+          "desc": "Rockstar/Take-Two 的开放世界犯罪动作游戏，2026 年推出并推动游戏重回主流视野。"
+        },
+        {
+          "name": "Whiteout Survival",
+          "desc": "Century Games 的冰雪末日生存策略手游，是其此前的重要成功作品。"
+        },
+        {
+          "name": "Kingshot",
+          "desc": "Century Games 继《Whiteout Survival》后的新作，以长线软发布、首发大量内容和休闲入口包裹深度玩法取得成功。"
+        },
+        {
+          "name": "ARC Raiders",
+          "desc": "Embark Studios 的射击游戏，被 Mobile Mavens 列为 2026 年 standout 作品。"
+        },
+        {
+          "name": "Pixel Flow!",
+          "desc": "Loom Games 的休闲游戏，被 Mobile Mavens 列为 2026 年 standout 作品。"
+        },
+        {
+          "name": "Arrows GO!",
+          "desc": "Learnings 的益智手游，2026 年突破榜单的休闲解谜产品。"
+        },
+        {
+          "name": "Meowdoku",
+          "desc": "Learnings 的猫咪主题数独/益智手游，与《Arrows GO!》等共同推动其下载增长。"
+        },
+        {
+          "name": "Vita Mahjong",
+          "desc": "Learnings 的麻将题材益智手游，在西方市场持续增长。"
+        }
+      ]
+    },
+    {
+      "id": "60210f01cd",
+      "title": "Stillfront 以 3000 万美元将北美游戏出售给 DECA Games",
+      "zh_desc": "Stillfront 将 Super Free Games、Storm8、Kixeye、Simutronics、Candywriter 等相关游戏和资产出售给 Embracer 旗下 DECA Games，包含 BitLife。反映休闲/移动游戏资产整合动态，对公司战略与产品组合观察有参考价值。",
+      "url": "https://www.pocketgamer.biz/stillfront-divests-north-american-games-in-30m-sale-to-deca-games/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T15:51:00",
+      "fetched_at": "2026-12-11T10:09:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "BitLife",
+          "desc": "生活模拟手游，玩家通过选择体验人生；本次随 Stillfront 北美游戏资产出售给 DECA Games。"
+        },
+        {
+          "name": "Supremacy: Warhammer 40,000",
+          "desc": "基于《Warhammer 40,000》的战争策略手游，原计划从软发布推进全球发行但已被取消。"
+        }
+      ]
+    },
+    {
+      "id": "39356c76ce",
+      "title": "美国最高法院受理 steering 案：对你的网页商店意味着什么",
+      "zh_desc": "文章讨论 Apple v Epic 后 iOS 外链支付与网页商店政策可能发生的变化，以及美国移动市场潜在收费。对手游发行、支付路径和变现策略有参考价值，但以政策分析为主。",
+      "url": "https://www.pocketgamer.biz/the-us-supreme-court-takes-up-steering-what-it-could-mean-for-your-web-store-3687403/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-10T15:45:00",
+      "fetched_at": "2026-12-11T10:09:32",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "cbdb5bc3b7",
+      "title": "“你不需要把游戏卖给全世界所有人，只需要卖到足够成功”",
+      "zh_desc": "Firstpoint VC 的 Mike Fischer 在 MaliyoCon 谈小预算工作室如何通过独特卖点突围。偏发行营销与定位观点，对手游买量、市场细分和差异化有间接启发。",
+      "url": "https://www.pocketgamer.biz/you-dont-need-to-sell-a-game-to-everyone-in-the-world-you-just-need-to-sell-enough-to-be-successful/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T11:50:00",
+      "fetched_at": "2026-12-11T10:09:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Fortnite",
+          "desc": "Epic Games 的大逃杀游戏，文章举例说明可在既有玩法上创新前进。"
+        },
+        {
+          "name": "Musical Uno",
+          "desc": "一个以“Musical Uno”为概念的游戏提案，用极简两词表达赢得会议；具体玩法未展开。"
+        }
+      ]
+    },
+    {
+      "id": "1f61e0c5c1",
+      "title": "Playstudios 与 ARB Interactive 签约，将 50 余款游戏引入 Modo",
+      "zh_desc": "Playstudios 与 ARB Interactive 达成发行合作，旗下 Studio:P 的五款游戏已于 12 月 9 日上线 Modo，后续将带来 50 多款游戏。属发行渠道合作新闻，对休闲社交游戏分发有参考价值。",
+      "url": "https://www.pocketgamer.biz/playstudios-signs-distribution-deal-with-arb-interactive-to-bring-over-50-games-to-modo/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T10:49:00",
+      "fetched_at": "2026-12-11T10:09:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Scarab Rising",
+          "desc": "Studio:P 首批登陆 Modo 的社交赌场游戏之一。"
+        },
+        {
+          "name": "Framed in Gold",
+          "desc": "Studio:P 首批登陆 Modo 的社交赌场游戏之一。"
+        },
+        {
+          "name": "MyVegas Diamonds",
+          "desc": "Playstudios/myVegas 品牌的社交赌场游戏，首批登陆 Modo。"
+        },
+        {
+          "name": "Sheep Trails",
+          "desc": "Studio:P 首批登陆 Modo 的社交赌场游戏之一。"
+        },
+        {
+          "name": "Modo Bolt",
+          "desc": "Studio:P 为 Modo 合作专门定制的首款游戏，属于社交赌场内容。"
+        },
+        {
+          "name": "Tetris Block Party",
+          "desc": "Playstudios 的俄罗斯方块主题游戏，因公司重大重组被关闭。"
+        }
+      ]
+    },
     {
       "id": "4f7e6979b2",
       "title": "PlayStation 在开发流程中使用 AI 工具提升效率，但强调“不是用来替代人”",
