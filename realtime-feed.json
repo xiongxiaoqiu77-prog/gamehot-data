@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-11T16:14:31",
+  "updated_at": "2026-12-11T17:21:44",
   "articles": [
+    {
+      "id": "d4e3d5f92d",
+      "title": "“我们不能再假装游戏只是玩具了”——War Fantasy 探讨军事射击游戏与现实战争日益模糊的界限",
+      "zh_desc": "文章围绕即将推出的军事射击游戏 War Fantasy 的预告片，讨论军事射击题材与真实战争之间日益模糊的边界，以及行业不应再把游戏仅视为玩具的伦理争议。内容属于游戏行业伦理与品类讨论，对休闲游戏/三消品类无直接设计或变现参考，但可用于观察射击品类的叙事边界与舆论风险。",
+      "url": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T15:12:10",
+      "fetched_at": "2026-12-11T17:21:44",
+      "lang": "en",
+      "games": [
+        {
+          "name": "War Fantasy",
+          "desc": "一款心理恐怖游戏，被描述为《使命召唤》与《斯坦利寓言》的结合，探讨军事射击游戏、游戏开发与现实战争之间日益模糊的界限。"
+        },
+        {
+          "name": "Call of Duty",
+          "desc": "军事射击游戏系列，文中作为 War Fantasy 的对比对象，并提及开发者曾参与该系列项目。"
+        },
+        {
+          "name": "The Stanley Parable",
+          "desc": "一款以叙事实验和元游戏元素著称的第一人称游戏，文中被用来类比 War Fantasy 的风格。"
+        },
+        {
+          "name": "Call of Duty: Modern Warfare",
+          "desc": "2019 年发行的军事射击游戏，开发者 Nathan Tran 曾参与其开发工作。"
+        },
+        {
+          "name": "Warzone Mobile",
+          "desc": "《使命召唤》系列的移动端射击游戏，Tran 在资金耗尽后回归参与开发。"
+        }
+      ]
+    },
     {
       "id": "3f49291eb9",
       "title": "（投票开启）Golden TWIG 2026：业界最诚实奖项第四届",
