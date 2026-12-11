@@ -1,6 +1,165 @@
 {
-  "updated_at": "2026-12-10T14:08:21",
+  "updated_at": "2026-12-11T09:34:09",
   "articles": [
+    {
+      "id": "4f7e6979b2",
+      "title": "PlayStation 在开发流程中使用 AI 工具提升效率，但强调“不是用来替代人”",
+      "zh_desc": "PlayStation CTO 表示公司正在开发工作流中引入 AI 工具以提升效率，并强调其定位是辅助而非替代开发者。该消息属于主机游戏公司的研发效率动态，对休闲手游团队的 AI 应用有间接参考，但并非直接分析。",
+      "url": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T15:00:00",
+      "fetched_at": "2026-12-11T09:34:09",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Destiny",
+          "desc": "Bungie 开发的科幻多人射击游戏，文中作为机器学习反作弊提效案例。"
+        }
+      ]
+    },
+    {
+      "id": "42de45bbcd",
+      "title": "Ampere Analysis：GTA 6 发售两周内超过 35 万 PS4 用户升级至 PS5",
+      "zh_desc": "Ampere Analysis 数据显示，在 GTA 6 发售后的 12 天窗口内，超过 35 万名 PS4 用户升级到 PS5。该数据反映头部主机大作对硬件迁移的拉动，与休闲手游直接关联较弱。",
+      "url": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T14:03:00",
+      "fetched_at": "2026-12-11T09:34:09",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI (GTA 6)",
+          "desc": "Rockstar 开发的开放世界犯罪动作游戏，文中分析其发售带动 PS4 用户升级与玩家回流。"
+        },
+        {
+          "name": "Call of Duty",
+          "desc": "第一人称射击游戏系列，文中提到 GTA 6 发售后其活跃玩家下降 56%。"
+        }
+      ]
+    },
+    {
+      "id": "b28494129e",
+      "title": "报道：沙特 PIF 接近达成将 EA 与 Savvy Games 合并的交易",
+      "zh_desc": "据报道，沙特公共投资基金正接近达成将 Electronic Arts 与 Savvy Games Group 合并的协议。该消息属于全球游戏行业重大资本动态，对休闲手游市场格局可能产生间接影响。",
+      "url": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T12:10:30",
+      "fetched_at": "2026-12-11T09:34:09",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "9587e03c3a",
+      "title": "Tencent 向 Ubisoft 追加投资 4.48 亿欧元，其中 3.5 亿欧元投向子公司 Vantage Studios",
+      "zh_desc": "Tencent 与 Ubisoft 达成新投资协议，追加 4.48 亿欧元，其中 3.5 亿欧元注入负责 Assassin’s Creed、Far Cry 和 Rainbow Six 等系列的 Vantage Studios。该交易属于主机/PC 大厂资本动态，对休闲手游直接参考有限。",
+      "url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T11:03:10",
+      "fetched_at": "2026-12-11T09:34:09",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Assassin's Creed",
+          "desc": "育碧历史题材开放世界动作冒险系列，Vantage Studios 重点品牌之一。"
+        },
+        {
+          "name": "Far Cry",
+          "desc": "育碧开放世界第一人称射击系列，Vantage Studios 重点品牌之一。"
+        },
+        {
+          "name": "Rainbow Six",
+          "desc": "育碧战术射击系列，Vantage Studios 重点品牌之一。"
+        },
+        {
+          "name": "Assassin's Creed Black Flag Resynced",
+          "desc": "《刺客信条》海盗题材动作冒险作品，文中称其取得商业成功。"
+        },
+        {
+          "name": "Rainbow Six Siege",
+          "desc": "育碧战术团队射击游戏，文中称其重获增长势头。"
+        },
+        {
+          "name": "Rayman Legends Retold",
+          "desc": "育碧雷曼平台动作游戏，文中称其近期获得强劲反响。"
+        }
+      ]
+    },
+    {
+      "id": "5086ce711d",
+      "title": "Coin Master 开发商 Moon Active 在创纪录营收下仍裁员 200 人",
+      "zh_desc": "以色列手游公司 Moon Active 被曝启动今年第三轮裁员，涉及约 200 名员工，尽管管理层预计公司今年营收将创历史新高。该案例反映休闲手游公司在高营收下仍优化成本结构，对关注组织效率和运营成本的从业者有参考价值。",
+      "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-10T10:47:51",
+      "fetched_at": "2026-12-11T09:34:09",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Coin Master",
+          "desc": "Moon Active 旗舰社交休闲手游，文中估算月 IAP 收入约 3500–4000 万美元。"
+        },
+        {
+          "name": "Travel Town",
+          "desc": "合并类休闲手游，文中估算月 IAP 收入约 1200–1400 万美元。"
+        },
+        {
+          "name": "Coin Master Board Adventure",
+          "desc": "Coin Master 衍生休闲棋盘手游，文中估算月 IAP 收入约 650 万美元。"
+        },
+        {
+          "name": "Jelly Busters",
+          "desc": "休闲益智手游，文中估算月 IAP 收入约 550 万美元。"
+        },
+        {
+          "name": "Family Island",
+          "desc": "农场经营休闲手游，文中估算月 IAP 收入约 350 万美元。"
+        },
+        {
+          "name": "Hole Stars",
+          "desc": "Moon Active 旗下休闲手游，文中估算月 IAP 收入约 300 万美元。"
+        }
+      ]
+    },
+    {
+      "id": "75300552d2",
+      "title": "Tencent 将向 Ubisoft 追加投资近 5 亿欧元",
+      "zh_desc": "报道称 Ubisoft 与 Tencent 达成新投资协议，将获得 4.48 亿欧元，并让出 Vantage Studios 更多股份；该工作室负责 Assassin’s Creed、Far Cry 和 Rainbow Six 等系列。该消息属于全球游戏行业资本动态，与休闲手游直接关联较弱。",
+      "url": "https://gameworldobserver.com/2026/12/10/tencent-will-invest-nearly-half-a-billion-euros-more-in-ubisoft",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T14:05:10",
+      "fetched_at": "2026-12-11T09:34:09",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Assassin's Creed",
+          "desc": "育碧历史题材开放世界动作冒险系列，Vantage Studios 负责的重点品牌之一。"
+        },
+        {
+          "name": "Far Cry",
+          "desc": "育碧开放世界第一人称射击系列，Vantage Studios 负责的重点品牌之一。"
+        },
+        {
+          "name": "Rainbow Six",
+          "desc": "育碧战术射击系列，Vantage Studios 负责的重点品牌之一。"
+        },
+        {
+          "name": "Assassin's Creed Black Flag Resynced",
+          "desc": "《刺客信条》海盗题材动作冒险作品，文中作为相关图片/作品名提及。"
+        }
+      ]
+    },
     {
       "id": "eea0e69f4b",
       "title": "创纪录的发布与裁员：2026 年游戏行业回顾",
