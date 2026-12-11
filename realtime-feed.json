@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-11T10:43:21",
+  "updated_at": "2026-12-11T11:15:55",
   "articles": [
+    {
+      "id": "46ccf4f4fc",
+      "title": "Pocket Gamer Awards 2027 投票现已开启",
+      "zh_desc": "Pocket Gamer 年度手游奖项开启公众投票，覆盖其媒体矩阵评选出的年度优秀移动游戏。属于常规行业奖项资讯，可用来观察手游市场的产品风向与厂商曝光节奏，但没有设计层面的实质分析。",
+      "url": "https://www.pocketgamer.biz/voting-now-open-for-the-pocket-gamer-awards-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T09:00:00",
+      "fetched_at": "2026-12-11T11:15:55",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "0846ffaef0",
+      "title": "Xsolla 正在筹备关于阿塞拜疆游戏产业的新报告",
+      "zh_desc": "Xsolla 启动年度调研问卷，邀请阿塞拜疆本地工作室与开发者提供信息，用于编制该国游戏产业报告。属于区域市场动态类资讯，可了解新兴市场的产业环境，但与休闲消除品类的设计运营关联有限。",
+      "url": "https://gameworldobserver.com/2026/12/10/xsolla-is-preparing-a-new-report-on-azerbaijans-game-industry",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T10:35:23",
+      "fetched_at": "2026-12-11T11:15:55",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "923dfc8488",
       "title": "Bernard Kim 将在 PGC London 发表炉边对话",
