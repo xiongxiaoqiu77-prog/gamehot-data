@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-11T17:21:44",
+  "updated_at": "2026-12-11T18:29:01",
   "articles": [
+    {
+      "id": "550a494993",
+      "title": "迪士尼的 Fortnite 交易将儿童引向游戏成瘾经济",
+      "zh_desc": "Bloomberg 报道迪士尼与 Fortnite 合作如何把儿童用户带入游戏成瘾经济，涉及游戏变现、儿童保护和行业伦理。对休闲游戏从业者理解用户获取、付费设计与合规风险有参考价值。",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaTNXdlI3MmdpYUxJUDhpc2Y5WVROUUpERGVJS0V2R0x5VE1TLVJhTHRGaHFhN2g4eDZsRmd0ZGFuU0NSU25xYWpwUThUdU0zRzhqNUJXT2ExdWpQd212QU1YaTFPejdWb3pwVmxnMm9sUG16WE5fT1kzM2pjNzdXSHNFWjhReXBUYnZrU3h1MFFMLTR0QzZ4c3BMcW9jS3F5alg3b21QVU1wV1J1MFRLbF9ycjJsRlpTR2tQd1VIS09fdw?oc=5",
+      "source": "重点游戏-Disney Solitaire",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-11T10:00:00",
+      "fetched_at": "2026-12-11T18:29:01",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Fortnite",
+          "desc": "一款融合大逃杀与沙盒建造玩法、具有虚拟社交和微交易体系的多人在线游戏。"
+        }
+      ]
+    },
     {
       "id": "d4e3d5f92d",
       "title": "“我们不能再假装游戏只是玩具了”——War Fantasy 探讨军事射击游戏与现实战争日益模糊的界限",
