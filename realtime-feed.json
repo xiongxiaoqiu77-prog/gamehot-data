@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-11T10:09:32",
+  "updated_at": "2026-12-11T10:43:21",
   "articles": [
+    {
+      "id": "923dfc8488",
+      "title": "Bernard Kim 将在 PGC London 发表炉边对话",
+      "zh_desc": "Pocket Gamer Connects London 将于2027年1月18-19日举行，移动游戏资深高管 Bernard Kim 将进行炉边对话。适合关注手游行业活动、人脉与高管观点的从业者。",
+      "url": "https://www.pocketgamer.biz/bernard-kim-to-take-the-stage-at-pgc-london/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T15:54:00",
+      "fetched_at": "2026-12-11T10:43:21",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto",
+          "desc": "Take-Two Interactive 旗下的知名开放世界动作冒险游戏系列。"
+        }
+      ]
+    },
+    {
+      "id": "28d5a0dca1",
+      "title": "MaliyoCon 2 在拉各斯开幕，聚焦 AI 与游戏",
+      "zh_desc": "Maliyo Games 在拉各斯举办第二届 MaliyoCon，12月10-12日围绕 AI 与非洲游戏展开会议、路演和游戏节。适合关注新兴市场活动与 AI 应用的从业者扫读。",
+      "url": "https://www.pocketgamer.biz/maliyocon-2-kicks-off-in-lagos-with-ai-and-gaming-focus/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-10T10:00:00",
+      "fetched_at": "2026-12-11T10:43:21",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "6deed1e4c8",
       "title": "ESA 呼吁美国推出电子游戏税收抵免",
