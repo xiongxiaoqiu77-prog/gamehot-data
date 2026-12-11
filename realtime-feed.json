@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-11T11:15:55",
+  "updated_at": "2026-12-11T16:14:31",
   "articles": [
+    {
+      "id": "3f49291eb9",
+      "title": "（投票开启）Golden TWIG 2026：业界最诚实奖项第四届",
+      "zh_desc": "Golden TWIG 2026 投票开启，覆盖从 Talk of the Year 到 Limping Donkey 的 10 个奖项类别，获奖者将于 12 月 30 日公布。对从业者而言，这是一份观察海外游戏行业社区情绪与年度话题的轻量参考。",
+      "url": "https://www.deconstructoroffun.com/blog/golden-twig-2026-nominations",
+      "source": "Deconstructor of Fun",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T07:47:19",
+      "fetched_at": "2026-12-11T16:14:31",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA VI",
+          "desc": "开放世界犯罪动作游戏，文中称其发售后五天即超过所有主持人的年终销量预估。"
+        },
+        {
+          "name": "PEAK",
+          "desc": "廉价合作游戏，文中称其在Steam售出约1400万份、售价8美元。"
+        },
+        {
+          "name": "R.E.P.O.",
+          "desc": "廉价合作游戏，与PEAK同属文中提到的“friendslop”增长潮。"
+        },
+        {
+          "name": "RV There Yet?",
+          "desc": "廉价合作游戏，文中称其与PEAK、R.E.P.O.采用相似打法。"
+        },
+        {
+          "name": "How to Fish",
+          "desc": "合作向廉价游戏，文中称其前六周卖出1100万份。"
+        },
+        {
+          "name": "Clash Royale",
+          "desc": "Supercell的移动端策略对战游戏，文中提到其年度博客称录得创纪录增长。"
+        },
+        {
+          "name": "MindsEye",
+          "desc": "Build a Rocket Boy的游戏，文中称公司因所谓打压该作的阴谋起诉YouTuber、记者和员工。"
+        }
+      ]
+    },
     {
       "id": "46ccf4f4fc",
       "title": "Pocket Gamer Awards 2027 投票现已开启",
