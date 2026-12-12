@@ -1,6 +1,277 @@
 {
-  "updated_at": "2026-12-12T10:26:35",
+  "updated_at": "2026-12-12T11:01:29",
   "articles": [
+    {
+      "id": "25c69939dc",
+      "title": "《GTA VI》横扫 2026 年 The Game Awards",
+      "zh_desc": "Rockstar 新作几乎包揽所有提名奖项，其余厂商只能在剩余奖项中争夺。反映头部 3A 产品对行业注意力的垄断，可作为观察市场格局的行业背景信息。",
+      "url": "https://www.gamedeveloper.com/console/untitled",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T16:52:12",
+      "fetched_at": "2026-12-12T11:01:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "Rockstar 的开放世界犯罪动作游戏，在 2026 年 The Game Awards 九项提名中斩获八项。"
+        },
+        {
+          "name": "The Legend of Zelda: Ocarina of Time",
+          "desc": "任天堂经典动作冒险作品，在文中成为 GTA VI 唯一失奖项的对手。"
+        },
+        {
+          "name": "Big Walk",
+          "desc": "独立游戏，在文中获得两项奖，具体玩法未详述。"
+        },
+        {
+          "name": "Pokémon Pokopia",
+          "desc": "宝可梦题材作品，在文中获得两项奖，具体玩法未详述。"
+        },
+        {
+          "name": "007 First Light",
+          "desc": "IO Interactive 的詹姆斯·邦德题材游戏，获年度游戏等提名。"
+        },
+        {
+          "name": "Control Resonant",
+          "desc": "Remedy/Annapurna 的超自然动作游戏，获多项提名。"
+        },
+        {
+          "name": "Phantom Blade Zero",
+          "desc": "S-GAME 的动作游戏，获年度游戏等提名。"
+        },
+        {
+          "name": "Resident Evil Requiem",
+          "desc": "Capcom 的生存恐怖游戏，获多项提名。"
+        },
+        {
+          "name": "Pragmata",
+          "desc": "Capcom 的科幻动作游戏，获最佳游戏指导等提名。"
+        },
+        {
+          "name": "Wuthering Waves",
+          "desc": "Kuro Games 的开放世界动作 RPG，获玩家之声提名。"
+        },
+        {
+          "name": "The Blood of Dawnwalker",
+          "desc": "Rebel Wolves/Bandai Namco 的黑暗奇幻 RPG，获最佳叙事提名。"
+        },
+        {
+          "name": "Mouse: P.I. For Hire",
+          "desc": "Fumi/PlaySide 的卡通风格侦探射击游戏，获最佳艺术指导提名。"
+        },
+        {
+          "name": "Ace Combat 8: Wings of Theve",
+          "desc": "Bandai Namco 的空战游戏，获最佳配乐提名。"
+        },
+        {
+          "name": "Mixtape",
+          "desc": "Beethoven & Dinosaur/Annapurna 的音乐题材叙事游戏，获最佳配乐提名。"
+        },
+        {
+          "name": "Marvel’s Wolverine",
+          "desc": "Insomniac/Sony 的超级英雄动作游戏，获最佳表演提名。"
+        },
+        {
+          "name": "Saros",
+          "desc": "获最佳表演提名的游戏，具体类型未在文中详述。"
+        }
+      ]
+    },
+    {
+      "id": "6647557ab9",
+      "title": "The Game Awards 折射出一个不敢冒险的行业｜评论",
+      "zh_desc": "评论文章指出 TGA 已演变为高度商业化、模式固化的年度秀场，AAA 厂商普遍趋于保守。对理解大厂发行节奏与市场风险偏好有一定参考，但不涉及具体玩法或变现分析。",
+      "url": "https://www.gamesindustry.biz/the-game-awards-showcased-an-industry-taking-no-risks-opinion",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T14:44:20",
+      "fetched_at": "2026-12-12T11:01:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA 6",
+          "desc": "Rockstar 的开放世界大作，文中称其为行业长期等待后发售的焦点。"
+        },
+        {
+          "name": "Highguard",
+          "desc": "Wildlight Entertainment 的实时服务游戏，去年 TGA 压轴公布后上线数月即关停。"
+        }
+      ]
+    },
+    {
+      "id": "fa52da131e",
+      "title": "《GTA 6》在 2026 年 The Game Awards 九项提名中斩获八项，包括年度游戏",
+      "zh_desc": "《GTA 6》拿下年度游戏与最佳表演等奖项，Manni L. Perez 凭 Lucia Caminos 获奖。属行业头部事件报道，可作为市场热度与竞争格局的背景信息。",
+      "url": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T08:44:00",
+      "fetched_at": "2026-12-12T11:01:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "Rockstar 的开放世界犯罪动作游戏，获年度游戏等八项大奖。"
+        },
+        {
+          "name": "The Legend of Zelda: Ocarina of Time",
+          "desc": "任天堂经典动作冒险重制版，获最佳艺术指导。"
+        },
+        {
+          "name": "Pokémon Pokopia",
+          "desc": "Game Freak 与 Omega Force 的宝可梦作品，获最佳家庭游戏和最佳模拟/策略游戏。"
+        },
+        {
+          "name": "Big Walk",
+          "desc": "House House 的独立游戏，获最佳多人游戏和最具影响力游戏。"
+        },
+        {
+          "name": "Mina the Hollower",
+          "desc": "Yacht Club Games 的复古风格独立动作游戏，获最佳独立游戏。"
+        },
+        {
+          "name": "Orbitals",
+          "desc": "Shapefarm 的独立首作，获最佳首秀独立游戏。"
+        },
+        {
+          "name": "The Blood of Dawnwalker",
+          "desc": "Rebel Wolves/Bandai Namco 的黑暗奇幻 RPG，获最佳 RPG。"
+        },
+        {
+          "name": "The Witcher 3: Wild Hunt",
+          "desc": "CD Projekt Red 的开放世界 RPG，因近期更新获最佳持续运营游戏。"
+        },
+        {
+          "name": "The Witcher 4",
+          "desc": "CD Projekt Red 的《巫师》系列新作，获最受期待游戏。"
+        },
+        {
+          "name": "Memento Mori",
+          "desc": "下一部《BioShock》作品，文中仅公布标题。"
+        },
+        {
+          "name": "BioShock",
+          "desc": "第一人称恐怖射击系列，文中宣布将推出重制版。"
+        },
+        {
+          "name": "Star Wars: Knights of the Old Republic remake",
+          "desc": "经典星战 RPG 的重制版，文中正式公布。"
+        },
+        {
+          "name": "Ace Attorney: Next Chapter",
+          "desc": "Capcom 的法庭辩论冒险游戏新作，文中宣布开发中。"
+        },
+        {
+          "name": "Resident Evil Requiem",
+          "desc": "Capcom 的生存恐怖游戏，文中宣布 DLC 开发中。"
+        },
+        {
+          "name": "The Simpsons: Hit & Run remake",
+          "desc": "辛普森题材开放世界驾车动作游戏的重制版，文中宣布推出。"
+        },
+        {
+          "name": "Resident Evil Veronica",
+          "desc": "Capcom 的生存恐怖作品，文中发布新预告。"
+        },
+        {
+          "name": "Spyro: A Realm Beyond",
+          "desc": "古惑狼式平台动作游戏的新作，文中发布新预告。"
+        },
+        {
+          "name": "Marvel’s Wolverine",
+          "desc": "Insomniac/Sony 的超级英雄动作游戏，获无障碍创新奖。"
+        },
+        {
+          "name": "Crimson Desert",
+          "desc": "Pearl Abyss 的开放世界动作 RPG，获最佳社区支持。"
+        },
+        {
+          "name": "Where Winds Meet",
+          "desc": "Everstone/网易的武侠开放世界游戏，获最佳移动游戏。"
+        },
+        {
+          "name": "Little Nightmares VR: Altered Echoes",
+          "desc": "小小梦魇系列的 VR 恐怖冒险作品，获最佳 VR/AR。"
+        },
+        {
+          "name": "Phantom Blade Zero",
+          "desc": "S-Game 的动作游戏，获最佳动作游戏。"
+        }
+      ]
+    },
+    {
+      "id": "d00126ec8f",
+      "title": "AI 游戏平台 Astrocade 完成 6000 万美元融资",
+      "zh_desc": "主打用户创作与可玩内容的 AI 游戏平台 Astrocade 完成 B 轮 6000 万美元融资，资金将用于平台扩张与创作工具建设。对关注 UGC、AI 生成内容与轻量玩法平台化的从业者有参考价值。",
+      "url": "https://www.pocketgamer.biz/ai-powered-games-platform-astrocade-raises-60m/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-11T16:30:00",
+      "fetched_at": "2026-12-12T11:01:29",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "69bdb87626",
+      "title": "腾讯再向《Assassin's Creed》开发商 Ubisoft 注资 4.48 亿欧元",
+      "zh_desc": "腾讯追加投资约 4.83 亿美元，用于强化 Ubisoft 的流动性、应对债务到期并支撑内容管线。属资本层面动向，可侧面观察大厂对重度 IP 与手游化的布局意图。",
+      "url": "https://www.pocketgamer.biz/tencent-invests-another-448-million-into-assassins-creed-maker-ubisoft/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T15:43:00",
+      "fetched_at": "2026-12-12T11:01:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Assassin's Creed",
+          "desc": "育碧旗舰动作冒险系列，文中列为 Vantage Studios 重点 IP。"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six",
+          "desc": "战术射击系列，文中列为 Vantage Studios 重点 IP。"
+        },
+        {
+          "name": "Far Cry",
+          "desc": "开放世界射击系列，文中列为 Vantage Studios 重点 IP。"
+        },
+        {
+          "name": "Assassin's Creed Black Flag Resynced",
+          "desc": "《刺客信条》系列作品，文中称其取得商业成功。"
+        },
+        {
+          "name": "Rainbow Six Siege",
+          "desc": "战术射击游戏，文中称其势头回升。"
+        },
+        {
+          "name": "Rayman Legends Retold",
+          "desc": "雷曼平台动作游戏，文中称近期反响良好。"
+        }
+      ]
+    },
+    {
+      "id": "59251f4bae",
+      "title": "Firstpoint VC 的 Mike Fischer：资本匮乏地区的小型工作室将因 AI 受益",
+      "zh_desc": "投资人在 MaliyoCon 上表示，尼日利亚等地区的小团队拥有技术与人才但缺乏资本，AI 将缩小其与大厂的产能差距。对评估 AI 在中小团队研发成本结构中的作用有一定启发。",
+      "url": "https://www.pocketgamer.biz/small-studios-in-undercapitalised-regions-will-win-with-ai-says-firstpoint-vcs-mike-fischer/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T10:15:00",
+      "fetched_at": "2026-12-12T11:01:29",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Lagos Life",
+          "desc": "尼日利亚开发者用 AI 制作的网页游戏，面向本地社区。"
+        }
+      ]
+    },
     {
       "id": "5b01e90702",
       "title": "新游汇总：Lost Order、Silver Palace、Century新测试、Dispatch、Bugsnax、Gothic II等",
