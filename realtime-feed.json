@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-12T18:07:53",
+  "updated_at": "2026-12-12T21:27:04",
   "articles": [
+    {
+      "id": "dd9163817c",
+      "title": "Acorn Computers 联合创始人 Chris Curry 去世，享年 80 岁",
+      "zh_desc": "报道 Acorn Computers 联合创始人 Chris Curry 去世的消息。该内容属于游戏/计算机行业人物动态，但与休闲手游设计、运营和变现的直接关联较弱。",
+      "url": "https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T13:08:00",
+      "fetched_at": "2026-12-12T21:27:04",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "5877de2e9d",
       "title": "多位开发者在游戏大奖上呼吁自由巴勒斯坦，打破多年趋势",
