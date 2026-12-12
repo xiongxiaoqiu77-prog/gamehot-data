@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-12T11:37:03",
+  "updated_at": "2026-12-12T12:12:25",
   "articles": [
+    {
+      "id": "e44b016d63",
+      "title": "关于 PG Connects London 2027，你需要知道的一切",
+      "zh_desc": "文章介绍 PG Connects London 2027 的举办时间、规模、参会构成和活动安排，预计 2027 年 1 月 18-19 日举行。对从业者而言是行业会议与商务 networking 资讯，与休闲游戏分析关联一般。",
+      "url": "https://www.pocketgamer.biz/everything-you-need-to-know-about-pg-connects-london-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T09:30:00",
+      "fetched_at": "2026-12-12T12:12:25",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "3a08bf000d",
+      "title": "ESA 呼吁美国当局为游戏开发者引入税收激励",
+      "zh_desc": "文章报道美国正在讨论为电影公司提供税收减免，ESA 认为游戏工作室也应获得类似支持。对从业者了解美国游戏产业政策环境有一定参考价值，但不涉及休闲游戏设计或变现。",
+      "url": "https://gameworldobserver.com/2026/12/11/the-esa-has-urged-the-u-s-authorities-to-introduce-tax-incentives-for-game-developers",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T13:25:27",
+      "fetched_at": "2026-12-12T12:12:25",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Spyro: A Realm Beyond",
+          "desc": "Spyro系列的3D平台冒险游戏，文中仅提及名称，未展开介绍。"
+        }
+      ]
+    },
     {
       "id": "f652e7a85c",
       "title": "2026年终回顾，对话Mark DeLoura",
