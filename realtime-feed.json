@@ -1,6 +1,151 @@
 {
-  "updated_at": "2026-12-12T11:01:29",
+  "updated_at": "2026-12-12T11:37:03",
   "articles": [
+    {
+      "id": "f652e7a85c",
+      "title": "2026年终回顾，对话Mark DeLoura",
+      "zh_desc": "文章邀请Mark DeLoura等回顾2026年游戏行业大事与趋势。内容偏宏观行业总结，可帮助从业者把握年度环境变化，但未聚焦休闲游戏机制或变现。",
+      "url": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T15:30:00",
+      "fetched_at": "2026-12-12T11:37:03",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "开放世界犯罪动作冒险系列新作，文中列为2026年重磅发布之一。"
+        },
+        {
+          "name": "Dressmaker",
+          "desc": "2026年意外走红的作品，文中作为 unexpected hit 提及。"
+        },
+        {
+          "name": "Control Resonant",
+          "desc": "以主角塑造引发讨论的《Control》相关作品。"
+        },
+        {
+          "name": "Mina The Hollower",
+          "desc": "复古掌机风格的动作冒险游戏，文中列为2026年受关注作品之一。"
+        },
+        {
+          "name": "Titanium Court",
+          "desc": "2026年受关注的新作之一，具体类型文中未展开。"
+        }
+      ]
+    },
+    {
+      "id": "074853f96e",
+      "title": "Women-Led Games平台推出面向女性主导及女性占多数工作室的资助计划",
+      "zh_desc": "Women-Led Games推出5000至20000美元资助计划，支持女性主导和女性占多数的游戏工作室。对从业者了解多元团队资金支持与行业生态有参考价值。",
+      "url": "https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T14:59:40",
+      "fetched_at": "2026-12-12T11:37:03",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Spirit City: Lofi Sessions",
+          "desc": "结合 Lo-fi 音乐与专注/生产力玩法的休闲游戏，收录于 Women-Led Games Humble Bundle。"
+        },
+        {
+          "name": "Between Horizons",
+          "desc": "科幻叙事解谜冒险游戏，收录于 Women-Led Games Humble Bundle。"
+        },
+        {
+          "name": "Drywall Eating Simulator",
+          "desc": "荒诞模拟类独立游戏，收录于 Women-Led Games Humble Bundle。"
+        },
+        {
+          "name": "Tainted",
+          "desc": "Studio Imugi 开发的独立游戏，入选 Women-Led Games 展示。"
+        },
+        {
+          "name": "Heidi's Legacy",
+          "desc": "Humble Reeds 开发的独立游戏，入选 Women-Led Games 展示。"
+        },
+        {
+          "name": "Ledgerbound",
+          "desc": "OmniMegaSuperCorp 开发的独立游戏，入选 Women-Led Games 展示。"
+        },
+        {
+          "name": "Oh Apollo",
+          "desc": "Blue Backpack 开发的独立游戏，入选 Women-Led Games 展示。"
+        },
+        {
+          "name": "Lost & Found: A This Bed We Made Story",
+          "desc": "《This Bed We Made》衍生故事，作为 Lowbirth Games 的叙事作品入选展示。"
+        },
+        {
+          "name": "Drawnsters",
+          "desc": "Pillow Fight 开发的独立游戏，入选 Women-Led Games 展示。"
+        },
+        {
+          "name": "Wish Upon a Llama",
+          "desc": "Whitethorn Games 开发的独立游戏，入选 Women-Led Games 展示。"
+        },
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "开放世界犯罪动作冒险游戏，文中称其在 TGA 获得九项提名中的八项，包括年度游戏。"
+        }
+      ]
+    },
+    {
+      "id": "fd5f0fa4d2",
+      "title": "PCGamesN与Pocket Tactics发行商Network N裁撤大部分编辑人员",
+      "zh_desc": "Network N因流量与广告收入下滑，裁撤包括大部分编辑在内的员工，旗下PCGamesN和Pocket Tactics受影响。该消息反映游戏媒体经营压力，对休闲游戏厂商的媒体投放环境有间接参考。",
+      "url": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T14:14:00",
+      "fetched_at": "2026-12-12T11:37:03",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "71a57b5e3c",
+      "title": "《Hitman World of Assassination》玩家数达8800万，终身销量突破2800万份",
+      "zh_desc": "该作玩家数达到8800万，累计销量超过2800万份，体现硬核潜行IP的长线运营成绩。对休闲游戏从业者了解长线IP运营有参考，但品类差异较大。",
+      "url": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T13:51:40",
+      "fetched_at": "2026-12-12T11:37:03",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Hitman World of Assassination",
+          "desc": "潜行动作暗杀游戏合集，文中称其玩家数达8800万、终身销量超2800万。"
+        },
+        {
+          "name": "Far Cry 6",
+          "desc": "开放世界第一人称射击游戏，文中作为演员吉安卡洛·埃斯波西托的参演作品被提及。"
+        }
+      ]
+    },
+    {
+      "id": "5c3bd96b9e",
+      "title": "ESA呼吁美国政府将影视制作税收优惠法案扩展至游戏行业",
+      "zh_desc": "ESA正推动将拟议中的影视制作税收激励扩展至游戏产业，以降低开发成本。该政策动向可能影响美国游戏工作室，对休闲游戏公司也有潜在成本与选址参考。",
+      "url": "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T10:42:10",
+      "fetched_at": "2026-12-12T11:37:03",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "开放世界犯罪动作冒险游戏，文中称其2026年11月19日发售，首日零售额37.9亿美元，成为史上最大娱乐产品发布。"
+        }
+      ]
+    },
     {
       "id": "25c69939dc",
       "title": "《GTA VI》横扫 2026 年 The Game Awards",
