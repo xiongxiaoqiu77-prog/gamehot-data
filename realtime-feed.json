@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-12T21:27:04",
+  "updated_at": "2026-12-13T00:13:06",
   "articles": [
+    {
+      "id": "403c8335cd",
+      "title": "游戏行业未能参与欧盟《数字公平法案》| Week in Mobile Games 播客",
+      "zh_desc": "本期播客围绕欧盟《数字公平法案》与手游行业最新动态展开讨论，分析行业未能有效参与监管沟通的问题。对休闲游戏从业者而言，有助于跟踪欧洲合规风向及可能影响玩法、运营的政策变化。",
+      "url": "https://www.pocketgamer.biz/week-in-mobile-games-podcast-114/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-12T15:30:00",
+      "fetched_at": "2026-12-13T00:13:06",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Crusader Kings 3",
+          "desc": "Paradox Interactive 的中世纪历史大战略游戏，结合王朝管理、角色扮演与政治阴谋。"
+        },
+        {
+          "name": "Angry Birds",
+          "desc": "Rovio 的物理弹射益智游戏系列，以弹弓发射鸟类攻击猪的堡垒为核心玩法，并扩展到影视。"
+        },
+        {
+          "name": "Honor of Kings",
+          "desc": "腾讯的 5v5 MOBA 手游，主打英雄对战、团队竞技和移动端多人竞技。"
+        },
+        {
+          "name": "PUBG Mobile",
+          "desc": "战术竞技射击手游，以百人空降、搜集装备并生存到最后为核心玩法。"
+        },
+        {
+          "name": "Top Lords",
+          "desc": "相关移动游戏榜单标题中提及的领主/策略题材游戏，正文未展开具体玩法。"
+        }
+      ]
+    },
     {
       "id": "dd9163817c",
       "title": "Acorn Computers 联合创始人 Chris Curry 去世，享年 80 岁",
