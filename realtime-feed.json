@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-12T12:12:25",
+  "updated_at": "2026-12-12T18:07:53",
   "articles": [
+    {
+      "id": "5877de2e9d",
+      "title": "多位开发者在游戏大奖上呼吁自由巴勒斯坦，打破多年趋势",
+      "zh_desc": "在 The Game Awards 上，多位开发者公开呼吁“自由巴勒斯坦”，Big Walk 联合设计师 Jake Strasser 还号召玩家抵制 Xbox，Xbox 已作出回应。该文属于游戏行业社会议题新闻，对三消/休闲游戏设计、运营和变现无直接参考价值。",
+      "url": "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T20:01:47",
+      "fetched_at": "2026-12-12T18:07:53",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Big Walk",
+          "desc": "由House House开发、获得Games for Impact奖的游戏，因参与对Xbox的抵制而未在Xbox发行。"
+        },
+        {
+          "name": "Mina the Hollower",
+          "desc": "由Yacht Club Games开发、获得Best Independent Game奖的独立游戏。"
+        }
+      ]
+    },
     {
       "id": "e44b016d63",
       "title": "关于 PG Connects London 2027，你需要知道的一切",
