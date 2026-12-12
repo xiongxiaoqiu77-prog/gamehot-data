@@ -1,6 +1,234 @@
 {
-  "updated_at": "2026-12-11T18:29:01",
+  "updated_at": "2026-12-12T10:26:35",
   "articles": [
+    {
+      "id": "5b01e90702",
+      "title": "新游汇总：Lost Order、Silver Palace、Century新测试、Dispatch、Bugsnax、Gothic II等",
+      "zh_desc": "本周新游盘点涵盖多款移动与独立游戏，包括中国限定Don't Starve上线、腾讯AI游戏制作应用及8 Ball Pool竞品。对关注新品动态和休闲赛道竞争的从业者有信息价值，但缺少深度拆解。",
+      "url": "https://mobilegamer.biz/new-game-digest-lost-order-silver-palace-another-new-century-beta-dispatch-bugsnax-gothic-ii-more/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T11:11:20",
+      "fetched_at": "2026-12-12T10:26:35",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Lost Order",
+          "desc": "Cygames 公布的 2027 年跨平台新作，由《最终幻想战略版》《Dragalia Lost》老兵打造。"
+        },
+        {
+          "name": "Silver Palace",
+          "desc": "Elementa Games 的开放世界侦探 ARPG，12 月 14 日全球上线 iOS、Android、PC 和 PS5。"
+        },
+        {
+          "name": "Farmland Match",
+          "desc": "Century Games 测试中的三消加农场 meta 新游，结合 Royal Match 式 match 3 与 farming 玩法。"
+        },
+        {
+          "name": "Dispatch",
+          "desc": "AdHoc 出品的超级英雄职场喜剧互动叙事游戏，移动端免费开局、20 美元解锁完整版。"
+        },
+        {
+          "name": "Bugsnax+",
+          "desc": "Young Horses 的古怪生物收集游戏，1 月 7 日登陆 Apple Arcade。"
+        },
+        {
+          "name": "Gothic II",
+          "desc": "Piranha Bytes 的经典 RPG，已移植 iOS，售价 10.99 美元，暂无 Android 消息。"
+        },
+        {
+          "name": "ReStory",
+          "desc": "TinyBuild 与 Mandragora 的 Y2K 日本背景休闲电器维修模拟器，12 月 21 日登陆 iOS 和 Android。"
+        },
+        {
+          "name": "Replaced",
+          "desc": "Atari 与 Sad Cat 的 20 美元赛博朋克冒险独立游戏，已上线 Google Play。"
+        },
+        {
+          "name": "Dead Account: Two Blue Flames",
+          "desc": "Smilegate 与 Ian Games 的团队 roguelite 新作，已在东南亚软启动并开放预注册。"
+        },
+        {
+          "name": "Don't Starve: Newhome",
+          "desc": "Klei 系列授权、腾讯在中国推出的《饥荒》新作，上线前预注册超 3000 万。"
+        }
+      ]
+    },
+    {
+      "id": "5861d17b2b",
+      "title": "《Coin Master》开发商Moon Active将裁员200人",
+      "zh_desc": "Moon Active计划裁减约200名员工，占 workforce 10%，为今年第三轮裁员，累计约365人。该消息反映休闲社交游戏公司的成本压力，对同行评估组织与项目组合有警示价值。",
+      "url": "https://www.pocketgamer.biz/coin-master-developer-moon-active-to-lay-off-200-staff/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-11T17:25:00",
+      "fetched_at": "2026-12-12T10:26:35",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Coin Master",
+          "desc": "Moon Active 的旗舰休闲社交博彩与建造游戏，也是本次裁员新闻的核心产品。"
+        },
+        {
+          "name": "Travel Town",
+          "desc": "Moon Active 旗下的合并类休闲手游。"
+        },
+        {
+          "name": "Coin Master - Board Adventure",
+          "desc": "Coin Master 衍生出的棋盘冒险版本或产品。"
+        },
+        {
+          "name": "Jelly Busters",
+          "desc": "Moon Active 组合中的一款休闲手游。"
+        },
+        {
+          "name": "Family Island",
+          "desc": "Moon Active 旗下的农场岛屿经营休闲游戏。"
+        },
+        {
+          "name": "Hole Stars",
+          "desc": "Moon Active 组合中的一款休闲手游。"
+        },
+        {
+          "name": "Reality Bay",
+          "desc": "Moon Active 组合中的一款休闲手游。"
+        }
+      ]
+    },
+    {
+      "id": "e769e05197",
+      "title": "AI对游戏工作室的生存威胁",
+      "zh_desc": "文章讨论AI使游戏在预告或demo阶段就被快速克隆，手游克隆问题由来已久。对休闲游戏团队思考差异化、IP与快速迭代壁垒有参考价值，但并非具体机制拆解。",
+      "url": "https://www.pocketgamer.biz/ais-existential-threat-to-game-studios/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-11T17:10:00",
+      "fetched_at": "2026-12-12T10:26:35",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Flappy Bird",
+          "desc": "作为克隆现象案例被提及的经典超休闲手游。"
+        },
+        {
+          "name": "Gardenscapes",
+          "desc": "文中提及的休闲手游，所属开发商被指持续裁员并受 AI 影响。"
+        },
+        {
+          "name": "Township",
+          "desc": "同开发商旗下的城镇经营类休闲手游，被提及裁员与 AI 影响。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "Epic Games 的旗舰大逃杀与平台游戏，文中提及 CEO 对 AI 的态度。"
+        }
+      ]
+    },
+    {
+      "id": "32c8d78220",
+      "title": "英国游戏业成功、loot boxes未来、Angry Birds视觉识别与家庭游戏未来 | Week in Views",
+      "zh_desc": "PocketGamer.biz团队深入评述本周移动游戏话题，包括英国游戏业表现、loot boxes监管前景、Angry Birds品牌视觉与家庭游戏趋势。对休闲游戏从业者了解变现监管和家庭向市场有参考价值。",
+      "url": "https://www.pocketgamer.biz/uk-games-industry-success-the-future-of-loot-boxes-angry-birds-visual-identity-and-the-future-of-family-gaming-week-in-views/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-11T16:40:00",
+      "fetched_at": "2026-12-12T10:26:35",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA 6",
+          "desc": "Rockstar Games 的开放世界犯罪动作游戏，在 TGA 2026 获年度游戏等多项大奖。"
+        },
+        {
+          "name": "Star Wars: Galactic Racer",
+          "desc": "Fuse Games 开发、Secret Mode 发行的体育与竞速游戏，获 TGA 最佳体育/竞速奖。"
+        },
+        {
+          "name": "007 First Light",
+          "desc": "IO Interactive 的詹姆斯·邦德题材游戏，文中提及其布莱顿团队。"
+        },
+        {
+          "name": "Besiege Together",
+          "desc": "Spiderling Studios 在预告片中亮相的《Besiege》相关新作。"
+        },
+        {
+          "name": "Fable",
+          "desc": "文中作者期待的 Xbox 奇幻 RPG 系列新作。"
+        },
+        {
+          "name": "Alien: Isolation 2",
+          "desc": "文中作者期待的《异形：隔离》续作。"
+        },
+        {
+          "name": "Angry Birds",
+          "desc": "Rovio 的经典弹弓物理益智游戏，标题提及讨论其视觉识别。"
+        }
+      ]
+    },
+    {
+      "id": "a427d4bd08",
+      "title": "新作汇总：Dispatch、Laila’s Arcane Quarry、Gothic II Complete Classic等",
+      "zh_desc": "文章汇总近期值得关注的移动游戏及其开发商和发行商信息。对休闲游戏从业者发现新品与品类趋势有轻度参考，但缺少专业玩法或变现分析。",
+      "url": "https://www.pocketgamer.biz/new-release-roundup-dispatch-lailas-arcane-quarry-gothic-ii-complete-classic-and-more/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-11T15:55:00",
+      "fetched_at": "2026-12-12T10:26:35",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Dispatch",
+          "desc": "AdHoc 的章节式职场喜剧，移动端可免费试玩前四章，扮演机甲被毁后调度超级英雄的 Mecha Man。"
+        },
+        {
+          "name": "Microlandia",
+          "desc": "体素风格社会经济模拟游戏，从 Steam 移植到移动端，版本 2.6，采用买断制。"
+        },
+        {
+          "name": "Last Defense: WW2",
+          "desc": "Yarnhub 首款手游，休闲策略塔防，玩家部署、合并和升级单位，含 10 个二战战役。"
+        },
+        {
+          "name": "Laila’s Arcane Quarry",
+          "desc": "Code and Design 的像素风采矿 RPG，通过划屏在魔法阵中采矿，支持最多 8 小时 AFK。"
+        },
+        {
+          "name": "Gothic II Complete Classic",
+          "desc": "开放世界奇幻 RPG《Gothic II》完整经典版，现登陆移动端，含阵营选择、200 多种武器法术等。"
+        }
+      ]
+    },
+    {
+      "id": "484b0a3d61",
+      "title": "投资者建议非洲工作室在路演前证明留存与发现能力",
+      "zh_desc": "MaliyoCon 2投资者小组建议非洲工作室尽早测试需求、留存和发现，以证明玩家想要其游戏。对休闲手游早期验证、买量发现与留存指标设计有参考价值。",
+      "url": "https://www.pocketgamer.biz/investors-tell-african-studios-to-prove-retention-and-discovery-before-pitching/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-11T14:04:00",
+      "fetched_at": "2026-12-12T10:26:35",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "7cdbee6eaa",
+      "title": "几分钟生成设计文档，再花数小时修复：两家约旦工作室如何从AI中获得价值",
+      "zh_desc": "Golden Lynx用AI代理快速生成游戏设计文档但需大量修正，Maysalward则把 routine 工作交给AI并支付更高成本。对休闲游戏团队评估AI在设计和生产流程中的实际收益有参考价值。",
+      "url": "https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-11T11:10:00",
+      "fetched_at": "2026-12-12T10:26:35",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "550a494993",
       "title": "迪士尼的 Fortnite 交易将儿童引向游戏成瘾经济",
