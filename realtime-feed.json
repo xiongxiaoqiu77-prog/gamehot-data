@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-15T01:48:24",
+  "updated_at": "2026-12-15T02:20:19",
   "articles": [
+    {
+      "id": "dcfed9e89a",
+      "title": "Nintendo 将自 1 月起整治 eShop 中误导性及低质量游戏",
+      "zh_desc": "Nintendo 为 Nintendo eShop 推出新的内容准则，针对低质量、误导性和抄袭类游戏进行治理。对关注平台政策与休闲游戏生态的从业者具有参考价值，但内容偏向平台治理资讯，与三消品类设计关联有限。",
+      "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T18:13:10",
+      "fetched_at": "2026-12-15T02:20:19",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "a35c81de75",
       "title": "EVE Online 遭遇数据泄露，用户邮箱、用户名和角色名被曝光",
