@@ -1,6 +1,194 @@
 {
-  "updated_at": "2026-12-15T00:08:51",
+  "updated_at": "2026-12-15T00:43:02",
   "articles": [
+    {
+      "id": "84762d7cf5",
+      "title": "游戏行业正在忽视其最大受众",
+      "zh_desc": "基于 Google 与 Tobias Knoke 的新研究，指出超过一半的成年移动游戏玩家年龄在45岁以上，但营销预算投向该群体的比例不足十分之一；为休闲手游的受众定位与买量策略提供参考，并讨论该研究的不足。",
+      "url": "https://www.deconstructoroffun.com/blog/gaming-biggest-audience",
+      "source": "Deconstructor of Fun",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-14T11:00:12",
+      "fetched_at": "2026-12-15T00:43:02",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Royal Match",
+          "desc": "三消益智手游，面向成熟玩家且收入表现突出。"
+        },
+        {
+          "name": "Candy Crush",
+          "desc": "经典三消益智手游，覆盖大量成熟玩家。"
+        }
+      ]
+    },
+    {
+      "id": "294e54458b",
+      "title": "Nintendo 疑似更新 eShop 指南，禁止低投入换皮游戏",
+      "zh_desc": "Nintendo 加强对缺乏足够审核与质量控制的低质量游戏监管，可能影响主机平台换皮/山寨游戏生态；对休闲游戏出海与平台合规有间接参考。",
+      "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T14:57:15",
+      "fetched_at": "2026-12-15T00:43:02",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "开放世界动作冒险游戏，相关报道提及它主导 2026 Game Awards。"
+        },
+        {
+          "name": "Power Rangers: Battle for the Grid",
+          "desc": "团队对战格斗游戏，相关新闻提及开发商 nWay 将关闭。"
+        },
+        {
+          "name": "Zephon",
+          "desc": "4X 策略游戏，作者简介中提及为其参与作品。"
+        },
+        {
+          "name": "Down With The Ship",
+          "desc": "Iron Anchor Studios 的游戏作品，具体类型文中未说明。"
+        },
+        {
+          "name": "Endless Space 2",
+          "desc": "Amplitude Studio 于 2017 年推出的 4X 太空策略游戏。"
+        }
+      ]
+    },
+    {
+      "id": "f7be83be53",
+      "title": "Coin Master 开发商 Moon Active 据报裁员200人，尽管全年收入创纪录",
+      "zh_desc": "Moon Active 在收入创纪录的年份仍裁员约200人，约占员工总数10%；反映头部休闲手游公司在成本控制与组织调整上的压力，值得关注其产品与买量策略变化。",
+      "url": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-14T16:26:50",
+      "fetched_at": "2026-12-15T00:43:02",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Coin Master",
+          "desc": "社交 casino 手游，累计玩家消费超过 60 亿美元。"
+        },
+        {
+          "name": "Travel Town",
+          "desc": "合并类手游，Moon Active 产品组合之一。"
+        },
+        {
+          "name": "Family Island",
+          "desc": "农场/岛屿模拟经营手游，Moon Active 产品组合之一。"
+        }
+      ]
+    },
+    {
+      "id": "95d19bf344",
+      "title": "人事动态汇总：Scopely、Nexon、Roblox、Apple、SciPlay、AppLovin 等公司变动",
+      "zh_desc": "汇总 Scopely、Nexon、Roblox、Apple、SciPlay、AppLovin 等公司及 King、Hutch、SuperPlay 等厂商的高管与招聘动态；可作为休闲手游行业组织变化的常规情报。",
+      "url": "https://mobilegamer.biz/jobs-digest-moves-and-promotions-at-scopely-nexon-roblox-apple-sciplay-applovin-and-more/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T10:48:27",
+      "fetched_at": "2026-12-15T00:43:02",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Monopoly Go",
+          "desc": "大富翁主题手游，Scopely 旗下产品。"
+        },
+        {
+          "name": "Pokémon Go",
+          "desc": "AR 位置服务手游，Scopely 团队参与相关业务。"
+        },
+        {
+          "name": "Deadpool VR",
+          "desc": "VR 游戏，文中提及 Meta 前 QA 经理曾参与。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "大逃杀/建造射击游戏，Epic Games 旗下作品。"
+        }
+      ]
+    },
+    {
+      "id": "7bc19fa2c1",
+      "title": "ESA 呼吁美国为游戏开发提供联邦税收抵免",
+      "zh_desc": "ESA 向美国众议院筹款委员会提交意见，呼吁将游戏开发纳入联邦税收激励，以提升美国与其他主要游戏开发市场的竞争力；属于政策与产业环境资讯。",
+      "url": "https://www.pocketgamer.biz/esa-calls-for-federal-tax-credit-for-us-game-development/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T15:45:00",
+      "fetched_at": "2026-12-15T00:43:02",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "dad0f2de2d",
+      "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+      "zh_desc": "文章比较 iPhone、iPad 和 Mac 等不同屏幕与交互设备上的游戏体验，并介绍多款为 iPhone Duo 适配的游戏；对关注苹果生态休闲游戏适配的从业者有参考价值。",
+      "url": "https://sspai.com/post/120661",
+      "source": "少数派",
+      "category": "泛游戏",
+      "score": 5,
+      "published_at": "2026-12-14T08:12:46",
+      "fetched_at": "2026-12-15T00:43:02",
+      "lang": "zh",
+      "games": [
+        {
+          "name": "绝区零",
+          "desc": "都市题材动作游戏，支持三人小队与招架切换。"
+        },
+        {
+          "name": "Pokémon TCG Pocket",
+          "desc": "宝可梦集换式卡牌手游，强调拆包与实境卡体验。"
+        },
+        {
+          "name": "怪物猎人：旅人",
+          "desc": "《怪物猎人》系列衍生动作手游，提供简化与进阶触控方案。"
+        },
+        {
+          "name": "inZOI",
+          "desc": "生活模拟游戏，支持 Mods 与触屏小游戏。"
+        },
+        {
+          "name": "水果忍者",
+          "desc": "切水果休闲游戏，文中用于类比触屏手势。"
+        },
+        {
+          "name": "鸣潮",
+          "desc": "开放世界动作游戏，适配 iPhone Duo 4.0 版本。"
+        },
+        {
+          "name": "伊莫",
+          "desc": "文中展示的 iPhone Duo 适配游戏，具体类型未说明。"
+        },
+        {
+          "name": "Sanrio Kawaii Me Live!",
+          "desc": "文中展示的 iPhone Duo 适配游戏，具体类型未说明。"
+        },
+        {
+          "name": "ODIN Q: VALKYRIE’S CALL",
+          "desc": "文中展示的 iPhone Duo 适配游戏，具体类型未说明。"
+        }
+      ]
+    },
+    {
+      "id": "4ce2a1da4e",
+      "title": "Unreal Engine 5.9 发布，支持 AI 智能体",
+      "zh_desc": "Epic Games 发布 Unreal Engine 5.9，加入面向 AI 游戏开发的工具与 AI 智能体支持；属于引擎技术更新，对休闲手游直接应用有限，但反映 AI 辅助开发趋势。",
+      "url": "https://gameworldobserver.com/2026/12/14/unreal-engine-5-9-has-been-released-featuring-support-for-ai-agents",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T12:21:50",
+      "fetched_at": "2026-12-15T00:43:02",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "d743ff784d",
       "title": "游戏行业应该从 GTA 6 学到什么？｜年度回顾",
