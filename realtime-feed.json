@@ -1,6 +1,201 @@
 {
-  "updated_at": "2026-12-14T11:17:15",
+  "updated_at": "2026-12-15T00:08:51",
   "articles": [
+    {
+      "id": "d743ff784d",
+      "title": "游戏行业应该从 GTA 6 学到什么？｜年度回顾",
+      "zh_desc": "文章复盘 GTA 6 成为史上最大娱乐产品发售的事件，讨论其对发行档期、竞品避让与营销节奏的冲击。虽为 3A 话题，但对理解「大产品档期虹吸」和营销预算配置有参考意义。",
+      "url": "https://www.gamesindustry.biz/what-lessons-should-the-games-industry-take-from-gta-6-year-in-review",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T15:27:00",
+      "fetched_at": "2026-12-15T00:08:51",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA 6",
+          "desc": "开放世界动作冒险游戏，成为年度最大规模娱乐产品发布，并凭借强势营销与品牌影响力重塑发行档期。"
+        },
+        {
+          "name": "Grand Theft Auto",
+          "desc": "初代《侠盗猎车手》是奠定系列核心玩法的早期开放世界动作游戏，被文中用于说明长期迭代的价值。"
+        }
+      ]
+    },
+    {
+      "id": "c966f98795",
+      "title": "Scopely 悄然入股 Godforge 开发商 Fateless",
+      "zh_desc": "文件显示 Monopoly Go 的开发商 Scopely 以约 1400 万美元收购 Fateless 约 22% 股份，并获得「优先收购权」。这是头部休闲大厂通过少数股权锁定外部研发团队的典型做法，值得关注其产品储备与后续并购路径。",
+      "url": "https://mobilegamer.biz/scopely-has-quietly-bought-a-stake-in-godforge-maker-fateless/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-14T15:27:38",
+      "fetched_at": "2026-12-15T00:08:51",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Godforge",
+          "desc": "移动端角色扮演游戏，定位为《Raid: Shadow Legends》的竞品，并由社区驱动开发。"
+        },
+        {
+          "name": "Raid: Shadow Legends",
+          "desc": "暗黑奇幻题材移动 RPG/收集游戏，是 Godforge 的对标对象。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "Monopoly 主题的移动休闲游戏，由 Scopely 运营并体现其长线 LiveOps 能力。"
+        }
+      ]
+    },
+    {
+      "id": "563478da20",
+      "title": "Supercell 的 Squad Busters 今日永久停服",
+      "zh_desc": "Squad Busters 在 12 月 1 日从应用商店下架后，于今日正式关闭服务器。头部厂商在休闲竞技赛道的一次高关注失败案例，对评估「休闲化改造核心 IP」的留存与买量经济性有重要借鉴意义。",
+      "url": "https://mobilegamer.biz/supercells-squad-busters-goes-offline-permanently-today/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-14T12:40:08",
+      "fetched_at": "2026-12-15T00:08:51",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Squad Busters",
+          "desc": "Supercell 的团队对战休闲游戏，经历重做后仍未能达到预期并永久停服。"
+        },
+        {
+          "name": "Brawl Stars",
+          "desc": "Supercell 的多人竞技手游，被指为 Squad Busters 核心玩法来源之一。"
+        },
+        {
+          "name": "Crowd City",
+          "desc": "Voodoo 的休闲人群竞速游戏，其动态玩法被用于类比 Squad Busters 的改编。"
+        }
+      ]
+    },
+    {
+      "id": "d5a4e6d949",
+      "title": "MaliyoCON 2 的 4 个要点：直言的投资人、AI 的角色、单爆款争论再起与不要放弃",
+      "zh_desc": "非洲首个手游会议 MaliyoCON 2 在拉各斯闭幕，涵盖投资人态度、AI 应用、单爆款依赖和创业坚持等议题。可作为新兴市场开发者生态与资本偏好的观察窗口。",
+      "url": "https://www.pocketgamer.biz/4-takeaways-from-maliyocon-2/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T15:44:00",
+      "fetched_at": "2026-12-15T00:08:51",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "3d366e6b78",
+      "title": "Mobile Mavens 眼中 2026 年的 standout 游戏公司｜下篇",
+      "zh_desc": "行业专家评选 2026 年最值得关注的公司，并探讨中国与土耳其开发团队对全球市场的影响力上升。有助于了解头部厂商格局变化及新游成功率背后的策略取向。",
+      "url": "https://www.pocketgamer.biz/the-mobile-mavens-standout-games-companies-of-2026-part-2/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-14T15:43:00",
+      "fetched_at": "2026-12-15T00:08:51",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA VI",
+          "desc": "开放世界动作冒险游戏，被视为 Rockstar/Take-Two 在 2026 年的文化级大作。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "Monopoly 主题移动休闲游戏，Scopely 以纪律化的 LiveOps 进行长期运营。"
+        },
+        {
+          "name": "Pokémon Go",
+          "desc": "基于位置的 AR 收集对战手游，在 Scopely 旗下迎来十周年。"
+        },
+        {
+          "name": "Pixel Flow!",
+          "desc": "Loom Games 开发的移动游戏，Scopely 收购了其多数股权。"
+        }
+      ]
+    },
+    {
+      "id": "3098bec81f",
+      "title": "Cygames 因服务器安全事故将五款游戏迁移至 AWS",
+      "zh_desc": "在第三方服务商 NHN Techorus 发生两次安全泄露后，Cygames 计划将 Umamusume: Pretty Derby、Granblue Fantasy 等五款在日本运营的手游迁至 AWS。可为长线运营产品的服务器架构与第三方风险管理提供借鉴。",
+      "url": "https://www.pocketgamer.biz/cygames-to-migrate-five-games-to-aws-after-server-security-breaches/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T14:41:00",
+      "fetched_at": "2026-12-15T00:08:51",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Umamusume: Pretty Derby",
+          "desc": "赛马娘题材的日本养成/竞技手游，因服务器安全事故进入紧急维护并迁移至 AWS。"
+        },
+        {
+          "name": "Granblue Fantasy",
+          "desc": "Cygames 的日式奇幻 RPG 手游，计划于 12 月 21 日恢复服务。"
+        },
+        {
+          "name": "Princess Connect! Re:Dive",
+          "desc": "日式动画风格 RPG 手游，为受服务器安全事故影响的五款游戏之一。"
+        },
+        {
+          "name": "Rage of Bahamut",
+          "desc": "Cygames 的奇幻卡牌 RPG 手游，受服务器安全事故影响。"
+        },
+        {
+          "name": "THE IDOLM@STER Cinderella Girls: Starlight Stage",
+          "desc": "偶像养成音乐手游，受服务器安全事故影响。"
+        }
+      ]
+    },
+    {
+      "id": "22396dcada",
+      "title": "Hot Five：Playrix 据传大幅裁员、Infinity Nikki 二周年、英国社交媒体禁令不含游戏",
+      "zh_desc": "本周要闻汇总，核心是 Playrix 员工规模据传从 4500 人削减至不足 900 人。对消除三消赛道而言，这是头部厂商成本收缩的重要信号，值得持续跟踪其产品管线与买量策略变化。",
+      "url": "https://www.pocketgamer.biz/hot-five-playrix-reportedly-cutting-staff-infinity-nikkis-second-anniversary-and-uk-social-media-ban-excludes-games/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-14T13:23:00",
+      "fetched_at": "2026-12-15T00:08:51",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Infinity Nikki",
+          "desc": "开放世界换装冒险游戏，二周年时移动端净玩家支出约 6790 万美元。"
+        }
+      ]
+    },
+    {
+      "id": "3f7e5e0cdf",
+      "title": "Kakao Games 以 7400 万美元收购 Me2on 39.56% 股份",
+      "zh_desc": "Kakao Games 以约 980 亿韩元取得休闲游戏开发商 Me2on 39.56% 股份，成为第一大股东，目标是丰富收入结构并拓展海外市场。可作为韩国厂商布局全球休闲赛道的资本动作观察。",
+      "url": "https://www.pocketgamer.biz/kakao-games-acquires-3956-stake-in-me2on-for-68m/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T12:31:00",
+      "fetched_at": "2026-12-15T00:08:51",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "2f39460732",
+      "title": "什么是游戏的 LiveOps？F2P 游戏运营策略详解 — GameAnalytics",
+      "zh_desc": "系统解释 LiveOps 在游戏中的含义、日常运作方式、团队应追踪的关键 KPI，以及如何规划、测试与调优 F2P 游戏内的限时活动。对三消等长线休闲产品的活动节奏设计与数据监控有直接的方法论价值。",
+      "url": "https://www.gameanalytics.com/blog/liveops-strategies-for-f2p-games",
+      "source": "GameAnalytics",
+      "category": "深度拆解",
+      "score": 8,
+      "published_at": "2026-12-14T15:13:18",
+      "fetched_at": "2026-12-15T00:08:51",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "1cdfb12fb4",
       "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
