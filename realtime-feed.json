@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-15T01:16:17",
+  "updated_at": "2026-12-15T01:48:24",
   "articles": [
+    {
+      "id": "a35c81de75",
+      "title": "EVE Online 遭遇数据泄露，用户邮箱、用户名和角色名被曝光",
+      "zh_desc": "Fenris Creations 披露了一起影响 EVE Online 与 EVE Vanguard 玩家的数据泄露事件，涉及邮箱地址、用户名和角色名。该内容属于游戏行业安全资讯，与休闲消除类游戏关联较弱，但可关注用户数据安全与合规风险。",
+      "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T09:13:50",
+      "fetched_at": "2026-12-15T01:48:24",
+      "lang": "en",
+      "games": [
+        {
+          "name": "EVE Online",
+          "desc": "一款以太空科幻为背景的大型多人在线游戏，玩家可驾驶飞船探索星系、参与战斗与玩家驱动的经济体系。"
+        },
+        {
+          "name": "EVE Vanguard",
+          "desc": "《EVE Online》宇宙下的第一人称射击/战斗体验，属于 sci-fi FPS 类型的衍生项目。"
+        }
+      ]
+    },
     {
       "id": "c62de18dfa",
       "title": "《Power Rangers: Battle for the Grid》开发商 nWay 即将关闭",
