@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-15T00:43:02",
+  "updated_at": "2026-12-15T01:16:17",
   "articles": [
+    {
+      "id": "c62de18dfa",
+      "title": "《Power Rangers: Battle for the Grid》开发商 nWay 即将关闭",
+      "zh_desc": "nWay 在宣布旗下两款 Power Rangers 游戏下架后不久，进一步确认公司将彻底关闭。这是游戏公司经营困境的最新案例，对关注中腰部工作室生存状况的从业者有一定参考价值。",
+      "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T16:31:00",
+      "fetched_at": "2026-12-15T01:16:17",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Power Rangers: Battle for the Grid",
+          "desc": "nWay 开发的《恐龙战队》IP 授权格斗游戏，登陆主机等平台并获好评。"
+        },
+        {
+          "name": "Power Rangers: Legacy Wars",
+          "desc": "nWay 推出的《恐龙战队》IP 免费移动端格斗游戏。"
+        },
+        {
+          "name": "Wreck League",
+          "desc": "PvP 机甲格斗游戏。"
+        },
+        {
+          "name": "Brazen Blaze",
+          "desc": "VR 多人动作游戏，文章作者曾参与制作。"
+        }
+      ]
+    },
+    {
+      "id": "c30f295c8e",
+      "title": "新游戏展示活动 Discovery Games Week 将于 2027 年 2 月举行",
+      "zh_desc": "在 2027 年 2 月 Steam Next Fest 取消后，业界推出了 Discovery Games Week 作为新的新游展示机会。该消息对关注独立游戏曝光渠道与发行节奏的开发者有参考意义。",
+      "url": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T17:00:00",
+      "fetched_at": "2026-12-15T01:16:17",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "e32051cdfc",
+      "title": "AI 驱动游戏引擎 Immens 宣布获得初始投资并公布首个预告片",
+      "zh_desc": "由前 Epic Games 资深团队打造的 AI 驱动 3D 游戏引擎 Immens 公布首支预告片，并获得游戏与科技合作方的未披露金额投资。反映了 AI 原生引擎赛道的新动向。",
+      "url": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T14:59:30",
+      "fetched_at": "2026-12-15T01:16:17",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "a7a8f4574a",
+      "title": "电竞俱乐部 Fnatic 通过预打包交易被原投资方收购，脱离破产管理",
+      "zh_desc": "Fnatic 在收入下滑后进入破产管理，随后由包括 Bootstrap Europe 和创始人 Sam Mathews 在内的投资财团收购。这是电竞行业财务承压的又一信号。",
+      "url": "https://www.gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T11:38:40",
+      "fetched_at": "2026-12-15T01:16:17",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "4cedb2ec8f",
+      "title": "Women-Led Games 推出最高 2 万美元的女性主导工作室资助计划",
+      "zh_desc": "Women-Led Games 面向女性主导的开发团队提供 5000 至 2 万美元资助，并配套营销与导师支持。属于行业多元化扶持计划的动态。",
+      "url": "https://www.pocketgamer.biz/women-led-games-launches-grants-of-up-to-20000-for-women-led-studios/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T15:00:00",
+      "fetched_at": "2026-12-15T01:16:17",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "254600a707",
+      "title": "GameAnalytics 推出 MarketIQ：面向买量创意的市场情报工具",
+      "zh_desc": "MarketIQ 提供免费的应用商店情报，Pro 版增加广告洞察，用于创意调研和竞品广告分析。对休闲手游的 UA 创意研究有一定实用价值，但内容偏产品介绍。",
+      "url": "https://www.gameanalytics.com/blog/marketiq",
+      "source": "GameAnalytics",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-14T15:06:11",
+      "fetched_at": "2026-12-15T01:16:17",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "84762d7cf5",
       "title": "游戏行业正在忽视其最大受众",
