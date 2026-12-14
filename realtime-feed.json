@@ -1,6 +1,64 @@
 {
-  "updated_at": "2026-12-13T00:13:06",
+  "updated_at": "2026-12-14T11:17:15",
   "articles": [
+    {
+      "id": "1cdfb12fb4",
+      "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+      "zh_desc": "汇总民航充电宝新规、OpenAI 发布 GPT-6.3 Astra、TGA 2026 奖项公布、澳大利亚青少年社交媒体禁令、闲鱼禁售境外大模型账号及苹果 2027 产品线等简讯。仅 TGA 奖项与游戏行业弱相关，对休闲游戏从业者参考有限。",
+      "url": "https://sspai.com/post/120643",
+      "source": "少数派",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-13T23:31:44",
+      "fetched_at": "2026-12-14T11:17:15",
+      "lang": "zh",
+      "games": [
+        {
+          "name": "侠盗猎车手 6（GTA VI）",
+          "desc": "Rockstar 开发的游戏，在 TGA 2026 获年度最佳游戏、最佳游戏指导、最佳叙事和最佳演出等 8 项大奖。"
+        },
+        {
+          "name": "影之刃零",
+          "desc": "国产游戏，在 TGA 2026 获最佳动作奖。"
+        },
+        {
+          "name": "燕云十六声",
+          "desc": "国产游戏，在 TGA 2026 获最佳移动游戏奖。"
+        },
+        {
+          "name": "Pokopia",
+          "desc": "任天堂游戏，在 TGA 2026 获最佳模拟/策略和家庭游戏奖。"
+        },
+        {
+          "name": "生化奇兵：Memento Mori",
+          "desc": "TGA 2026 现场公布制作计划的游戏。"
+        },
+        {
+          "name": "星球大战：旧共和国武士 重制版",
+          "desc": "TGA 2026 现场公布制作计划的重制版游戏。"
+        },
+        {
+          "name": "逆转裁判 新作",
+          "desc": "TGA 2026 现场公布制作计划的新作。"
+        },
+        {
+          "name": "巫师 4",
+          "desc": "发布新预告并确认 Lady Gaga 参演的游戏。"
+        },
+        {
+          "name": "最终幻想 7：Revelation",
+          "desc": "定档 2027 年 4 月发售的游戏。"
+        },
+        {
+          "name": "战神：Laufey",
+          "desc": "定档 2027 年 5 月发售的游戏。"
+        },
+        {
+          "name": "Big Walk",
+          "desc": "House House 联合创始人 Jake Strasser 凭此获 TGA 2026 最具影响力游戏奖。"
+        }
+      ]
+    },
     {
       "id": "403c8335cd",
       "title": "游戏行业未能参与欧盟《数字公平法案》| Week in Mobile Games 播客",
