@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-16T00:46:10",
+  "updated_at": "2026-12-16T01:17:43",
   "articles": [
+    {
+      "id": "3f27ea1c03",
+      "title": "《007 First Light》销量突破 500 万份",
+      "zh_desc": "IO Interactive 开发的 James Bond 题材作品在年底前达成重要销量里程碑。这是买断制主机/PC 大作的市场表现信息，与休闲三消品类关联有限，可用于观察 IP 改编与买断制发行的整体市场热度。",
+      "url": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T16:31:00",
+      "fetched_at": "2026-12-16T01:17:43",
+      "lang": "en",
+      "games": [
+        {
+          "name": "007 First Light",
+          "desc": "IO Interactive 开发的 2026 年詹姆斯·邦德题材动作冒险游戏，销量已突破 500 万份并获年度游戏提名。"
+        },
+        {
+          "name": "Hitman",
+          "desc": "IO Interactive 打造的潜行动作刺杀游戏系列。"
+        }
+      ]
+    },
+    {
+      "id": "be12bc8b02",
+      "title": "观点：为何难以估算《Grand Theft Auto VI》的预算",
+      "zh_desc": "文章分析 Rockstar 的财报披露方式如何掩盖了 GTA VI 的实际开发成本。属于行业财务与成本结构观察，对休闲手游从业者的直接参考价值有限。",
+      "url": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T15:11:02",
+      "fetched_at": "2026-12-16T01:17:43",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "Rockstar Games 开发的开放世界动作冒险游戏，是《Grand Theft Auto》系列新作，文章讨论其可能创纪录的预算。"
+        },
+        {
+          "name": "Grand Theft Auto V",
+          "desc": "Rockstar Games 于 2013 年推出的开放世界动作冒险游戏，是《Grand Theft Auto》系列前作。"
+        }
+      ]
+    },
     {
       "id": "cd12dead08",
       "title": "Roblox 的 AI 代码审查代理每周处理超 3 万次代码变更",
