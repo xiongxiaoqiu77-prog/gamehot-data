@@ -1,6 +1,120 @@
 {
-  "updated_at": "2026-12-16T01:17:43",
+  "updated_at": "2026-12-16T01:49:13",
   "articles": [
+    {
+      "id": "3662e92f1f",
+      "title": "Ubisoft 任命 Roger Collum 为 Creative House 4 总经理，全新架构领导层补齐",
+      "zh_desc": "Ubisoft 宣布 Roger Collum 出任 Creative House 4 总经理，该业务单元负责 Anno、Beyond Good & Evil、Might & Magic 和 Rayman 等系列。这是大厂组织架构调整的常规人事资讯，对三消/休闲品类设计的直接参考价值有限。",
+      "url": "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T17:00:30",
+      "fetched_at": "2026-12-16T01:49:13",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Anno",
+          "desc": "城市建造与经营策略游戏系列，强调岛屿殖民、生产链和贸易管理。"
+        },
+        {
+          "name": "Beyond Good & Evil",
+          "desc": "动作冒险游戏系列，以奇幻科幻世界观、探索和剧情见长。"
+        },
+        {
+          "name": "Might & Magic / Heroes of Might and Magic",
+          "desc": "奇幻角色扮演与回合制策略游戏系列，包含魔法门及英雄无敌子系列。"
+        },
+        {
+          "name": "Rayman",
+          "desc": "平台动作游戏系列，以卡通风格、跳跃挑战和奇幻角色为特点。"
+        },
+        {
+          "name": "Total War",
+          "desc": "历史与奇幻题材的大战略加即时战术游戏系列，以宏大战场和战役管理著称。"
+        },
+        {
+          "name": "Tom Clancy's The Division",
+          "desc": "在线射击角色扮演游戏系列，主打都市废墟背景下的合作刷装与战术战斗。"
+        },
+        {
+          "name": "Assassin's Creed",
+          "desc": "历史题材动作冒险游戏系列，以刺客组织、开放世界和潜行动作为核心。"
+        },
+        {
+          "name": "Far Cry",
+          "desc": "开放世界第一人称射击游戏系列，通常设定在偏远地区并强调自由探索与战斗。"
+        },
+        {
+          "name": "Tom Clancy's Rainbow Six",
+          "desc": "战术射击游戏系列，强调团队配合、情报与攻防策略。"
+        },
+        {
+          "name": "Tom Clancy's Ghost Recon",
+          "desc": "战术射击游戏系列，以小队作战和开放战场行动为特点。"
+        },
+        {
+          "name": "Tom Clancy's Splinter Cell",
+          "desc": "潜行动作游戏系列，以谍报渗透、隐匿行动和装备运用为核心。"
+        },
+        {
+          "name": "March of Giants",
+          "desc": "文中仅列为 Ubisoft 品牌/项目，具体游戏类型未作说明。"
+        },
+        {
+          "name": "Brawlhalla",
+          "desc": "免费平台格斗游戏，支持多人在线对战和卡通风格角色。"
+        },
+        {
+          "name": "For Honor",
+          "desc": "近战动作对抗游戏，以阵营战、冷兵器格斗和多人对战为特色。"
+        },
+        {
+          "name": "Growtopia",
+          "desc": "沙盒式多人在线游戏，玩家可建造世界并交易物品。"
+        },
+        {
+          "name": "Howrse",
+          "desc": "马匹饲养与经营模拟游戏，围绕繁育、训练和竞赛展开。"
+        },
+        {
+          "name": "Hungry Shark",
+          "desc": "鲨鱼题材动作街机游戏系列，以吞噬成长和快节奏玩法为特点。"
+        },
+        {
+          "name": "Invincible: Guarding the Globe",
+          "desc": "超级英雄题材移动游戏，基于《无敌少侠》IP展开。"
+        },
+        {
+          "name": "Just Dance",
+          "desc": "音乐舞蹈游戏系列，玩家跟随屏幕动作进行体感或按键舞蹈。"
+        },
+        {
+          "name": "Riders Republic",
+          "desc": "极限运动多人游戏，涵盖自行车、滑雪、滑板等户外竞速与特技。"
+        },
+        {
+          "name": "Skull and Bones",
+          "desc": "海盗题材海上动作游戏，聚焦舰船战斗、掠夺与航海探索。"
+        },
+        {
+          "name": "The Crew",
+          "desc": "开放世界竞速游戏系列，强调车辆改装、多人竞速和地图探索。"
+        },
+        {
+          "name": "Uno",
+          "desc": "经典纸牌游戏数字版，以匹配颜色或数字并率先出完手牌为规则。"
+        },
+        {
+          "name": "Prince of Persia",
+          "desc": "动作冒险与平台跳跃游戏系列，以波斯奇幻设定、跑酷和时之沙机制著称。"
+        },
+        {
+          "name": "Trackmania",
+          "desc": "竞速与时间挑战游戏系列，以赛道编辑器和高精度驾驶为特点。"
+        }
+      ]
+    },
     {
       "id": "3f27ea1c03",
       "title": "《007 First Light》销量突破 500 万份",
