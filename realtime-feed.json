@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-16T02:21:06",
+  "updated_at": "2026-12-16T03:23:44",
   "articles": [
+    {
+      "id": "1f15721abc",
+      "title": "「如果你是少数族裔或女性，他们就会拿出电锯」——《Saros》主演称骚扰可能让他退出游戏演出",
+      "zh_desc": "演员 Rahul Kohli 谈到，他公布在 Housemarque 新作《Saros》中担任主演后，社区反应让他考虑不再参与游戏演出。该文反映了游戏行业在选角与社区舆论方面面临的现实压力，对关注行业生态的从业者有一定参考价值。",
+      "url": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T19:10:07",
+      "fetched_at": "2026-12-16T03:23:44",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Saros",
+          "desc": "Housemarque 推出的 PlayStation 新作，由 Rahul Kohli 饰演主角 Arjun，并因选角引发社区争议。"
+        }
+      ]
+    },
+    {
+      "id": "dda28dccb4",
+      "title": "讣告：游戏无障碍倡导者 Thomas Westin 去世",
+      "zh_desc": "IGDA 游戏无障碍特别兴趣小组联合创始人 Thomas Westin 去世，文章回顾了他推动游戏无障碍设计的贡献。对休闲与消除类产品而言，无障碍体验已成为留存与用户覆盖的重要一环，该文具有行业参考意义。",
+      "url": "https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T18:28:46",
+      "fetched_at": "2026-12-16T03:23:44",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "cd58c56856",
+      "title": "游戏值得为之奋斗：让我们找到前进的道路｜年度回顾",
+      "zh_desc": "作者回顾其创立的 Always Supporting the Games Community (ASGC) 四年来通过 60 多项免费资源帮助 5,500 人找到工作的历程。文章侧重于行业社区与就业支持，而非游戏设计本身。",
+      "url": "https://www.gamesindustry.biz/games-are-worth-fighting-for-lets-figure-out-the-path-forward-year-in-review",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T12:02:10",
+      "fetched_at": "2026-12-16T03:23:44",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "da677dcf6d",
       "title": "Landfall 的 Rebecca Lautner 将在 PGC London 发表演讲",
