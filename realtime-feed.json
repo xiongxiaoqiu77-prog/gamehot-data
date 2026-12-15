@@ -1,6 +1,45 @@
 {
-  "updated_at": "2026-12-16T00:13:38",
+  "updated_at": "2026-12-16T00:46:10",
   "articles": [
+    {
+      "id": "cd12dead08",
+      "title": "Roblox 的 AI 代码审查代理每周处理超 3 万次代码变更",
+      "zh_desc": "Roblox 披露其 AI 代码审查代理每周处理 3 万余次评审，过去一个月自主批准了超过 15% 的已合并 PR，累计审查 40 万个 PR、3.5 亿行代码。这为手游团队的研发提效和工具链建设提供了规模化案例参考。",
+      "url": "https://www.pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T13:52:00",
+      "fetched_at": "2026-12-16T00:46:10",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "0ab34673f9",
+      "title": "法国下调电子游戏税收抵免门槛，并纳入 LiveOps 支持（待欧盟批准）",
+      "zh_desc": "法国政府通过 CIJV 税收抵免的两项修订：降低申请门槛以覆盖中小工作室，并把在线运营内容的更新纳入补贴范围。对在法国或欧洲设有工作室、计划长期进行 LiveOps 的休闲游戏公司，这是值得关注的财税政策变化。",
+      "url": "https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T13:47:00",
+      "fetched_at": "2026-12-16T00:46:10",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "7c429e95cd",
+      "title": "Nintendo 收紧 eShop 规则，开始打击换皮抄袭与低质量游戏",
+      "zh_desc": "Nintendo 将更新 eShop 发行规范，针对克隆作品和低质量游戏加强限制，GameDiscoverCo 与 Game Developer 均证实了这一点。这反映了平台打击玩法抄袭和换皮的趋势，对休闲消除品类同质化竞争也有借鉴意义。",
+      "url": "https://gameworldobserver.com/2026/12/15/nintendo-is-tightening-the-rules-of-the-eshop-the-company-has-taken-on-the-fight-against-clones-and-low-quality-games",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T13:30:26",
+      "fetched_at": "2026-12-16T00:46:10",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "544d6fbf51",
       "title": "Gamefam：Roblox 2026 年 DAU 达 1.38 亿，三年增长 102%",
