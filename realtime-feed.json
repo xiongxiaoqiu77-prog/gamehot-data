@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-15T23:09:14",
+  "updated_at": "2026-12-15T23:41:11",
   "articles": [
+    {
+      "id": "d0e6ffc565",
+      "title": "PG Connects London - 最后机会节省高达150英镑！",
+      "zh_desc": "介绍 PG Connects London 2027年1月18日至19日的活动安排，并回顾2026年约3000名参会者、1600家公司、60个国家的规模。文章属于游戏行业会议资讯，对了解行业交流与 networking 机会有参考，但并非休闲游戏专业分析。",
+      "url": "https://www.pocketgamer.biz/pg-connects-london-last-chance-to-save-up-to-150/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-14T09:31:00",
+      "fetched_at": "2026-12-15T23:41:11",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "cf9542e5aa",
       "title": "merge-2 品类的崛起与 27 亿美元市场竞争格局的驱动因素 - PocketGamer.biz",
