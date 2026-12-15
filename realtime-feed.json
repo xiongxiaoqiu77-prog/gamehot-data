@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-16T01:49:13",
+  "updated_at": "2026-12-16T02:21:06",
   "articles": [
+    {
+      "id": "da677dcf6d",
+      "title": "Landfall 的 Rebecca Lautner 将在 PGC London 发表演讲",
+      "zh_desc": "Pocket Gamer Biz 报道 Landfall 首席商务官 Rebecca Lautner 将在 PGC London 分享品牌建设、商务拓展与平台合作经验。属于行业活动/公司动态资讯，对休闲游戏从业者参考价值一般。",
+      "url": "https://www.pocketgamer.biz/landfalls-rebecca-lautner-to-speak-at-pgc-london/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T15:44:00",
+      "fetched_at": "2026-12-16T02:21:06",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Totally Accurate Battle Simulator",
+          "desc": "Landfall 旗下的独立热门游戏，文中简称 TABS。"
+        },
+        {
+          "name": "Content Warning",
+          "desc": "Landfall 旗下的独立热门游戏，由 Evil Landfall 发行。"
+        },
+        {
+          "name": "Peak",
+          "desc": "Landfall 与 Aggro Crab 合作的合作攀爬游戏，销量超过 2300 万。"
+        },
+        {
+          "name": "Haste",
+          "desc": "由 Evil Landfall 发行的游戏。"
+        },
+        {
+          "name": "How to Fish",
+          "desc": "Evil Landfall 支持的外部独立游戏。"
+        }
+      ]
+    },
+    {
+      "id": "511643cdf3",
+      "title": "Futura Digital 推出法律平台，帮助游戏工作室应对侵权",
+      "zh_desc": "Futura Digital 上线模块化法律平台 Futura Beat，提供侵权监测与商标管理工具，帮助游戏工作室处理知识产权问题。属于游戏行业法律服务资讯，与休闲游戏玩法或变现无直接关系。",
+      "url": "https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T10:35:00",
+      "fetched_at": "2026-12-16T02:21:06",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "3662e92f1f",
       "title": "Ubisoft 任命 Roger Collum 为 Creative House 4 总经理，全新架构领导层补齐",
