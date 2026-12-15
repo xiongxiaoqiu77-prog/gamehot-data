@@ -1,6 +1,319 @@
 {
-  "updated_at": "2026-12-15T23:41:11",
+  "updated_at": "2026-12-16T00:13:38",
   "articles": [
+    {
+      "id": "544d6fbf51",
+      "title": "Gamefam：Roblox 2026 年 DAU 达 1.38 亿，三年增长 102%",
+      "zh_desc": "Gamefam 报告称 Roblox 2026 年日活达到 1.38 亿，三年翻倍。可作为平台型流量池增长的参考数据。",
+      "url": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-15T14:07:20",
+      "fetched_at": "2026-12-16T00:13:38",
+      "lang": "en",
+      "games": [
+        {
+          "name": "FIFA Super Soccer",
+          "desc": "Roblox 上的 FIFA 品牌足球游戏，是 2026 年访问量最高的品牌游戏，世界杯活动期间获得大量访问。"
+        },
+        {
+          "name": "NFL Universe Football",
+          "desc": "Roblox 上的 NFL 主题美式足球游戏，在品牌游戏访问量中排名第二。"
+        },
+        {
+          "name": "Notoriety: A Payday Experience",
+          "desc": "Roblox 上的 Payday 主题犯罪体验游戏，品牌游戏访问量排名第三。"
+        },
+        {
+          "name": "Sonic Speed Simulator",
+          "desc": "Roblox 上的索尼克主题高速跑酷/模拟游戏。"
+        },
+        {
+          "name": "Spongebob Tower Defense",
+          "desc": "Roblox 上的海绵宝宝主题塔防游戏。"
+        }
+      ]
+    },
+    {
+      "id": "a92ecb006f",
+      "title": "Power Rangers: Battle for the Grid 与 ChronoBlade 开发商 nWay 宣布关闭",
+      "zh_desc": "成立 15 年的 nWay 宣布关闭。属于公司动态类行业新闻。",
+      "url": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T10:52:20",
+      "fetched_at": "2026-12-16T00:13:38",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Power Rangers: Battle for the Grid",
+          "desc": "Power Rangers 题材格斗游戏，曾登陆多个主机平台。"
+        },
+        {
+          "name": "ChronoBlade",
+          "desc": "nWay 的原创 IP 动作游戏，也是该工作室最早的作品之一。"
+        },
+        {
+          "name": "Power Rangers: Legacy Wars",
+          "desc": "Power Rangers 题材移动端对战游戏，运营九年并获得近 1.2 亿次下载。"
+        },
+        {
+          "name": "Wreck League",
+          "desc": "nWay 转向 Web3/NFT 后开发的区块链游戏。"
+        },
+        {
+          "name": "Street Fighter",
+          "desc": "Capcom 经典格斗游戏，曾与 Power Rangers 联动进入 Morphin Grid。"
+        }
+      ]
+    },
+    {
+      "id": "374b964d9d",
+      "title": "Roblox 面向小部分移动用户在小游戏中试点前贴片广告",
+      "zh_desc": "Roblox 在免费游戏中为小范围移动用户引入前贴片广告。反映平台广告变现边界的探索，对做广告变现的团队有参考意义。",
+      "url": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-15T08:46:40",
+      "fetched_at": "2026-12-16T00:13:38",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "5aa99f3b4a",
+      "title": "AI 反编译工具爆出新料：Clash Royale 用机器人伪装真人玩家，Matchington Mansion 围绕“差一点”设计变现",
+      "zh_desc": "创作者 Ayoships 通过反编译声称 Clash Royale 将机器人伪装成真实玩家，并指出 Matchington Mansion 的变现体系建立在高频“差一点成功”的关卡体验之上。这类针对具体产品内部数值与变现钩子的拆解，对三消/休闲品类设计有直接借鉴价值。",
+      "url": "https://mobilegamer.biz/ai-decompiler-makes-fresh-claims-about-clash-royale-bots-and-matchington-mansion-monetisation/",
+      "source": "Mobile Gamer Biz",
+      "category": "深度拆解",
+      "score": 9,
+      "published_at": "2026-12-15T15:39:06",
+      "fetched_at": "2026-12-16T00:13:38",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Clash Royale",
+          "desc": "Supercell 的实时卡牌对战游戏，被指使用机器人伪装真人玩家并操控匹配与成长节奏。"
+        },
+        {
+          "name": "Matchington Mansion",
+          "desc": "Magic Tavern 的三消/装修游戏，被指围绕“差一点过关”设计变现。"
+        },
+        {
+          "name": "Block Blast",
+          "desc": "方块消除类益智游戏，此前被该反编译作者提及。"
+        },
+        {
+          "name": "Candy Crush",
+          "desc": "经典三消益智游戏，此前被该反编译作者提及。"
+        },
+        {
+          "name": "Subway Surfers",
+          "desc": "无尽跑酷游戏，此前被该反编译作者提及。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "大富翁主题休闲社交棋盘手游，此前被该反编译作者提及。"
+        },
+        {
+          "name": "Royal Kingdom",
+          "desc": "皇家题材三消益智游戏，此前被该反编译作者提及。"
+        }
+      ]
+    },
+    {
+      "id": "d4352ea772",
+      "title": "打造 Clash of Clans 的人接下来做了什么",
+      "zh_desc": "前 Supercell 核心成员组建的 Bit Odd 工作室公布新作 Field Day。属于新团队与新游动态。",
+      "url": "https://mobilegamer.biz/what-the-minds-behind-clash-of-clans-did-next/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T10:18:59",
+      "fetched_at": "2026-12-16T00:13:38",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Clash of Clans",
+          "desc": "Supercell 的基地建造与部落对战策略手游。"
+        },
+        {
+          "name": "Clash Royale",
+          "desc": "Supercell 的实时卡牌对战手游。"
+        },
+        {
+          "name": "Field Day",
+          "desc": "Bit Odd 开发的移动端休闲化撤离射击游戏，主打大怪物与现代场景。"
+        },
+        {
+          "name": "Speed Freaks",
+          "desc": "赛车题材游戏，团队中有成员曾参与。"
+        },
+        {
+          "name": "Alien vs. Predator",
+          "desc": "异形大战铁血战士题材动作游戏，团队中有成员曾参与。"
+        },
+        {
+          "name": "Returnal",
+          "desc": "科幻 Roguelike 射击游戏，团队中有成员曾参与。"
+        },
+        {
+          "name": "Supernauts",
+          "desc": "移动端沙盒建造/冒险游戏，团队中有成员曾参与。"
+        }
+      ]
+    },
+    {
+      "id": "34ca2e7a85",
+      "title": "Merge-2 的崛起：是什么推动这个 27 亿美元市场的竞争",
+      "zh_desc": "Gradient Universe 创始人在系列文章中分析 27 亿美元规模的 merge-2 市场为何在整体市场下滑时仍增长，涉及品类收入再分配与玩家心理动机。属于合成类休闲品类的专业市场与机制拆解。",
+      "url": "https://www.pocketgamer.biz/the-rise-of-merge-2-and-whats-driving-competition-in-the-27bn-market/",
+      "source": "Pocket Gamer Biz",
+      "category": "深度拆解",
+      "score": 9,
+      "published_at": "2026-12-15T15:45:00",
+      "fetched_at": "2026-12-16T00:13:38",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Gossip Harbor",
+          "desc": "Microfun 的 Merge-2 剧情/装修手游，2026 年前 11 个月收入 10.9 亿美元并占该细分 41%。"
+        },
+        {
+          "name": "Travel Town",
+          "desc": "Merge-2 游戏，2024 年曾领跑市场，2026 年降至第三。"
+        },
+        {
+          "name": "Tasty Travels",
+          "desc": "Merge-2 游戏，2026 年从第 19 名升至第二。"
+        },
+        {
+          "name": "Mystery Town",
+          "desc": "Merge-2 游戏，2026 年进入前八。"
+        },
+        {
+          "name": "Flambé",
+          "desc": "Merge-2 游戏，2026 年进入前八。"
+        }
+      ]
+    },
+    {
+      "id": "d5e4d15225",
+      "title": "Sensor Tower：Roblox、Gossip Harbor 与 Monopoly Go 领跑 11 月畅销榜",
+      "zh_desc": "Sensor Tower 公布 2026 年 11 月全球手游收入榜，Roblox 继续居首，Gossip Harbor 与 Monopoly Go 表现突出。可作为休闲/合成品类格局的月度参考数据。",
+      "url": "https://www.pocketgamer.biz/sensor-tower-roblox-gossip-harbor-and-monopoly-go-top-november-grossing-charts/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-15T15:43:00",
+      "fetched_at": "2026-12-16T00:13:38",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Roblox",
+          "desc": "UGC 游戏平台，2026 年 11 月为全球 App Store 与 Google Play 收入最高的移动游戏。"
+        },
+        {
+          "name": "Gossip Harbor",
+          "desc": "Microfun 的 Merge-2 剧情手游，11 月收入升至第二。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "Scopely 的大富翁主题休闲社交棋盘手游，11 月收入第三。"
+        },
+        {
+          "name": "Pokémon Go",
+          "desc": "AR 宝可梦捕捉手游，11 月收入第九且全球收入增长领先。"
+        },
+        {
+          "name": "Free Fire",
+          "desc": "Garena 的大逃杀手游，11 月全球下载量第一。"
+        },
+        {
+          "name": "Royal Match",
+          "desc": "Dream Games 的三消/皇家装修益智手游，11 月收入前五。"
+        },
+        {
+          "name": "Honor of Kings",
+          "desc": "腾讯的 5v5 MOBA 手游，11 月收入前五。"
+        },
+        {
+          "name": "Honkai: Star Rail",
+          "desc": "HoYoverse 的回合制 RPG，11 月收入增长第二。"
+        },
+        {
+          "name": "Monster Hunter Outlanders",
+          "desc": "怪物猎人题材移动端动作/生存游戏，上线首月收入增长第三。"
+        },
+        {
+          "name": "Goddess of Victory: Nikke",
+          "desc": "二次元射击 RPG，受四周年更新与联动推动收入增长。"
+        },
+        {
+          "name": "Dandy's World",
+          "desc": "Roblox 上的合作生存恐怖游戏，11 月发布 1.0 版本。"
+        },
+        {
+          "name": "NFL Universe Football",
+          "desc": "Roblox 上的 NFL 主题美式足球游戏，出现在 Roblox 11 月产品阵容中。"
+        },
+        {
+          "name": "Arena of Valor",
+          "desc": "MOBA 手游，其刺客角色 Butterfly 被加入 Honor of Kings。"
+        }
+      ]
+    },
+    {
+      "id": "acae939738",
+      "title": "“它给了我错误数据，我还据此做了决策”：Istikan Studio 的 Danar Kayfi 如何把枯燥工作交给 AI，以及 AI 在哪里失灵",
+      "zh_desc": "七人团队 Istikan 用 AI 代替 195 次开局测试等重复工作，并分享了 AI 输出错误的教训。对中小团队的 AI 工作流有实操参考价值。",
+      "url": "https://www.pocketgamer.biz/istikan-studio-danar-kayfi-ai-boring-work-pgc-jordan/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T15:42:00",
+      "fetched_at": "2026-12-16T00:13:38",
+      "lang": "en",
+      "games": [
+        {
+          "name": "General Idler",
+          "desc": "Istikan Studio 的策略游戏，玩家从 195 个国家中选择一个建军并征服世界，AI 被用于自动测试和平衡。"
+        },
+        {
+          "name": "Istikan Chai",
+          "desc": "Istikan Studio 的茶馆模拟经营游戏，也是其代表作品。"
+        }
+      ]
+    },
+    {
+      "id": "af24dd3d03",
+      "title": "Coda 与 Roblox 合作，在东南亚扩大本地化 Robux 购买渠道",
+      "zh_desc": "Roblox 通过 Codashop 在东南亚八国开放电子钱包、运营商计费等本地支付方式购买 Robux。属于新兴市场支付与变现基础设施动态。",
+      "url": "https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-15T14:00:00",
+      "fetched_at": "2026-12-16T00:13:38",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "eb22d320ec",
+      "title": "Roblox 开始在移动端推出前贴片视频广告",
+      "zh_desc": "Roblox 向小比例移动玩家推出可在 5 秒后跳过的加载前贴片广告，为创作者增加收入来源。反映平台层面广告变现扩张，对广告变现与加载体验设计有参考意义。",
+      "url": "https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-15T13:38:00",
+      "fetched_at": "2026-12-16T00:13:38",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "d0e6ffc565",
       "title": "PG Connects London - 最后机会节省高达150英镑！",
