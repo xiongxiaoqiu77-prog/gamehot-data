@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-17T01:19:40",
+  "updated_at": "2026-12-17T01:51:20",
   "articles": [
+    {
+      "id": "06172bdebd",
+      "title": "如果要在 2027 年从游戏行业去掉一样东西，会是什么？| 年度回顾",
+      "zh_desc": "GamesIndustry.biz 年末专题邀请从业者反思 2027 年应摒弃的行业现象。内容偏行业观点和年度回顾，对休闲游戏具体设计、运营与变现的直接参考有限。",
+      "url": "https://www.gamesindustry.biz/what-would-you-get-rid-of-in-2027-to-make-the-games-industry-a-better-place-year-in-review",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T12:58:40",
+      "fetched_at": "2026-12-17T01:51:20",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Wardogs",
+          "desc": "文章将其列为年度值得关注的成功游戏之一，但未展开说明其游戏类型或特点。"
+        },
+        {
+          "name": "Meccha Chameleon",
+          "desc": "文章将其列为年度值得关注的成功游戏之一，但未展开说明其游戏类型或特点。"
+        }
+      ]
+    },
     {
       "id": "5f52852311",
       "title": "Savvy Games Group 与 Electronic Arts 正式完成合并，Andrew Wilson 出任 CEO",
