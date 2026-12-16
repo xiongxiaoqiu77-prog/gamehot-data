@@ -1,6 +1,273 @@
 {
-  "updated_at": "2026-12-16T18:53:09",
+  "updated_at": "2026-12-17T00:14:17",
   "articles": [
+    {
+      "id": "4a05056ca3",
+      "title": "Electronic Arts 将并入 Savvy Entertainment",
+      "zh_desc": "沙特公共投资基金（PIF）宣布将 Electronic Arts 纳入新成立的 Savvy Entertainment 版图，与 Scopely、ESL FaceIt Group 并列。对休闲手游从业者而言，重点是 Scopely 等休闲/手游资产与 EA 被装进同一体系，后续的发行协同与资本动作值得跟踪。",
+      "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T16:05:00",
+      "fetched_at": "2026-12-17T00:14:17",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Monopoly Go",
+          "desc": "Scopely 旗下大富翁主题移动游戏，文中称其成为增长最快的游戏之一。"
+        }
+      ]
+    },
+    {
+      "id": "add51391e4",
+      "title": "GameDiscoverCo：The Witcher 4、Star Wars: KOTOR 等既有品牌在 TGA 影响最大",
+      "zh_desc": "GameDiscoverCo 数据显示，本届 The Game Awards 的最大流量红利被 The Witcher 4 摘得，获奖/曝光阵容整体由既有 IP 的续作、资料片和 DLC 主导。可用于判断 TGA 这类大节点对新品买量与品牌曝光的实际拉动结构。",
+      "url": "https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T14:40:10",
+      "fetched_at": "2026-12-17T00:14:17",
+      "lang": "en",
+      "games": [
+        {
+          "name": "The Witcher 4",
+          "desc": "《巫师》系列开放世界角色扮演新作，TGA 故事预告带来 145 万 Steam 愿望单增长。"
+        },
+        {
+          "name": "BioShock",
+          "desc": "《生化奇兵》重制作品，TGA 后 Steam 愿望单增加 815,873。"
+        },
+        {
+          "name": "Star Wars: Knights of the Old Republic",
+          "desc": "《星球大战：旧共和国武士》重制作品，TGA 后 Steam 愿望单增加 680,668。"
+        },
+        {
+          "name": "It Takes Another Two",
+          "desc": "TGA 公布的续作，Steam 愿望单表现受到关注。"
+        },
+        {
+          "name": "Armored Core Prisoner's Vigil",
+          "desc": "《装甲核心》系列新作，TGA 公布后 Steam 关注度显著。"
+        },
+        {
+          "name": "Besiege Together",
+          "desc": "《Besiege》系列续作，TGA 公布后 Steam 关注度显著。"
+        },
+        {
+          "name": "Judas",
+          "desc": "TGA 相关公布后 Steam 愿望单增加 254,000 的游戏。"
+        },
+        {
+          "name": "Ovates of the Wheel",
+          "desc": "TGA 相关公布后 Steam 愿望单增加 223,000 的游戏。"
+        },
+        {
+          "name": "The Lord of the Rings: Legolas",
+          "desc": "Crystal Dynamics 公布的《指环王》题材新作，TGA 预告获 546 万 YouTube 观看。"
+        },
+        {
+          "name": "Injustice 3",
+          "desc": "《不义联盟》系列格斗游戏新作，TGA 预告获 359 万 YouTube 观看。"
+        },
+        {
+          "name": "The Simpsons Hit & Run",
+          "desc": "《辛普森一家》题材重制作品，TGA 预告获 320 万 YouTube 观看。"
+        },
+        {
+          "name": "BioShock: Memento Mori",
+          "desc": "《生化奇兵》系列相关新作，TGA 预告获 245 万 YouTube 观看。"
+        },
+        {
+          "name": "God of War Laufey",
+          "desc": "《战神》系列 PS5 独占新作，进入 GameDiscoverCo 前 20。"
+        },
+        {
+          "name": "The Duskbloods",
+          "desc": "Nintendo Switch 2 独占新作，进入 GameDiscoverCo 前 20。"
+        },
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "Rockstar 开放世界动作冒险游戏，TGA 2026 九项提名中赢得八项，包括年度游戏。"
+        }
+      ]
+    },
+    {
+      "id": "089e1d36c5",
+      "title": "2026 年 Loot Box 监管现状：从单纯披露走向严格限制｜年度回顾",
+      "zh_desc": "年度综述盘点了全球各国对随机付费开箱的监管演进：美国、欧盟等成熟市场监管显著收紧，巴西、马来西亚等新兴市场也在快速跟进。对依赖随机奖励付费点的休闲手游而言，是评估概率披露、区域合规与变现结构调整的重要参考。",
+      "url": "https://www.gamesindustry.biz/loot-box-state-of-play-2026-from-mere-disclosures-to-far-stricter-restrictions-year-in-review",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-16T10:57:50",
+      "fetched_at": "2026-12-17T00:14:17",
+      "lang": "en",
+      "games": [
+        {
+          "name": "FIFA",
+          "desc": "足球游戏系列，其付费战利品箱在奥地利最高法院案中被裁定不属非法赌博。"
+        }
+      ]
+    },
+    {
+      "id": "a65d90da2a",
+      "title": "Savvy Entertainment 成为 EA、Scopely、Niantic 等公司的新母公司",
+      "zh_desc": "新实体 Savvy Entertainment 统一控股 EA、Scopely、Niantic 等资产，EA CEO Andrew Wilson 出任该实体负责人并继续掌控 EA。可关注同一资本体系下 Scopely 与 Niantic 的手游/地理定位产品如何协同。",
+      "url": "https://mobilegamer.biz/savvy-entertainment-is-the-new-parent-company-of-ea-scopely-niantic-and-more/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T15:00:31",
+      "fetched_at": "2026-12-17T00:14:17",
+      "lang": "en",
+      "games": [
+        {
+          "name": "EA FC",
+          "desc": "EA 旗下足球模拟游戏，现归入 Savvy Entertainment 资产组合。"
+        },
+        {
+          "name": "Madden",
+          "desc": "EA 旗下美式橄榄球模拟游戏，现归入 Savvy Entertainment 资产组合。"
+        },
+        {
+          "name": "The Sims",
+          "desc": "EA 旗下生活模拟游戏系列，现归入 Savvy Entertainment 资产组合。"
+        },
+        {
+          "name": "Apex Legends",
+          "desc": "EA 旗下英雄战术竞技射击游戏，现归入 Savvy Entertainment 资产组合。"
+        },
+        {
+          "name": "Pokémon Go",
+          "desc": "Niantic 的 AR 移动游戏，现归入 Savvy Entertainment 资产组合。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "Scopely 旗下大富翁主题移动游戏，现归入 Savvy Entertainment 资产组合。"
+        }
+      ]
+    },
+    {
+      "id": "ebc42c84d6",
+      "title": "AppLovin 拟以 15 亿美元收购广告技术公司 Criteo",
+      "zh_desc": "AppLovin 计划以 15 亿美元收购同为广告技术公司的 Criteo，重点扩张欧洲消费类广告业务。对依赖 AppLovin 进行 UA 与变现的休闲手游团队来说，这是买量生态与竞价格局变化的信号。",
+      "url": "https://mobilegamer.biz/applovin-set-to-acquire-fellow-adtech-firm-criteo-in-1-5bn-deal/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-16T13:34:41",
+      "fetched_at": "2026-12-17T00:14:17",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "a6d5fa8e4b",
+      "title": "AI 助解谜游戏专家 MAG 获得更多\"射门机会\"",
+      "zh_desc": "解谜品类公司 MAG 的 CEO Daniel Hasselberg 表示，过去公司一年做五六个概念就算快，如今仅第四季度就有六款新游戏进入测试。文章展示了 AI 如何压缩原型与测试成本、提高同品类新概念并行验证的节奏，对三消/解谜团队的立项与测试方法有直接借鉴意义。",
+      "url": "https://mobilegamer.biz/ai-is-helping-puzzle-specialist-mag-take-more-shots-on-goal/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 8,
+      "published_at": "2026-12-16T12:28:20",
+      "fetched_at": "2026-12-17T00:14:17",
+      "lang": "en",
+      "games": [
+        {
+          "name": "QuizDuel",
+          "desc": "MAG 旗下问答对战类移动游戏，创下营收纪录。"
+        },
+        {
+          "name": "Crozzle",
+          "desc": "MAG 旗下文字拼词类移动游戏，扩展本地化后恢复增长。"
+        }
+      ]
+    },
+    {
+      "id": "86355a7bc0",
+      "title": "数据摘要：GTA VI 对比手游、11 月热门游戏、Vita Mahjong 登顶广告榜、土耳其融资数据等",
+      "zh_desc": "数据速览汇总了 GTA VI 与手游赛道的时间/注意力对比、11 月全球热门游戏榜、Vita Mahjong 在广告投放榜登顶、Wuthering Waves 里程碑、美国 App Store 支出结构中游戏占比以及 Sensor Tower 收入增长榜等。适合快速掌握当期休闲与消除品类的买量与收入侧信号。",
+      "url": "https://mobilegamer.biz/data-digest-gta-vi-vs-mobile-novembers-top-games-vita-mahjong-tops-ad-charts-turkiye-funding-stats-more/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-16T10:18:31",
+      "fetched_at": "2026-12-17T00:14:17",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA VI",
+          "desc": "Rockstar 开放世界动作冒险游戏，文中称其发售周末未明显挤压移动游戏时长。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容游戏平台，11 月收入榜第一。"
+        },
+        {
+          "name": "Gossip Harbor",
+          "desc": "移动游戏，11 月收入榜第二，凭密集 live ops 逼近榜首。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "Scopely 大富翁主题移动游戏，11 月收入榜第三，并与 KPop Demon Hunters、Avengers: Doomsday 联动。"
+        },
+        {
+          "name": "Free Fire",
+          "desc": "大逃杀射击移动游戏，11 月下载榜第一，受益于电竞主题活动与 Ben 10 联动。"
+        },
+        {
+          "name": "Block Blast",
+          "desc": "方块益智移动游戏，11 月下载榜第二。"
+        },
+        {
+          "name": "Bus Fever Party",
+          "desc": "移动游戏，11 月下载榜前五。"
+        },
+        {
+          "name": "Meowdoku",
+          "desc": "移动益智游戏，11 月下载榜第八。"
+        },
+        {
+          "name": "Vita Mahjong",
+          "desc": "麻将主题移动游戏，11 月 iOS 与 Android 广告创意数量遥遥领先。"
+        },
+        {
+          "name": "Amaze Go",
+          "desc": "Oakever 旗下移动游戏，11 月 Android 广告创意数量第二。"
+        },
+        {
+          "name": "Warline: Sniper Squad",
+          "desc": "狙击题材移动射击游戏，11 月 Android 广告创意和 App Store 下载量显著上升。"
+        },
+        {
+          "name": "Wuthering Waves",
+          "desc": "Kuro Games 开放世界 RPG，全球下载量突破 1.2 亿。"
+        }
+      ]
+    },
+    {
+      "id": "7c395d8d35",
+      "title": "官方：Electronic Arts 与 Savvy Games Group 宣布合并",
+      "zh_desc": "EA 与 Savvy Games Group 正式公告合并，新实体定名 Savvy Entertainment。与前述 Savvy 新闻同源，属公司资本层面的行业动态，可跟踪其对旗下 Scopely 等手游业务的组织影响。",
+      "url": "https://gameworldobserver.com/2026/12/16/official-electronic-arts-and-savvy-games-group-announce-merger",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T14:14:19",
+      "fetched_at": "2026-12-17T00:14:17",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Battlefield 6",
+          "desc": "EA 旗下《战地》系列射击游戏，文中作为 EA 代表 IP 提及。"
+        },
+        {
+          "name": "The Sims",
+          "desc": "EA 旗下生活模拟游戏系列，与 Battlefield 一起被列为 EA 代表作品。"
+        }
+      ]
+    },
     {
       "id": "847007751e",
       "title": "Moon Active 的 Hybridcasual 押注",
