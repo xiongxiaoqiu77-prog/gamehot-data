@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-16T03:23:44",
+  "updated_at": "2026-12-16T18:53:09",
   "articles": [
+    {
+      "id": "847007751e",
+      "title": "Moon Active 的 Hybridcasual 押注",
+      "zh_desc": "文章回顾 Moon Active 近五年收入韧性，并对比 2026 年 1-11 月收入约 13 亿美元（同比 -1.4%）与下载量 7370 万（同比 +13.4%）。重点讨论 Hybridcasual 方向及 AI 辅助工作流、Meta 和 TikTok 的 AI 投放变化，对休闲手游从业者判断产品与买量策略有参考价值。",
+      "url": "https://naavik.co/f2p-mobile/moon-actives-hybridcasual-bet/",
+      "source": "Naavik",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-15T10:31:30",
+      "fetched_at": "2026-12-16T18:53:09",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Coin Master",
+          "desc": "文章称其为coin looter子类型游戏，是Moon Active的核心营收产品之一，但2026年收入和下载均同比下降。"
+        },
+        {
+          "name": "Travel Town",
+          "desc": "文章称其属于merge子类型，正面临Gossip Harbor的激烈营销和产品竞争，2026年收入同比下降。"
+        },
+        {
+          "name": "Family Island",
+          "desc": "文章称其属于tycoon/crafting子类型，处于多年收缩中，并面临Township和Hay Day的竞争。"
+        },
+        {
+          "name": "Zen Match",
+          "desc": "文章称其属于match pair子类型，长期下滑并受到hybridcasual益智替代品的竞争。"
+        },
+        {
+          "name": "Gossip Harbor",
+          "desc": "文章将其列为merge子类型中Travel Town的竞争对手。"
+        },
+        {
+          "name": "Township",
+          "desc": "文章称其与Hay Day共同主导趋稳的tycoon/crafting子类型。"
+        },
+        {
+          "name": "Hay Day",
+          "desc": "文章称其与Township共同主导趋稳的tycoon/crafting子类型。"
+        }
+      ]
+    },
     {
       "id": "1f15721abc",
       "title": "「如果你是少数族裔或女性，他们就会拿出电锯」——《Saros》主演称骚扰可能让他退出游戏演出",
