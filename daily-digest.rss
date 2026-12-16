@@ -5,186 +5,132 @@
     <link>https://gamehot-gray.vercel.app</link>
     <description>游戏行业每日精选资讯</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:00:18 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:00:20 +0800</lastBuildDate>
   <item>
-    <title>AI 反编译工具爆出新料：Clash Royale 用机器人伪装真人玩家，Matchington Mansion 围绕“差一点”设计变现</title>
-    <link>https://mobilegamer.biz/ai-decompiler-makes-fresh-claims-about-clash-royale-bots-and-matchington-mansion-monetisation/</link>
-    <description>创作者 Ayoships 通过反编译声称 Clash Royale 将机器人伪装成真实玩家，并指出 Matchington Mansion 的变现体系建立在高频“差一点成功”的关卡体验之上。这类针对具体产品内部数值与变现钩子的拆解，对三消/休闲品类设计有直接借鉴价值。</description>
-    <category>深度拆解</category>
-    <author>Mobile Gamer Biz</author>
-    <pubDate>Tue, 15 Dec 2026 15:39:06 +0800</pubDate>
-    <guid isPermaLink="true">https://mobilegamer.biz/ai-decompiler-makes-fresh-claims-about-clash-royale-bots-and-matchington-mansion-monetisation/</guid>
-  </item>
-  <item>
-    <title>Merge-2 的崛起：是什么推动这个 27 亿美元市场的竞争</title>
-    <link>https://www.pocketgamer.biz/the-rise-of-merge-2-and-whats-driving-competition-in-the-27bn-market/</link>
-    <description>Gradient Universe 创始人在系列文章中分析 27 亿美元规模的 merge-2 市场为何在整体市场下滑时仍增长，涉及品类收入再分配与玩家心理动机。属于合成类休闲品类的专业市场与机制拆解。</description>
-    <category>深度拆解</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Tue, 15 Dec 2026 15:45:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/the-rise-of-merge-2-and-whats-driving-competition-in-the-27bn-market/</guid>
-  </item>
-  <item>
-    <title>Sensor Tower：Roblox、Gossip Harbor 与 Monopoly Go 领跑 11 月畅销榜</title>
-    <link>https://www.pocketgamer.biz/sensor-tower-roblox-gossip-harbor-and-monopoly-go-top-november-grossing-charts/</link>
-    <description>Sensor Tower 公布 2026 年 11 月全球手游收入榜，Roblox 继续居首，Gossip Harbor 与 Monopoly Go 表现突出。可作为休闲/合成品类格局的月度参考数据。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Tue, 15 Dec 2026 15:43:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/sensor-tower-roblox-gossip-harbor-and-monopoly-go-top-november-grossing-charts/</guid>
-  </item>
-  <item>
-    <title>Gamefam：Roblox 2026 年 DAU 达 1.38 亿，三年增长 102%</title>
-    <link>https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years</link>
-    <description>Gamefam 报告称 Roblox 2026 年日活达到 1.38 亿，三年翻倍。可作为平台型流量池增长的参考数据。</description>
-    <category>行业资讯</category>
-    <author>GamesIndustry.biz</author>
-    <pubDate>Tue, 15 Dec 2026 14:07:20 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years</guid>
-  </item>
-  <item>
-    <title>Roblox 开始在移动端推出前贴片视频广告</title>
-    <link>https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/</link>
-    <description>Roblox 向小比例移动玩家推出可在 5 秒后跳过的加载前贴片广告，为创作者增加收入来源。反映平台层面广告变现扩张，对广告变现与加载体验设计有参考意义。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Tue, 15 Dec 2026 13:38:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/roblox-begins-rolling-out-pre-roll-video-ads-on-mobile/</guid>
-  </item>
-  <item>
-    <title>「如果你是少数族裔或女性，他们就会拿出电锯」——《Saros》主演称骚扰可能让他退出游戏演出</title>
-    <link>https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-</link>
-    <description>演员 Rahul Kohli 谈到，他公布在 Housemarque 新作《Saros》中担任主演后，社区反应让他考虑不再参与游戏演出。该文反映了游戏行业在选角与社区舆论方面面临的现实压力，对关注行业生态的从业者有一定参考价值。</description>
-    <category>行业资讯</category>
-    <author>Game Developer</author>
-    <pubDate>Tue, 15 Dec 2026 19:10:07 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-</guid>
-  </item>
-  <item>
-    <title>讣告：游戏无障碍倡导者 Thomas Westin 去世</title>
-    <link>https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away</link>
-    <description>IGDA 游戏无障碍特别兴趣小组联合创始人 Thomas Westin 去世，文章回顾了他推动游戏无障碍设计的贡献。对休闲与消除类产品而言，无障碍体验已成为留存与用户覆盖的重要一环，该文具有行业参考意义。</description>
-    <category>行业资讯</category>
-    <author>Game Developer</author>
-    <pubDate>Tue, 15 Dec 2026 18:28:46 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away</guid>
-  </item>
-  <item>
-    <title>游戏值得为之奋斗：让我们找到前进的道路｜年度回顾</title>
-    <link>https://www.gamesindustry.biz/games-are-worth-fighting-for-lets-figure-out-the-path-forward-year-in-review</link>
-    <description>作者回顾其创立的 Always Supporting the Games Community (ASGC) 四年来通过 60 多项免费资源帮助 5,500 人找到工作的历程。文章侧重于行业社区与就业支持，而非游戏设计本身。</description>
-    <category>行业资讯</category>
-    <author>GamesIndustry.biz</author>
-    <pubDate>Tue, 15 Dec 2026 12:02:10 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/games-are-worth-fighting-for-lets-figure-out-the-path-forward-year-in-review</guid>
-  </item>
-  <item>
-    <title>Landfall 的 Rebecca Lautner 将在 PGC London 发表演讲</title>
-    <link>https://www.pocketgamer.biz/landfalls-rebecca-lautner-to-speak-at-pgc-london/</link>
-    <description>Pocket Gamer Biz 报道 Landfall 首席商务官 Rebecca Lautner 将在 PGC London 分享品牌建设、商务拓展与平台合作经验。属于行业活动/公司动态资讯，对休闲游戏从业者参考价值一般。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Tue, 15 Dec 2026 15:44:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/landfalls-rebecca-lautner-to-speak-at-pgc-london/</guid>
-  </item>
-  <item>
-    <title>Futura Digital 推出法律平台，帮助游戏工作室应对侵权</title>
-    <link>https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements/</link>
-    <description>Futura Digital 上线模块化法律平台 Futura Beat，提供侵权监测与商标管理工具，帮助游戏工作室处理知识产权问题。属于游戏行业法律服务资讯，与休闲游戏玩法或变现无直接关系。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Tue, 15 Dec 2026 10:35:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/futura-digital-launches-legal-platform-to-help-game-studios-tackle-infringements/</guid>
-  </item>
-  <item>
-    <title>Ubisoft 任命 Roger Collum 为 Creative House 4 总经理，全新架构领导层补齐</title>
-    <link>https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure</link>
-    <description>Ubisoft 宣布 Roger Collum 出任 Creative House 4 总经理，该业务单元负责 Anno、Beyond Good &amp; Evil、Might &amp; Magic 和 Rayman 等系列。这是大厂组织架构调整的常规人事资讯，对三消/休闲品类设计的直接参考价值有限。</description>
-    <category>行业资讯</category>
-    <author>GamesIndustry.biz</author>
-    <pubDate>Tue, 15 Dec 2026 17:00:30 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure</guid>
-  </item>
-  <item>
-    <title>《007 First Light》销量突破 500 万份</title>
-    <link>https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold</link>
-    <description>IO Interactive 开发的 James Bond 题材作品在年底前达成重要销量里程碑。这是买断制主机/PC 大作的市场表现信息，与休闲三消品类关联有限，可用于观察 IP 改编与买断制发行的整体市场热度。</description>
-    <category>行业资讯</category>
-    <author>Game Developer</author>
-    <pubDate>Tue, 15 Dec 2026 16:31:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold</guid>
-  </item>
-  <item>
-    <title>观点：为何难以估算《Grand Theft Auto VI》的预算</title>
-    <link>https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi</link>
-    <description>文章分析 Rockstar 的财报披露方式如何掩盖了 GTA VI 的实际开发成本。属于行业财务与成本结构观察，对休闲手游从业者的直接参考价值有限。</description>
-    <category>行业资讯</category>
-    <author>Game Developer</author>
-    <pubDate>Tue, 15 Dec 2026 15:11:02 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi</guid>
-  </item>
-  <item>
-    <title>Roblox 的 AI 代码审查代理每周处理超 3 万次代码变更</title>
-    <link>https://www.pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week/</link>
-    <description>Roblox 披露其 AI 代码审查代理每周处理 3 万余次评审，过去一个月自主批准了超过 15% 的已合并 PR，累计审查 40 万个 PR、3.5 亿行代码。这为手游团队的研发提效和工具链建设提供了规模化案例参考。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Tue, 15 Dec 2026 13:52:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/robloxs-ai-agent-now-reviews-over-30000-code-changes-a-week/</guid>
-  </item>
-  <item>
-    <title>法国下调电子游戏税收抵免门槛，并纳入 LiveOps 支持（待欧盟批准）</title>
-    <link>https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support/</link>
-    <description>法国政府通过 CIJV 税收抵免的两项修订：降低申请门槛以覆盖中小工作室，并把在线运营内容的更新纳入补贴范围。对在法国或欧洲设有工作室、计划长期进行 LiveOps 的休闲游戏公司，这是值得关注的财税政策变化。</description>
-    <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Tue, 15 Dec 2026 13:47:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/france-lowers-video-game-tax-credit-threshold-and-adds-live-ops-support/</guid>
-  </item>
-  <item>
-    <title>Nintendo 收紧 eShop 规则，开始打击换皮抄袭与低质量游戏</title>
-    <link>https://gameworldobserver.com/2026/12/15/nintendo-is-tightening-the-rules-of-the-eshop-the-company-has-taken-on-the-fight-against-clones-and-low-quality-games</link>
-    <description>Nintendo 将更新 eShop 发行规范，针对克隆作品和低质量游戏加强限制，GameDiscoverCo 与 Game Developer 均证实了这一点。这反映了平台打击玩法抄袭和换皮的趋势，对休闲消除品类同质化竞争也有借鉴意义。</description>
-    <category>行业资讯</category>
-    <author>Game World Observer</author>
-    <pubDate>Tue, 15 Dec 2026 13:30:26 +0800</pubDate>
-    <guid isPermaLink="true">https://gameworldobserver.com/2026/12/15/nintendo-is-tightening-the-rules-of-the-eshop-the-company-has-taken-on-the-fight-against-clones-and-low-quality-games</guid>
-  </item>
-  <item>
-    <title>Power Rangers: Battle for the Grid 与 ChronoBlade 开发商 nWay 宣布关闭</title>
-    <link>https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure</link>
-    <description>成立 15 年的 nWay 宣布关闭。属于公司动态类行业新闻。</description>
-    <category>行业资讯</category>
-    <author>GamesIndustry.biz</author>
-    <pubDate>Tue, 15 Dec 2026 10:52:20 +0800</pubDate>
-    <guid isPermaLink="true">https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure</guid>
-  </item>
-  <item>
-    <title>打造 Clash of Clans 的人接下来做了什么</title>
-    <link>https://mobilegamer.biz/what-the-minds-behind-clash-of-clans-did-next/</link>
-    <description>前 Supercell 核心成员组建的 Bit Odd 工作室公布新作 Field Day。属于新团队与新游动态。</description>
+    <title>AI 助解谜游戏专家 MAG 获得更多"射门机会"</title>
+    <link>https://mobilegamer.biz/ai-is-helping-puzzle-specialist-mag-take-more-shots-on-goal/</link>
+    <description>解谜品类公司 MAG 的 CEO Daniel Hasselberg 表示，过去公司一年做五六个概念就算快，如今仅第四季度就有六款新游戏进入测试。文章展示了 AI 如何压缩原型与测试成本、提高同品类新概念并行验证的节奏，对三消/解谜团队的立项与测试方法有直接借鉴意义。</description>
     <category>行业资讯</category>
     <author>Mobile Gamer Biz</author>
-    <pubDate>Tue, 15 Dec 2026 10:18:59 +0800</pubDate>
-    <guid isPermaLink="true">https://mobilegamer.biz/what-the-minds-behind-clash-of-clans-did-next/</guid>
+    <pubDate>Wed, 16 Dec 2026 12:28:20 +0800</pubDate>
+    <guid isPermaLink="true">https://mobilegamer.biz/ai-is-helping-puzzle-specialist-mag-take-more-shots-on-goal/</guid>
   </item>
   <item>
-    <title>“它给了我错误数据，我还据此做了决策”：Istikan Studio 的 Danar Kayfi 如何把枯燥工作交给 AI，以及 AI 在哪里失灵</title>
-    <link>https://www.pocketgamer.biz/istikan-studio-danar-kayfi-ai-boring-work-pgc-jordan/</link>
-    <description>七人团队 Istikan 用 AI 代替 195 次开局测试等重复工作，并分享了 AI 输出错误的教训。对中小团队的 AI 工作流有实操参考价值。</description>
+    <title>2026 年 Loot Box 监管现状：从单纯披露走向严格限制｜年度回顾</title>
+    <link>https://www.gamesindustry.biz/loot-box-state-of-play-2026-from-mere-disclosures-to-far-stricter-restrictions-year-in-review</link>
+    <description>年度综述盘点了全球各国对随机付费开箱的监管演进：美国、欧盟等成熟市场监管显著收紧，巴西、马来西亚等新兴市场也在快速跟进。对依赖随机奖励付费点的休闲手游而言，是评估概率披露、区域合规与变现结构调整的重要参考。</description>
     <category>行业资讯</category>
-    <author>Pocket Gamer Biz</author>
-    <pubDate>Tue, 15 Dec 2026 15:42:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/istikan-studio-danar-kayfi-ai-boring-work-pgc-jordan/</guid>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Wed, 16 Dec 2026 10:57:50 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/loot-box-state-of-play-2026-from-mere-disclosures-to-far-stricter-restrictions-year-in-review</guid>
   </item>
   <item>
-    <title>Coda 与 Roblox 合作，在东南亚扩大本地化 Robux 购买渠道</title>
-    <link>https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/</link>
-    <description>Roblox 通过 Codashop 在东南亚八国开放电子钱包、运营商计费等本地支付方式购买 Robux。属于新兴市场支付与变现基础设施动态。</description>
+    <title>数据摘要：GTA VI 对比手游、11 月热门游戏、Vita Mahjong 登顶广告榜、土耳其融资数据等</title>
+    <link>https://mobilegamer.biz/data-digest-gta-vi-vs-mobile-novembers-top-games-vita-mahjong-tops-ad-charts-turkiye-funding-stats-more/</link>
+    <description>数据速览汇总了 GTA VI 与手游赛道的时间/注意力对比、11 月全球热门游戏榜、Vita Mahjong 在广告投放榜登顶、Wuthering Waves 里程碑、美国 App Store 支出结构中游戏占比以及 Sensor Tower 收入增长榜等。适合快速掌握当期休闲与消除品类的买量与收入侧信号。</description>
+    <category>行业资讯</category>
+    <author>Mobile Gamer Biz</author>
+    <pubDate>Wed, 16 Dec 2026 10:18:31 +0800</pubDate>
+    <guid isPermaLink="true">https://mobilegamer.biz/data-digest-gta-vi-vs-mobile-novembers-top-games-vita-mahjong-tops-ad-charts-turkiye-funding-stats-more/</guid>
+  </item>
+  <item>
+    <title>Mobile Mavens 眼中的 2026 年游戏行业最大趋势（上）</title>
+    <link>https://www.pocketgamer.biz/mobile-mavens-biggest-games-industry-trends-of-2026-part-1/</link>
+    <description>多位行业领袖回顾 2026 年影响行业走向的趋势，涵盖 AI 应用扩张、研发方式变化与持续的经营压力。可作为手游团队判断明年方向的市场参考。</description>
     <category>行业资讯</category>
     <author>Pocket Gamer Biz</author>
-    <pubDate>Tue, 15 Dec 2026 14:00:00 +0800</pubDate>
-    <guid isPermaLink="true">https://www.pocketgamer.biz/coda-partners-with-roblox-to-expand-localised-robux-purchases-across-southeast-asia/</guid>
+    <pubDate>Wed, 16 Dec 2026 13:48:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/mobile-mavens-biggest-games-industry-trends-of-2026-part-1/</guid>
+  </item>
+  <item>
+    <title>AppLovin 拟以 15 亿美元收购广告技术公司 Criteo</title>
+    <link>https://mobilegamer.biz/applovin-set-to-acquire-fellow-adtech-firm-criteo-in-1-5bn-deal/</link>
+    <description>AppLovin 计划以 15 亿美元收购同为广告技术公司的 Criteo，重点扩张欧洲消费类广告业务。对依赖 AppLovin 进行 UA 与变现的休闲手游团队来说，这是买量生态与竞价格局变化的信号。</description>
+    <category>行业资讯</category>
+    <author>Mobile Gamer Biz</author>
+    <pubDate>Wed, 16 Dec 2026 13:34:41 +0800</pubDate>
+    <guid isPermaLink="true">https://mobilegamer.biz/applovin-set-to-acquire-fellow-adtech-firm-criteo-in-1-5bn-deal/</guid>
+  </item>
+  <item>
+    <title>欧盟国家援助规则首次涵盖游戏，成员国可无需委员会审批即可资助工作室</title>
+    <link>https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off</link>
+    <description>欧盟委员会通过新国家援助规则，首次明确将游戏纳入范畴，成员国可先资助游戏开发，再向委员会报备。这对在欧洲布局工作室、各地团队或拟寻求政府资助的开发和发行团队具有直接影响。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Wed, 16 Dec 2026 20:48:20 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off</guid>
+  </item>
+  <item>
+    <title>报道：The Game Awards 被指索要费用才保留泄露的 Star Wars 重制版预告片</title>
+    <link>https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards</link>
+    <description>Star Wars: Knights of the Old Republic 原计划在 The Game Awards 首次公开，但泄露后预告片几乎被移出节目，发行方不得不争取将其保留。本文披露了 TGA 与发行方之间的播出安排细节，对关注大型颁奖礼宣发资源配置的从业者有参考意义。</description>
+    <category>行业资讯</category>
+    <author>Game Developer</author>
+    <pubDate>Wed, 16 Dec 2026 19:01:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards</guid>
+  </item>
+  <item>
+    <title>Epic Games 首席创意官称 Grand Theft Auto 6 的功能并未“超出 AI 能力范围”</title>
+    <link>https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai</link>
+    <description>Epic Games 首席创意官 Daniel Vogel 表示 GTA 6 中的各项功能都不在 AI 能力范围之外。这是关于 AI 与大作制作关系的行业观点，可帮助从业者理解头部厂商对 AI 生产工具的态度。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Wed, 16 Dec 2026 19:28:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai</guid>
+  </item>
+  <item>
+    <title>如果要在 2027 年从游戏行业去掉一样东西，会是什么？| 年度回顾</title>
+    <link>https://www.gamesindustry.biz/what-would-you-get-rid-of-in-2027-to-make-the-games-industry-a-better-place-year-in-review</link>
+    <description>GamesIndustry.biz 年末专题邀请从业者反思 2027 年应摒弃的行业现象。内容偏行业观点和年度回顾，对休闲游戏具体设计、运营与变现的直接参考有限。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Wed, 16 Dec 2026 12:58:40 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/what-would-you-get-rid-of-in-2027-to-make-the-games-industry-a-better-place-year-in-review</guid>
+  </item>
+  <item>
+    <title>Splitgate 开发商 1047 Games 获原投资方注资，避免关停</title>
+    <link>https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors</link>
+    <description>1047 Games 披露公司在获得 Splitgate 原投资方的新一轮资金后避免了倒闭，并坦承多年间犯下不少错误。属于公司层面的融资动态，对中小团队融资环境与经营风险有参考价值。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Wed, 16 Dec 2026 11:30:40 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors</guid>
+  </item>
+  <item>
+    <title>nWay 运营 15 年后关停，Power Rangers 系列游戏下线</title>
+    <link>https://www.pocketgamer.biz/nway-to-close-after-15-years-as-power-rangers-games-shut-down/</link>
+    <description>开发商 nWay 宣布停止运营，Power Rangers: Legacy Wars 与 Battle for the Grid 将于年底关闭线上服务。反映老牌 IP 手游长线运营的退场案例。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Wed, 16 Dec 2026 13:38:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/nway-to-close-after-15-years-as-power-rangers-games-shut-down/</guid>
+  </item>
+  <item>
+    <title>Gamefam 报告：Roblox 品牌联动中 64% 来自回头客品牌</title>
+    <link>https://www.pocketgamer.biz/gamefam-report-64-of-roblox-brand-activations-came-from-returning-brands/</link>
+    <description>Gamefam 年度报告显示 2026 年 Roblox 上发生 300 多场品牌联动，近 200 个品牌参与，其中 64% 为复投品牌。对关注 UGC 平台营销与联动变现的团队有数据参考。</description>
+    <category>行业资讯</category>
+    <author>Pocket Gamer Biz</author>
+    <pubDate>Wed, 16 Dec 2026 13:27:00 +0800</pubDate>
+    <guid isPermaLink="true">https://www.pocketgamer.biz/gamefam-report-64-of-roblox-brand-activations-came-from-returning-brands/</guid>
+  </item>
+  <item>
+    <title>GameDiscoverCo：The Witcher 4、Star Wars: KOTOR 等既有品牌在 TGA 影响最大</title>
+    <link>https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards</link>
+    <description>GameDiscoverCo 数据显示，本届 The Game Awards 的最大流量红利被 The Witcher 4 摘得，获奖/曝光阵容整体由既有 IP 的续作、资料片和 DLC 主导。可用于判断 TGA 这类大节点对新品买量与品牌曝光的实际拉动结构。</description>
+    <category>行业资讯</category>
+    <author>GamesIndustry.biz</author>
+    <pubDate>Wed, 16 Dec 2026 14:40:10 +0800</pubDate>
+    <guid isPermaLink="true">https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards</guid>
+  </item>
+  <item>
+    <title>Savvy Entertainment 成为 EA、Scopely、Niantic 等公司的新母公司</title>
+    <link>https://mobilegamer.biz/savvy-entertainment-is-the-new-parent-company-of-ea-scopely-niantic-and-more/</link>
+    <description>新实体 Savvy Entertainment 统一控股 EA、Scopely、Niantic 等资产，EA CEO Andrew Wilson 出任该实体负责人并继续掌控 EA。可关注同一资本体系下 Scopely 与 Niantic 的手游/地理定位产品如何协同。</description>
+    <category>行业资讯</category>
+    <author>Mobile Gamer Biz</author>
+    <pubDate>Wed, 16 Dec 2026 15:00:31 +0800</pubDate>
+    <guid isPermaLink="true">https://mobilegamer.biz/savvy-entertainment-is-the-new-parent-company-of-ea-scopely-niantic-and-more/</guid>
   </item>
   </channel>
 </rss>
