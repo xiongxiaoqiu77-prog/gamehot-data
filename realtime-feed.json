@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-17T03:57:38",
+  "updated_at": "2026-12-17T05:00:43",
   "articles": [
+    {
+      "id": "dd095558b3",
+      "title": "欧盟国家援助规则首次涵盖游戏，成员国可无需委员会审批即可资助工作室",
+      "zh_desc": "欧盟委员会通过新国家援助规则，首次明确将游戏纳入范畴，成员国可先资助游戏开发，再向委员会报备。这对在欧洲布局工作室、各地团队或拟寻求政府资助的开发和发行团队具有直接影响。",
+      "url": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T20:48:20",
+      "fetched_at": "2026-12-17T05:00:43",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "f211aabea3",
       "title": "报道：The Game Awards 被指索要费用才保留泄露的 Star Wars 重制版预告片",
