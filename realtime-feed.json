@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-17T01:51:20",
+  "updated_at": "2026-12-17T03:26:02",
   "articles": [
+    {
+      "id": "c28048c665",
+      "title": "1047 Games 坦诚复盘 Splitgate 与 Empulse 的失败经历",
+      "zh_desc": "被认为已在裁员和 Empulse 失败后关闭的 1047 Games 表示仍在运营，并公开分享了团队在项目定位、资源投入与市场判断上的教训。对关注中小团队生存与产品迭代风险的从业者有一定借鉴意义，但不涉及休闲品类。",
+      "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T18:15:00",
+      "fetched_at": "2026-12-17T03:26:02",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Splitgate",
+          "desc": "1047 Games 的多人第一人称射击游戏，以传送门机制和快节奏对战为特色。"
+        },
+        {
+          "name": "Splitgate 2",
+          "desc": "《Splitgate》续作，第一人称射击游戏，因项目过度扩张和营销争议而受挫。"
+        },
+        {
+          "name": "Empulse",
+          "desc": "1047 Games 推出的射击游戏，原为付费作品，表现不佳后将转为免费游玩。"
+        },
+        {
+          "name": "Brazen Blaze",
+          "desc": "作者曾参与制作的最新游戏作品，文中仅在作者简介中提及。"
+        }
+      ]
+    },
     {
       "id": "06172bdebd",
       "title": "如果要在 2027 年从游戏行业去掉一样东西，会是什么？| 年度回顾",
