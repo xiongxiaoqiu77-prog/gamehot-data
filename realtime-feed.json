@@ -1,6 +1,79 @@
 {
-  "updated_at": "2026-12-17T00:14:17",
+  "updated_at": "2026-12-17T00:47:11",
   "articles": [
+    {
+      "id": "0ae6e2b7c2",
+      "title": "PIF 成立 Savvy Entertainment，EA 的 Andrew Wilson 出任 CEO",
+      "zh_desc": "沙特主权基金将 Savvy Games Group 升级为 Savvy Entertainment，并计划把 EA 与 Scopely、ESL FACEIT 一并纳入版图。对关注 Monopoly GO 等休闲大厂归属与资本格局的从业者是重要信号。",
+      "url": "https://www.pocketgamer.biz/pif-launches-savvy-entertainment-with-eas-andrew-wilson-as-ceo/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-16T13:49:00",
+      "fetched_at": "2026-12-17T00:47:11",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "feda24679f",
+      "title": "Mobile Mavens 眼中的 2026 年游戏行业最大趋势（上）",
+      "zh_desc": "多位行业领袖回顾 2026 年影响行业走向的趋势，涵盖 AI 应用扩张、研发方式变化与持续的经营压力。可作为手游团队判断明年方向的市场参考。",
+      "url": "https://www.pocketgamer.biz/mobile-mavens-biggest-games-industry-trends-of-2026-part-1/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-16T13:48:00",
+      "fetched_at": "2026-12-17T00:47:11",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "c0b6548946",
+      "title": "nWay 运营 15 年后关停，Power Rangers 系列游戏下线",
+      "zh_desc": "开发商 nWay 宣布停止运营，Power Rangers: Legacy Wars 与 Battle for the Grid 将于年底关闭线上服务。反映老牌 IP 手游长线运营的退场案例。",
+      "url": "https://www.pocketgamer.biz/nway-to-close-after-15-years-as-power-rangers-games-shut-down/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T13:38:00",
+      "fetched_at": "2026-12-17T00:47:11",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Power Rangers: Legacy Wars",
+          "desc": "移动端动作格斗游戏，运营九年并累计近1.2亿下载。"
+        },
+        {
+          "name": "Battle for the Grid",
+          "desc": "Power Rangers IP 的跨平台格斗游戏，nWay 将其带到各主要主机平台。"
+        },
+        {
+          "name": "Chronoblade",
+          "desc": "nWay 开发的原创游戏，也是其首款作品。"
+        },
+        {
+          "name": "Wreck League",
+          "desc": "nWay 开发的原创游戏项目。"
+        },
+        {
+          "name": "Street Fighter",
+          "desc": "Capcom 格斗游戏系列，其角色曾与 Power Rangers 联动进入 Morphin Grid。"
+        }
+      ]
+    },
+    {
+      "id": "01d4bf96a8",
+      "title": "Gamefam 报告：Roblox 品牌联动中 64% 来自回头客品牌",
+      "zh_desc": "Gamefam 年度报告显示 2026 年 Roblox 上发生 300 多场品牌联动，近 200 个品牌参与，其中 64% 为复投品牌。对关注 UGC 平台营销与联动变现的团队有数据参考。",
+      "url": "https://www.pocketgamer.biz/gamefam-report-64-of-roblox-brand-activations-came-from-returning-brands/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T13:27:00",
+      "fetched_at": "2026-12-17T00:47:11",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "4a05056ca3",
       "title": "Electronic Arts 将并入 Savvy Entertainment",
