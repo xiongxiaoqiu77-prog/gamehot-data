@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-17T00:47:11",
+  "updated_at": "2026-12-17T01:19:40",
   "articles": [
+    {
+      "id": "5f52852311",
+      "title": "Savvy Games Group 与 Electronic Arts 正式完成合并，Andrew Wilson 出任 CEO",
+      "zh_desc": "沙特公共投资基金旗下的 Savvy Games Group 与 EA 完成合并，新公司更名为 Savvy Entertainment，由原 EA CEO Andrew Wilson 掌舵。这是全球游戏行业规模最大的资本整合事件之一，休闲手游从业者需关注其后续对研发资源、IP 布局与发行渠道的传导影响。",
+      "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T17:09:02",
+      "fetched_at": "2026-12-17T01:19:40",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Monopoly Go",
+          "desc": "大富翁题材的移动休闲游戏。"
+        },
+        {
+          "name": "Pokémon Go",
+          "desc": "基于地理位置的AR宝可梦捕捉手游。"
+        },
+        {
+          "name": "Madden NFL series",
+          "desc": "以美式橄榄球为主题的运动模拟游戏系列。"
+        },
+        {
+          "name": "007 First Light",
+          "desc": "詹姆斯·邦德题材的动作冒险游戏。"
+        }
+      ]
+    },
+    {
+      "id": "cf6b47806f",
+      "title": "Splitgate 开发商 1047 Games 获原投资方注资，避免关停",
+      "zh_desc": "1047 Games 披露公司在获得 Splitgate 原投资方的新一轮资金后避免了倒闭，并坦承多年间犯下不少错误。属于公司层面的融资动态，对中小团队融资环境与经营风险有参考价值。",
+      "url": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T11:30:40",
+      "fetched_at": "2026-12-17T01:19:40",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Splitgate",
+          "desc": "以传送门机制为核心特色的科幻多人射击游戏。"
+        },
+        {
+          "name": "Splitgate: Arena Reloaded",
+          "desc": "Splitgate系列的多人竞技射击游戏版本。"
+        },
+        {
+          "name": "Empulse",
+          "desc": "1047 Games推出的多人游戏，曾进入抢先体验，后停止活跃开发并计划转为免费。"
+        }
+      ]
+    },
     {
       "id": "0ae6e2b7c2",
       "title": "PIF 成立 Savvy Entertainment，EA 的 Andrew Wilson 出任 CEO",
