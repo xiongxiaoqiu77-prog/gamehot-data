@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-17T03:26:02",
+  "updated_at": "2026-12-17T03:57:38",
   "articles": [
+    {
+      "id": "f211aabea3",
+      "title": "报道：The Game Awards 被指索要费用才保留泄露的 Star Wars 重制版预告片",
+      "zh_desc": "Star Wars: Knights of the Old Republic 原计划在 The Game Awards 首次公开，但泄露后预告片几乎被移出节目，发行方不得不争取将其保留。本文披露了 TGA 与发行方之间的播出安排细节，对关注大型颁奖礼宣发资源配置的从业者有参考意义。",
+      "url": "https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T19:01:00",
+      "fetched_at": "2026-12-17T03:57:38",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Star Wars: Knights of the Old Republic Remake",
+          "desc": "《星球大战：旧共和国武士》重制版，由 Saber Interactive 开发的星战角色扮演游戏重制作品，原计划在 TGA 首次公开。"
+        },
+        {
+          "name": "Ace Attorney（未公布新作）",
+          "desc": "卡普空的《逆转裁判》系列未公布新作，被临时安排为 TGA 压轴揭晓。"
+        },
+        {
+          "name": "Rayman",
+          "desc": "育碧的经典平台动作游戏系列，文中相关阅读提到新作植入了反 AI 信息。"
+        },
+        {
+          "name": "Brazen Blaze",
+          "desc": "MyDearest 的 VR 多人动作游戏，文中仅在作者简介中作为其参与制作的作品被提及。"
+        }
+      ]
+    },
+    {
+      "id": "2d3b13ccf3",
+      "title": "Epic Games 首席创意官称 Grand Theft Auto 6 的功能并未“超出 AI 能力范围”",
+      "zh_desc": "Epic Games 首席创意官 Daniel Vogel 表示 GTA 6 中的各项功能都不在 AI 能力范围之外。这是关于 AI 与大作制作关系的行业观点，可帮助从业者理解头部厂商对 AI 生产工具的态度。",
+      "url": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T19:28:00",
+      "fetched_at": "2026-12-17T03:57:38",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "开放世界动作冒险游戏，Epic Games 首席创意官称其功能并未超出 AI 能力范围。"
+        }
+      ]
+    },
     {
       "id": "c28048c665",
       "title": "1047 Games 坦诚复盘 Splitgate 与 Empulse 的失败经历",
