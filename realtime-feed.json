@@ -1,6 +1,242 @@
 {
-  "updated_at": "2026-12-17T14:28:53",
+  "updated_at": "2026-12-18T00:29:15",
   "articles": [
+    {
+      "id": "c316eb6221",
+      "title": "GTA 6 与 Ocarina of Time 推动美国 11 月游戏支出增长 31% 至 71.4 亿美元",
+      "zh_desc": "GTA 6 与《塞尔达传说：时之笛》重制版推动美国 11 月游戏消费创下 71.4 亿美元的新纪录，同比增长 31%。可作为大盘景气度与用户钱包份额的宏观参考，但对休闲品类细分数据未做展开。",
+      "url": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T14:00:00",
+      "fetched_at": "2026-12-18T00:29:15",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6 (GTA 6)",
+          "desc": "Rockstar 的开放世界大作，成为美国史上最大游戏首发并在 PS5 与 Xbox Series 畅销。"
+        },
+        {
+          "name": "The Legend of Zelda: Ocarina of Time (2026 remake)",
+          "desc": "塞尔达传说重制版，11 月 5 日发售后成为 Switch 2 畅销游戏。"
+        },
+        {
+          "name": "Call of Duty: Modern Warfare 4",
+          "desc": "使命召唤系列射击游戏，位列 Circana 11 月销量第三。"
+        },
+        {
+          "name": "NBA 2K27",
+          "desc": "篮球体育游戏，位列 Circana 11 月销量第四。"
+        },
+        {
+          "name": "Madden NFL",
+          "desc": "美式橄榄球游戏，位列 Circana 11 月销量第五。"
+        },
+        {
+          "name": "EA Sports FC 27",
+          "desc": "足球游戏，位列 Circana 11 月销量第六。"
+        },
+        {
+          "name": "Donkey Kong Bananza",
+          "desc": "Switch 2 游戏，11 月销量第七并被 Ocarina of Time 重制版超越。"
+        },
+        {
+          "name": "Nintendo Switch Sports Resort",
+          "desc": "任天堂体育合集游戏，位列 Circana 11 月销量第八。"
+        },
+        {
+          "name": "Grand Theft Auto 5",
+          "desc": "GTA 系列前作，仍位列 Circana 11 月销量第九。"
+        },
+        {
+          "name": "Star Wars: Galactic Racer",
+          "desc": "星战题材游戏，位列 Circana 11 月销量第十。"
+        }
+      ]
+    },
+    {
+      "id": "fbb4999964",
+      "title": "2026 年游戏行业 11 大事件｜年度回顾",
+      "zh_desc": "GamesIndustry.biz 回顾 2026 年行业大事件：头部公司持续裁员收缩，同时独立发行商与 Godot 开源引擎崛起。对判断 2027 年行业结构变化与团队成本环境有一定参考价值。",
+      "url": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-17T11:54:00",
+      "fetched_at": "2026-12-18T00:29:15",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Arc Raiders",
+          "desc": "Embark Studios 的游戏，因 AI 生成对话后改用真人配音而成为 AI 话题中心。"
+        },
+        {
+          "name": "EA Sports FC",
+          "desc": "EA 足球系列，文中提到评论员同意用 AI 复刻其声音。"
+        },
+        {
+          "name": "Big Walk",
+          "desc": "因极少量代码以生成式 AI 为起点而引发争议的游戏。"
+        },
+        {
+          "name": "Sunrise Village",
+          "desc": "InnoGames 手游，文中称其已用 AI 生成全部内容。"
+        },
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "Rockstar 大作，文中称生成式 AI 未参与开发。"
+        },
+        {
+          "name": "Stellar Blade",
+          "desc": "Shift Up 游戏，其负责人称 AI 有助于小国与中国美国竞争。"
+        }
+      ]
+    },
+    {
+      "id": "811e59faca",
+      "title": "英国备案文件披露：Dream Games 24 亿美元股权出售中的 VC 收益",
+      "zh_desc": "备案文件显示 Makers Fund 与 Index Ventures 分别在 Royal Match 开发商 Dream Games 的 24 亿美元股权交易中获得约 8.39 亿与 7.48 亿美元，尚有约 6600 万美元待支付。对理解头部三消公司的估值水平、股东退出结构与资本回报周期很有参考价值。",
+      "url": "https://mobilegamer.biz/uk-filings-reveal-vc-payday-from-2-4bn-dream-games-stake-sale/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-17T15:03:49",
+      "fetched_at": "2026-12-18T00:29:15",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Royal Match",
+          "desc": "Dream Games 旗下游戏，文中用于指代其开发商 Dream Games。"
+        }
+      ]
+    },
+    {
+      "id": "c5e1eba9fe",
+      "title": "从 18 亿美元退出到第二款爆款：Spyke Games CEO Rina Onur Şirinoğlu 谈重新创业",
+      "zh_desc": "Peak Games（Toy Blast、Toon Blast 母公司）联合创始人 Rina Onur Şirinoğlu 讲述 Spyke Games 在尚无产品时即募得 5500 万美元，以及行业从“追人才”转向“吸引人才”的范式变化。对休闲手游赛道的人才组织、融资叙事与二次创业路径有借鉴意义。",
+      "url": "https://www.pocketgamer.biz/spyke-games-rina-onur-sirinoglu-peak-exit-second-hit/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-17T15:50:00",
+      "fetched_at": "2026-12-18T00:29:15",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "dc1f59b70e",
+      "title": "Mobile Mavens 眼中 2026 年最大的行业趋势｜下篇",
+      "zh_desc": "Pocket Gamer.biz 邀请多位行业专家复盘 2026 年手游行业的关键趋势。属于从业者观点合集，可用于把握买量、变现与产品策略的年度风向，但非具体机制拆解。",
+      "url": "https://www.pocketgamer.biz/mobile-mavens-biggest-games-industry-trends-of-2026-part-2/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-17T15:48:00",
+      "fetched_at": "2026-12-18T00:29:15",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "0269662353",
+      "title": "Roblox 与 VideoAmp 合作衡量视频广告触达效果",
+      "zh_desc": "Roblox 接入 VideoAmp，在家庭层面测量视频广告的触达、频次及相对线性电视的增量触达。对关注广告变现与媒介归因的从业者有参考，但与消除类玩法设计无关。",
+      "url": "https://www.pocketgamer.biz/roblox-partners-with-videoamp-to-measure-reach-of-video-ads/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T14:00:00",
+      "fetched_at": "2026-12-18T00:29:15",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Rivals",
+          "desc": "相关链接提及的 Roblox 相关游戏，将进入 Esports Nations Cup。"
+        },
+        {
+          "name": "League of Legends",
+          "desc": "Riot Games 的 MOBA，相关链接称其将登陆 Roblox。"
+        },
+        {
+          "name": "Teamfight Tactics",
+          "desc": "Riot Games 的自走棋，相关链接称其将登陆 Roblox。"
+        },
+        {
+          "name": "FIFA Super Soccer",
+          "desc": "Roblox 上的足球游戏，相关链接提及加拿大国家队合作。"
+        }
+      ]
+    },
+    {
+      "id": "1cdf7efb0c",
+      "title": "欧盟放宽游戏工作室获得国家援助的门槛",
+      "zh_desc": "欧盟委员会通过新的国家援助规则，欧盟成员国从 2027 年 1 月起可支持游戏的预制作、制作与发行而无需先获布鲁塞尔批准。对欧洲工作室的资金结构与立项成本有影响，可作为区域政策环境跟踪。",
+      "url": "https://www.pocketgamer.biz/eu-opens-door-to-faster-state-aid-for-game-studios/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T10:40:00",
+      "fetched_at": "2026-12-18T00:29:15",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "3d3a67ea05",
+      "title": "AppLovin 出价 15 亿美元收购 Criteo",
+      "zh_desc": "AppLovin 提出以每股 27.50 美元、约 15 亿美元收购效果广告平台 Criteo，后者服务约 1.7 万名效果广告主。对研究手游买量技术栈整合与广告变现供给侧格局变化有参考价值。",
+      "url": "https://www.pocketgamer.biz/applovin-makes-15bn-offer-to-acquire-criteo/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-17T10:32:00",
+      "fetched_at": "2026-12-18T00:29:15",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "199d0455ce",
+      "title": "Clash Royale 奖励举报 AI 机器人作弊者的玩家",
+      "zh_desc": "Supercell 在 Clash Royale 上线“Snitch to Get Rich”活动，玩家可通过专页提交疑似机器人账号的证据并获得奖励。是一次把反作弊治理做成玩家参与激励的活动运营案例，对 LiveOps 的社区治理与举报机制设计有借鉴。",
+      "url": "https://www.pocketgamer.biz/clash-royale-is-rewarding-players-for-reporting-ai-bot-cheaters/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-17T10:25:00",
+      "fetched_at": "2026-12-18T00:29:15",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Clash Royale",
+          "desc": "Supercell 的竞技卡牌手游，推出奖励玩家举报 AI 机器人作弊者的活动。"
+        }
+      ]
+    },
+    {
+      "id": "fafefcc807",
+      "title": "2026 年手游发行数量远高于以往，但收入却在下降",
+      "zh_desc": "Sensor Tower 数据显示 2026 年手游新品数量快速攀升，而整体收入并未同步增长，供给过剩与单产品产出效率下降并存。对评估休闲赛道立项竞争强度、买量成本与新品成功率有直接参考价值。",
+      "url": "https://gameworldobserver.com/2026/12/17/in-2026-mobile-games-are-being-released-much-more-frequently-than-before-but-they-are-earning-less-according-to-analytics",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-17T13:29:05",
+      "fetched_at": "2026-12-18T00:29:15",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Honor of Kings",
+          "desc": "2026 年 IAP 收入最高的手游，收入 19.2 亿美元。"
+        },
+        {
+          "name": "Gossip Harbor",
+          "desc": "2026 年 IAP 收入第二的手游，收入 15.5 亿美元。"
+        },
+        {
+          "name": "Whiteout Survival",
+          "desc": "2026 年 IAP 收入第三的手游，收入 15.2 亿美元。"
+        }
+      ]
+    },
     {
       "id": "76f32fcab4",
       "title": "《Stay》开发商 Windup Minds 将关闭",
