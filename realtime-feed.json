@@ -1,6 +1,136 @@
 {
-  "updated_at": "2026-12-18T00:29:15",
+  "updated_at": "2026-12-18T01:00:54",
   "articles": [
+    {
+      "id": "c6b7b78492",
+      "title": "GTA 6 发售仅12天即登顶 Newzoo 11月主机收入与MAU榜",
+      "zh_desc": "Newzoo 数据显示 GTA 6 上市12天便拿下11月主机收入与月活双榜第一，反映头部主机产品的爆发力。对关注用户规模与变现效率的从业者有一定市场参考价值，但属主机赛道。",
+      "url": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T15:02:00",
+      "fetched_at": "2026-12-18T01:00:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "开放世界动作冒险游戏，文章称其发售仅12天便登顶Newzoo 11月主机收入与MAU榜。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "大逃杀与创意玩法结合的多人在线游戏，凭One Piece联动和迷你赛季登顶PC MAU与收入榜。"
+        },
+        {
+          "name": "The Legend of Zelda: Ocarina of Time",
+          "desc": "《塞尔达传说》系列经典动作冒险游戏，其重制版在11月主机收入榜排名第4。"
+        },
+        {
+          "name": "Bodycam",
+          "desc": "采用随身摄像头视角的写实多人射击游戏，更新后PC收入排名上升35位。"
+        },
+        {
+          "name": "Euro Truck Simulator 2",
+          "desc": "欧洲卡车模拟驾驶游戏，冰岛DLC发售后PC收入排名上升92位。"
+        },
+        {
+          "name": "Disney Dreamlight Valley",
+          "desc": "迪士尼角色生活模拟与冒险游戏，凭借Keepsake Sea DLC和折扣进入主机与PC收入榜。"
+        },
+        {
+          "name": "World of Warcraft",
+          "desc": "大型多人在线角色扮演游戏，文章提到其新玩法推动11月PC收入排名第2。"
+        },
+        {
+          "name": "EA Sports FC 27",
+          "desc": "足球模拟体育游戏，进入11月主机和PC收入榜前列。"
+        },
+        {
+          "name": "Call of Duty HQ",
+          "desc": "《使命召唤》系列的统一游戏入口，涵盖多款COD作品并进入主机与PC收入榜。"
+        },
+        {
+          "name": "NBA 2K27",
+          "desc": "篮球模拟体育游戏，进入11月主机收入榜第6。"
+        },
+        {
+          "name": "EA Sports Madden NFL 27",
+          "desc": "美式橄榄球模拟体育游戏，进入11月主机收入榜第8。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容与多人在线创作平台，进入11月主机收入榜第9。"
+        },
+        {
+          "name": "Minecraft",
+          "desc": "沙盒建造与生存游戏，进入11月主机和PC收入榜。"
+        },
+        {
+          "name": "Grand Theft Auto 5",
+          "desc": "开放世界动作冒险游戏，仍在11月主机收入榜排名第11。"
+        },
+        {
+          "name": "Marvel Rivals",
+          "desc": "漫威题材英雄团队射击游戏，进入主机和PC收入榜。"
+        },
+        {
+          "name": "Phantom Blade Zero",
+          "desc": "黑暗武侠风格动作角色扮演游戏，进入11月主机收入榜第13。"
+        },
+        {
+          "name": "007 First Light",
+          "desc": "詹姆斯·邦德题材间谍动作冒险游戏，进入11月主机收入榜第14。"
+        },
+        {
+          "name": "EA Sports College Football 27",
+          "desc": "大学美式橄榄球模拟体育游戏，进入11月主机收入榜第15。"
+        },
+        {
+          "name": "Apex Legends",
+          "desc": "英雄战术竞技大逃杀射击游戏，进入主机和PC收入榜。"
+        },
+        {
+          "name": "Nintendo Switch Sports Resort",
+          "desc": "任天堂运动休闲合集游戏，进入11月主机收入榜第17。"
+        },
+        {
+          "name": "Cyberpunk 2077",
+          "desc": "开放世界科幻动作角色扮演游戏，进入主机和PC收入榜。"
+        },
+        {
+          "name": "Red Dead Redemption 2",
+          "desc": "开放世界西部题材动作冒险游戏，进入11月主机收入榜第19。"
+        },
+        {
+          "name": "Marvel's Wolverine",
+          "desc": "漫威金刚狼题材动作冒险游戏，进入11月主机收入榜第20。"
+        },
+        {
+          "name": "League of Legends",
+          "desc": "团队竞技MOBA游戏，进入11月PC收入榜第4。"
+        },
+        {
+          "name": "The Sims 4",
+          "desc": "生活模拟游戏，进入11月PC收入榜第5。"
+        },
+        {
+          "name": "Valorant",
+          "desc": "战术英雄射击游戏，进入11月PC收入榜第7。"
+        },
+        {
+          "name": "Counter-Strike 2",
+          "desc": "战术第一人称射击游戏，进入11月PC收入榜第10。"
+        },
+        {
+          "name": "Moon Sweepers",
+          "desc": "文章仅列出的PC收入榜第12名游戏，具体类型与玩法未在文中说明。"
+        },
+        {
+          "name": "Football Manager 27",
+          "desc": "足球经理模拟经营游戏，进入11月PC收入榜第13。"
+        }
+      ]
+    },
     {
       "id": "c316eb6221",
       "title": "GTA 6 与 Ocarina of Time 推动美国 11 月游戏支出增长 31% 至 71.4 亿美元",
