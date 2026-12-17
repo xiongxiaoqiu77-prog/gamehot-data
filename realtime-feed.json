@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-17T05:00:43",
+  "updated_at": "2026-12-17T14:28:53",
   "articles": [
+    {
+      "id": "76f32fcab4",
+      "title": "《Stay》开发商 Windup Minds 将关闭",
+      "zh_desc": "Windup Minds 创始人 Bernard Yee 在 LinkedIn 宣布公司将关闭，称尽管团队尽力仍耗尽资金。该案例可作为中小游戏团队现金流与研发风险管理参考，但与休闲消除玩法无直接关联。",
+      "url": "https://www.pocketgamer.biz/stay-developer-windup-minds-to-close/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T13:20:00",
+      "fetched_at": "2026-12-17T14:28:53",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Stay: Your Forever Pet",
+          "desc": "VR/PC/桌面虚拟宠物游戏，已在 Steam 抢先体验发布。"
+        },
+        {
+          "name": "Stay: Ember's Desktop Adventures",
+          "desc": "桌面伴侣游戏，与《Stay: Your Forever Pet》同日推出。"
+        },
+        {
+          "name": "DayDreamer",
+          "desc": "生成式 AI 伙伴原型，展示 genAI 可带来类似朋友的情感体验。"
+        },
+        {
+          "name": "Words",
+          "desc": "嵌入真实空间的休闲游戏原型，面向未来 AR 设备。"
+        }
+      ]
+    },
     {
       "id": "dd095558b3",
       "title": "欧盟国家援助规则首次涵盖游戏，成员国可无需委员会审批即可资助工作室",
