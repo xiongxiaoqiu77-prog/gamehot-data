@@ -1,6 +1,103 @@
 {
-  "updated_at": "2026-12-18T01:00:54",
+  "updated_at": "2026-12-18T02:35:14",
   "articles": [
+    {
+      "id": "b1586a61d9",
+      "title": "GameMaker 重组并裁员，称是商业模式调整的必要步骤",
+      "zh_desc": "GameMaker 宣布重组并裁减未披露数量的员工，作为其商业模式调整的“必要步骤”。这是引擎工具公司的经营动态，对休闲游戏团队的工具选型与成本判断有间接参考，但文章未涉及玩法、变现或 LiveOps。",
+      "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T17:31:00",
+      "fetched_at": "2026-12-18T02:35:14",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Chicory",
+          "desc": "手绘风格的冒险游戏，玩家用画笔为世界恢复色彩。"
+        },
+        {
+          "name": "Tales of Mistria",
+          "desc": "温馨的农场生活模拟RPG，融合种田、社交与探索。"
+        },
+        {
+          "name": "Katana Zero",
+          "desc": "快节奏横版动作游戏，以时间操控和一击必杀为特色。"
+        },
+        {
+          "name": "Deltarune",
+          "desc": "像素风角色扮演游戏，是《Undertale》的精神续作。"
+        }
+      ]
+    },
+    {
+      "id": "9caf1664f1",
+      "title": "GTA 6 上线时从 Minecraft 流失的玩家最多",
+      "zh_desc": "Ampere Analysis 研究显示，GTA 6 在 11 月上线时，从 Minecraft 转入的玩家数量最多。该数据反映头部产品间的用户迁移，对休闲游戏用户竞争有宏观参考。",
+      "url": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T17:51:10",
+      "fetched_at": "2026-12-18T02:35:14",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI (GTA 6)",
+          "desc": "开放世界犯罪动作游戏，玩家可在虚构城市中自由探索并推进剧情。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "融合建造与竞技的多人射击游戏，以吃鸡和大逃杀模式闻名。"
+        },
+        {
+          "name": "Minecraft",
+          "desc": "沙盒生存与建造游戏，玩家可在方块世界中自由创造和探索。"
+        },
+        {
+          "name": "EA Sports FC 26",
+          "desc": "足球模拟游戏，提供真实球队、球员和竞技对战体验。"
+        },
+        {
+          "name": "Battlefield 6",
+          "desc": "第一人称射击游戏，强调大规模战场和载具协同作战。"
+        },
+        {
+          "name": "GTA 5",
+          "desc": "开放世界犯罪动作游戏，以多主角叙事和自由都市玩法著称。"
+        },
+        {
+          "name": "Rocket League",
+          "desc": "车辆足球竞技游戏，玩家驾驶赛车进行团队对抗。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容平台，提供大量由社区创作的多人游戏体验。"
+        },
+        {
+          "name": "Call of Duty",
+          "desc": "军事题材第一人称射击游戏，以多人对战和战役模式闻名。"
+        },
+        {
+          "name": "EA Sports FC 27",
+          "desc": "足球模拟游戏，延续真实授权球队与球员的竞技体验。"
+        }
+      ]
+    },
+    {
+      "id": "9a11f39c04",
+      "title": "GameMaker 宣布裁员，以打造“更可持续”的跨平台引擎未来",
+      "zh_desc": "GameMaker 公布商业模式调整并伴随未说明数量的裁员，目标是让跨平台引擎业务更可持续。内容与第 0 条为同一事件的不同报道，对休闲游戏开发工具生态有间接参考。",
+      "url": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T11:21:50",
+      "fetched_at": "2026-12-18T02:35:14",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "c6b7b78492",
       "title": "GTA 6 发售仅12天即登顶 Newzoo 11月主机收入与MAU榜",
