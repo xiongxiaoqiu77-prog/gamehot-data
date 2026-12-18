@@ -1,6 +1,130 @@
 {
-  "updated_at": "2026-12-18T02:35:14",
+  "updated_at": "2026-12-18T11:29:24",
   "articles": [
+    {
+      "id": "c9368d5bf2",
+      "title": "Blackbird Interactive 与 CWA Canada 成立工会",
+      "zh_desc": "《Hardspace: Shipbreaker》与《Minecraft Legends》开发商 Blackbird Interactive 的员工以逾九成票数加入 CWA Canada，部分省份支持率超过 90%。反映了北美工作室劳工组织化趋势，对出海团队的人力与合规管理有侧面参考。",
+      "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T16:08:39",
+      "fetched_at": "2026-12-18T11:29:24",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Hardspace: Shipbreaker",
+          "desc": "太空题材第一人称拆船模拟游戏，玩家在太空回收废弃飞船部件。"
+        },
+        {
+          "name": "Minecraft Legends",
+          "desc": "基于《我的世界》世界观的动作策略游戏，侧重即时战斗与建造防守。"
+        },
+        {
+          "name": "Starfield",
+          "desc": "太空题材开放世界角色扮演游戏，以星际探索和科幻叙事为特色。"
+        }
+      ]
+    },
+    {
+      "id": "fb90830339",
+      "title": "Blackbird Interactive 逾 160 名员工加入 CWA Canada 工会",
+      "zh_desc": "《Hardspace: Shipbreaker》开发商 Blackbird Interactive 的 160 多名员工通过工会化投票加入 CWA Canada。与第 2 条为同一事件报道，可关注北美工作室组织化对项目排期与成本的影响。",
+      "url": "https://www.gamesindustry.biz/more-than-160-blackbird-interactive-workers-unionize-with-cwa-canada",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T17:37:10",
+      "fetched_at": "2026-12-18T11:29:24",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Hardspace: Shipbreaker",
+          "desc": "太空题材第一人称拆船模拟游戏，玩家在太空回收废弃飞船部件。"
+        },
+        {
+          "name": "Grand Theft Auto",
+          "desc": "开放世界犯罪题材动作冒险游戏系列，以高自由度玩法和多城市叙事著称。"
+        }
+      ]
+    },
+    {
+      "id": "93b4f1388f",
+      "title": "电竞基金会与 Roblox 达成合作，将 Rivals 引入电竞国家杯",
+      "zh_desc": "电竞基金会与 Roblox 合作，将《Rivals》引入 2027 年 11 月的首届电竞国家杯，32 名选手以 1v1 形式争夺 25 万美元奖池。这是 Roblox 平台游戏首次进入国家级全球电竞赛事，对休闲和平台类游戏的电竞化与运营有参考价值。",
+      "url": "https://www.pocketgamer.biz/esports-foundation-pen-roblox-deal-to-bring-rivals-to-the-esports-nations-cup/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-17T10:37:00",
+      "fetched_at": "2026-12-18T11:29:24",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Rivals",
+          "desc": "Roblox 平台上的射击游戏，由 Nosniy Games 开发，支持 1v1 竞技并进入电竞国家杯。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容游戏平台，玩家可游玩和创作大量体验，Rivals 即为其平台游戏。"
+        }
+      ]
+    },
+    {
+      "id": "6bf8642640",
+      "title": "Ubisoft 任命 Roger Collum 为 Creative House 4 总经理",
+      "zh_desc": "Ubisoft 任命前 Creative Assembly 副总裁 Roger Collum 为 Creative House 4 总经理，1 月 11 日生效，至此四大 Creative House 领导层补齐。属大厂组织架构与人事动态，与休闲品类设计关联较弱。",
+      "url": "https://www.pocketgamer.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-16T13:00:00",
+      "fetched_at": "2026-12-18T11:29:24",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Rayman",
+          "desc": "平台动作游戏系列，以无肢卡通角色和奇幻关卡闻名。"
+        },
+        {
+          "name": "Prince of Persia",
+          "desc": "动作冒险与平台游戏系列，以时空、跑酷和波斯奇幻题材著称。"
+        },
+        {
+          "name": "Anno",
+          "desc": "城市建造与策略经营游戏系列，侧重殖民地建设、贸易与生产链管理。"
+        },
+        {
+          "name": "Beyond Good & Evil",
+          "desc": "动作冒险游戏，以科幻剧情、潜行与摄影玩法为特色。"
+        },
+        {
+          "name": "Might & Magic",
+          "desc": "奇幻角色扮演与策略游戏系列，包含回合制策略和角色扮演作品。"
+        },
+        {
+          "name": "Total War",
+          "desc": "历史与奇幻题材大战略游戏系列，以大规模即时战斗和派系经营为特色。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "多人在线战术竞技与建造射击游戏，以免费游玩和跨界联动著称。"
+        },
+        {
+          "name": "Gears of War",
+          "desc": "第三人称射击游戏系列，以掩体战斗和战争叙事为特色。"
+        },
+        {
+          "name": "Unreal Tournament",
+          "desc": "科幻竞技场第一人称射击游戏系列，强调快节奏多人对战。"
+        },
+        {
+          "name": "Shadow Complex",
+          "desc": "横向卷轴动作冒险游戏，融合探索、平台跳跃与射击元素。"
+        }
+      ]
+    },
     {
       "id": "b1586a61d9",
       "title": "GameMaker 重组并裁员，称是商业模式调整的必要步骤",
