@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-21T09:30:51",
+  "updated_at": "2026-12-21T10:02:49",
   "articles": [
+    {
+      "id": "ed411cc92d",
+      "title": "分析显示：2026 年手游发布数量大幅增加，但收入却在下降",
+      "zh_desc": "Game World Observer 援引分析数据指出，2026 年手游新品上线频率显著高于往年，但整体收入反而下滑，反映出供给过剩与获客成本上升的压力。对三消等休闲品类的立项节奏、买量预算与产品差异化策略具有参考价值。",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQY0RHUDJNekhhYVo2X3dqSnZIMnRBbkZwTzFVMHhDRjEtazdSUnZTVi1JNFJRTzc2SnpWc3VGRFJ6U055bVpjTUlyN3Ayd2pkbm15QnlaT1N6b2NZTW1fRGxFVVNuTGZjVElDTkpiLVpRQXJUcnhVdnE4blRnb0lXVXhFcTUzUHFDbms0U3NKZmFfRElaZ3J3TlFFWHNWaVN3aXZFdEdoQnUxejRENUdqaHBoYl9sUDd3aFBBeVhLR09oUS1yQ0ttVjZTWUJnM0M0WGVCQW9BR1JrWUxUWFpMZ1lDQmVRaVd3UmhzUEFtcFJucHRW?oc=5",
+      "source": "重点游戏-Gossip Harbor",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-17T13:29:05",
+      "fetched_at": "2026-12-21T10:02:49",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "7f633eb8b4",
       "title": "新游速览：Minecraft Dungeons、Ananta、Suikoden、Demon Hunter 等",
