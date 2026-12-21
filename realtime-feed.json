@@ -1,6 +1,219 @@
 {
-  "updated_at": "2026-12-18T11:29:24",
+  "updated_at": "2026-12-21T09:30:51",
   "articles": [
+    {
+      "id": "7f633eb8b4",
+      "title": "新游速览：Minecraft Dungeons、Ananta、Suikoden、Demon Hunter 等",
+      "zh_desc": "本周新游汇总，覆盖 Minecraft Dungeons、Ananta、Suikoden、Demon Hunter 以及多款独立游戏，并提及 Trip Hawkins 旗下 Games for a Living 的新作。适合快速了解近期新品动态与发行布局。",
+      "url": "https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-18T12:09:25",
+      "fetched_at": "2026-12-21T09:30:51",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Minecraft Dungeons",
+          "desc": "Minecraft 衍生地下城动作冒险游戏，现已登陆 iOS。"
+        },
+        {
+          "name": "Ananta",
+          "desc": "网易的开放世界 RPG，计划 1 月 15 日全球上线 iOS、Android、PC 和 PS5。"
+        },
+        {
+          "name": "Suikoden Star Leap",
+          "desc": "Konami 旗下《幻想水浒传》系列首款手游 JRPG，已开放预注册。"
+        },
+        {
+          "name": "Demon Slayer Mobile: Kengeki",
+          "desc": "《鬼灭之刃》系列首款原创手游，预计 2027 年春季上线。"
+        },
+        {
+          "name": "I Want to Play the Villain",
+          "desc": "Triomatica Games 的剧院主题逻辑解谜游戏，1 月 28 日多平台发售。"
+        },
+        {
+          "name": "World War II: TCG",
+          "desc": "Games for a Living 重启的二战题材策略卡牌游戏，现已登陆移动端。"
+        },
+        {
+          "name": "Devouring King",
+          "desc": "Gameduo 的类《Vampire Survivors》生存动作游戏，已在全球移动端上线。"
+        },
+        {
+          "name": "Level Up for Human Rights",
+          "desc": "Gameaki 推出的免费教育游戏，现已登陆 iOS、Android 和 PC。"
+        },
+        {
+          "name": "Vampire Survivors",
+          "desc": "被用作“类幸存者”玩法参照的生存动作游戏。"
+        }
+      ]
+    },
+    {
+      "id": "8c9448c72e",
+      "title": "年度手游行业趋势盘点 | Week in Mobile Games 播客",
+      "zh_desc": "PocketGamer.biz 团队在第 115 期播客中讨论本年度手游行业的主要趋势与热点新闻。可作为把握 2026 年大盘走向的快速音频式综述。",
+      "url": "https://www.pocketgamer.biz/the-top-mobile-games-industry-trends-of-the-year-week-in-mobile-games-podcast/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-19T13:11:00",
+      "fetched_at": "2026-12-21T09:30:51",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "81eede0ece",
+      "title": "新游发布盘点：Silver Palace、Minecraft Dungeons、Angry Birds: Egg Wars 等",
+      "zh_desc": "汇总近期最值得关注的手游新品、其背后的研发与发行团队及入选理由。便于从业者快速扫描新游供给端的变化。",
+      "url": "https://www.pocketgamer.biz/new-release-roundup-silver-palace-minecraft-dungeons-angry-birds-egg-wars-and-more/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-18T18:36:00",
+      "fetched_at": "2026-12-21T09:30:51",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Silver Palace",
+          "desc": "Elementa Games 的跨平台开放世界 RPG，融合动作玩法与侦探调查。"
+        },
+        {
+          "name": "Minecraft Dungeons",
+          "desc": "包含基础游戏与全部六个 DLC 的地下城动作冒险游戏，本周登陆 App Store。"
+        },
+        {
+          "name": "Angry Birds: Egg Wars",
+          "desc": "在 Fortnite 中上线的《愤怒的小鸟》系列新作，以弹弓守护鸟巢并摧毁对手防线。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "Epic Games 的跨平台大逃杀与创作平台，本作在其中上线。"
+        },
+        {
+          "name": "Warframe: Tau",
+          "desc": "Warframe 的大型更新章节，带来新剧情任务、地点、模式、敌人和可玩角色。"
+        },
+        {
+          "name": "Hill Climb Racing 3",
+          "desc": "Fingersoft 的 3D 视觉实时 PvP 竞速游戏，可使用射击鸡和 EMP 等道具干扰对手。"
+        },
+        {
+          "name": "Skate or Sink",
+          "desc": "Naphora Games Group 的街机游戏，玩家踩着悬浮板穿越浮空岛并用轨迹攻击敌人。"
+        }
+      ]
+    },
+    {
+      "id": "c0f0f039cc",
+      "title": "EA 与 Savvy 的未来、创作者对 Roblox 广告的担忧，以及 Spyke Games 的连续成功秘诀 | Week in Views",
+      "zh_desc": "PocketGamer.biz 编辑部对本周要闻的深度点评，其中包括 Spyke Games 连续打造爆款的打法拆解。对休闲游戏厂商的产品与发行策略有参考价值。",
+      "url": "https://www.pocketgamer.biz/ea-and-savvys-future-creator-concerns-over-roblox-ads-and-spyke-games-recipe-for-repeat-success-week-in-views/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-18T17:00:00",
+      "fetched_at": "2026-12-21T09:30:51",
+      "lang": "en",
+      "games": [
+        {
+          "name": "The Sims",
+          "desc": "EA 旗下生活模拟游戏系列，被视为沙特所有权影响公司价值观的试金石。"
+        }
+      ]
+    },
+    {
+      "id": "0b95e0e987",
+      "title": "塑造 2026 年的手游行业趋势",
+      "zh_desc": "年度回顾文章，梳理中国厂商崛起、监管、AI 影响、非游戏业务增长、跨媒介、UGC 与并购等延续性趋势。适合作为年度行业格局总结阅读。",
+      "url": "https://www.pocketgamer.biz/the-mobile-games-industry-trends-that-shaped-2026/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-18T16:15:00",
+      "fetched_at": "2026-12-21T09:30:51",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Flappy Bird",
+          "desc": "早期移动端爆款休闲游戏，常被视为被克隆对象。"
+        }
+      ]
+    },
+    {
+      "id": "54437e333a",
+      "title": "Epic Games 指控 Apple 隐瞒数百份 App Store 文件",
+      "zh_desc": "Epic 在法庭文件中称 Apple 未提交包括 App Store 财务报表在内的关键文件，争议围绕外链支付抽成。涉及平台分成政策，对变现策略有间接影响。",
+      "url": "https://www.pocketgamer.biz/epic-games-accuses-apple-of-withholding-hundreds-of-app-store-documents/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-18T15:48:00",
+      "fetched_at": "2026-12-21T09:30:51",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "bd9d099eae",
+      "title": "Netflix 在 Android 上测试即点即玩小游戏",
+      "zh_desc": "Netflix 在美国部分会员中测试 Android 端即点即玩小游戏，其中至少五款与 Poki 上的免费网页游戏同名。反映非游戏平台切入轻量休闲品类的趋势。",
+      "url": "https://www.pocketgamer.biz/netflix-tests-instantly-playable-mini-games-on-android/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-18T15:46:00",
+      "fetched_at": "2026-12-21T09:30:51",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Blocky Out",
+          "desc": "Seal Unicorn Games 的滑动解谜游戏。"
+        },
+        {
+          "name": "Count Control Legends",
+          "desc": "Jungle Tavern 的 crowd runner 游戏。"
+        },
+        {
+          "name": "Family Sort",
+          "desc": "Unico Studio 的颜色分类解谜游戏。"
+        },
+        {
+          "name": "Hexcellent",
+          "desc": "六边形主题解谜游戏。"
+        },
+        {
+          "name": "Match Arena",
+          "desc": "PecPoc Games 的竞技三消游戏。"
+        },
+        {
+          "name": "Stickman Hook",
+          "desc": "Madbox 的摆荡动作游戏，自 2018 年上线。"
+        },
+        {
+          "name": "GIFTED",
+          "desc": "经过数月测试后于 4 月全面上线的派对游戏。"
+        },
+        {
+          "name": "PUBG",
+          "desc": "Krafton 的大逃杀游戏，Netflix 将开发其真人剧集。"
+        }
+      ]
+    },
+    {
+      "id": "1102a5931e",
+      "title": "AI 与玩家争夺战：2027 年游戏行业将面临什么",
+      "zh_desc": "基于 WN C-Level Summit 讨论，分析 AI 让玩法被快速复制后如何做出差异化、2027 年是否值得投新项目，以及互联网用户增长放缓下的获客路径。对产品立项与竞争策略有参考意义。",
+      "url": "https://gameworldobserver.com/2026/12/18/ai-and-the-battle-for-gamers-what-awaits-the-gaming-industry-in-2027",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-18T11:48:40",
+      "fetched_at": "2026-12-21T09:30:51",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "c9368d5bf2",
       "title": "Blackbird Interactive 与 CWA Canada 成立工会",
