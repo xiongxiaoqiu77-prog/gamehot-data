@@ -1,6 +1,289 @@
 {
-  "updated_at": "2026-12-21T10:02:49",
+  "updated_at": "2026-12-22T09:17:28",
   "articles": [
+    {
+      "id": "a047bdc5dc",
+      "title": "会让游戏工作室倒闭的法律错误",
+      "zh_desc": "Skadden 与 Odin Law 的律师讨论游戏厂商常见的法律风险：用聊天机器人回答法律问题、上线后才给游戏定名、把儿童安全规则仅当作政策文档。对休闲手游团队在合规与知识产权层面有实操参考价值。",
+      "url": "https://www.deconstructoroffun.com/blog/game-law-101-ai-trademarks-and-selling-your-studio",
+      "source": "Deconstructor of Fun",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T08:46:55",
+      "fetched_at": "2026-12-22T09:17:28",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Subnautica",
+          "desc": "Unknown Worlds 开发的开放世界水下生存冒险游戏，常被视为该工作室的代表作。"
+        }
+      ]
+    },
+    {
+      "id": "14a18565b1",
+      "title": "2026：矛盾重重的一年",
+      "zh_desc": "Naavik 年度回顾：GTA VI 创下史上最大娱乐产品发行纪录的同时，行业持续裁员；工作室拥抱 AI 的同时玩家反弹；沙特资本支撑大额交易。适合从业者把握 2026 全年行业主线与资本动向。",
+      "url": "https://naavik.co/weekly-digest/2026-a-year-of-contradictions/",
+      "source": "Naavik",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-20T12:15:13",
+      "fetched_at": "2026-12-22T09:17:28",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "Rockstar 的开放世界犯罪动作冒险游戏，文中称其成为年度最大娱乐产品发售。"
+        }
+      ]
+    },
+    {
+      "id": "80ad9f748b",
+      "title": "2027 年游戏行业法律趋势展望：从未经授权的 AI 移植到虚拟货币监管压力",
+      "zh_desc": "对年初预测进行一年后的复盘，逐条指出命中与失手之处，重点涉及 AI 相关侵权与虚拟货币监管趋严。对涉及内购与虚拟货币的手游团队有合规前瞻价值。",
+      "url": "https://www.gamesindustry.biz/games-industry-legal-trends-to-watch-in-2027-from-unauthorised-ai-ports-to-pressure-on-virtual-currencies-year-in-review",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-21T12:27:50",
+      "fetched_at": "2026-12-22T09:17:28",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA 6",
+          "desc": "开放世界动作冒险游戏，文中提及其泄露的 Xbox 版本被用于非官方 PC 移植。"
+        }
+      ]
+    },
+    {
+      "id": "1d463df4f2",
+      "title": "网易与 Bungie 合作的 Destiny: Rising 即将停服",
+      "zh_desc": "Destiny: Rising 已从应用商店下架，服务器将于 2027 年 2 月关闭。可作为大 IP 授权手游在移动端失败案例的观察样本。",
+      "url": "https://mobilegamer.biz/netease-bungie-collab-destiny-rising-is-shutting-down/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T10:56:38",
+      "fetched_at": "2026-12-22T09:17:28",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Destiny: Rising",
+          "desc": "NetEase 开发、Bungie 授权的移动端科幻射击游戏，运营一年多后停服。"
+        },
+        {
+          "name": "Destiny 2",
+          "desc": "Bungie 的科幻射击游戏，文中提到其不再获得新内容支持。"
+        }
+      ]
+    },
+    {
+      "id": "11944311d2",
+      "title": "NC 将以 1.26 亿美元收购奖励平台 Scrambly",
+      "zh_desc": "韩国 NC 旗下休闲游戏子公司 VeroPlay 拟以 1.26 亿美元收购意大利奖励平台 Scrambly 70% 股权，此前已完成对 JustPlay 的收购。反映休闲手游厂商通过奖励/积分墙类平台获取用户与广告收入的整合趋势。",
+      "url": "https://mobilegamer.biz/nc-to-acquire-rewards-platform-scrambly-for-126m/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-21T10:22:57",
+      "fetched_at": "2026-12-22T09:17:28",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "9da26d95cd",
+      "title": "烧钱速度、税收抵免与 AI：2027 年投资人想从游戏工作室看到什么",
+      "zh_desc": "汇总 CFO、税务合伙人、天使投资人与基金投资人的观点，谈 2027 年融资看重的要点，包括现金流、税收抵免与 AI 投入。对需要融资的工作室有参考意义。",
+      "url": "https://www.pocketgamer.biz/burn-rate-tax-deadlines-and-ai-what-it-takes-to-get-a-games-studio-funded-in-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T15:50:00",
+      "fetched_at": "2026-12-22T09:17:28",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容平台型游戏，玩家可自建并游玩多种体验。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "大逃杀与用户生成内容平台游戏，玩家可创作和游玩自定义内容。"
+        },
+        {
+          "name": "Minecraft",
+          "desc": "沙盒建造游戏，玩家可在方块世界中建造与探索。"
+        },
+        {
+          "name": "Baldur's Gate 3",
+          "desc": "奇幻角色扮演游戏，文中提到其模组在 The Game Awards 获奖。"
+        }
+      ]
+    },
+    {
+      "id": "5330683468",
+      "title": "亚洲霸榜，Türkiye 闯入 2026 年最赚钱新游榜",
+      "zh_desc": "基于 AppMagic 数据，2026 年前 11 个月双端净玩家支出 421 亿美元，同比下降 3%，同时出现跨平台发行与 DTC 收入模式的兴起。对新游戏（含休闲品类）的市场分布与增长地区有直接参考价值。",
+      "url": "https://www.pocketgamer.biz/asia-dominates-as-trkiye-breaks-into-mobiles-most-lucrative-new-games-in-2026/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-21T15:48:00",
+      "fetched_at": "2026-12-22T09:17:28",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Last Asylum: Plague",
+          "desc": "37 Games 的移动端瘟疫题材游戏，玩家扮演瘟疫医生。"
+        },
+        {
+          "name": "Heartopia",
+          "desc": "休闲生活模拟类移动游戏，入选 2026 年最赚钱新游前列。"
+        },
+        {
+          "name": "Arknights: Endfield",
+          "desc": "Gryphline 的科幻角色扮演与策略类移动游戏，入选年度最赚钱新游前列。"
+        },
+        {
+          "name": "Coin Master - Board Adventure",
+          "desc": "Moon Active 的休闲棋盘冒险类手游，排名第六。"
+        },
+        {
+          "name": "Yarn Loop: Knit Puzzle",
+          "desc": "Spyke Games 的毛线编织主题益智手游，进入前十。"
+        },
+        {
+          "name": "Block Out",
+          "desc": "Grand Games 的方块益智手游，排名第十一。"
+        },
+        {
+          "name": "Castle Busters",
+          "desc": "Voodoo 的休闲破坏益智手游，排名第十三。"
+        }
+      ]
+    },
+    {
+      "id": "b607676b26",
+      "title": "Destiny: Rising 将于 2027 年 2 月停服",
+      "zh_desc": "网易与 Bungie 的 Destiny: Rising 将于 2027 年 2 月 21 日关闭服务器，12 月 20 日起已停止充值与新用户注册。属停运类行业资讯。",
+      "url": "https://www.pocketgamer.biz/destiny-rising-to-shut-down-in-february-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T15:13:00",
+      "fetched_at": "2026-12-22T09:17:28",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Destiny: Rising",
+          "desc": "NetEase 与 Bungie 合作的移动端科幻射击游戏，将于 2027 年 2 月停服。"
+        }
+      ]
+    },
+    {
+      "id": "e12dd6c22e",
+      "title": "NC 将以 1.26 亿美元收购 Scrambly，扩张移动休闲业务",
+      "zh_desc": "NC 董事会 12 月 17 日批准由 VeroPlay 收购 Scrambly 70% 股权，交易预计 2027 年 1 月完成。涉及休闲游戏用户获取与奖励平台生态的资本整合。",
+      "url": "https://www.pocketgamer.biz/nc-to-acquire-scrambly-for-126m-to-expand-mobile-casual-business/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-21T12:57:00",
+      "fetched_at": "2026-12-22T09:17:28",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "7a1212dd1a",
+      "title": "Zynga 2026 数据：Toon Blast 玩家通关 128 亿关，Color Block Jam 通关 25.5 亿关",
+      "zh_desc": "Zynga 公布旗下 17 款游戏的年度玩家行为数据，覆盖三消与解谜类产品，如 Toon Blast、Color Block Jam。可用于横向观察头部休闲产品的活跃与留存沉淀量级。",
+      "url": "https://www.pocketgamer.biz/zynga-reveals-2026-player-stats-across-its-games/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-21T12:45:00",
+      "fetched_at": "2026-12-22T09:17:28",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Words With Friends",
+          "desc": "拼字对战手游，玩家在 2026 年拼出约 130 亿个单词。"
+        },
+        {
+          "name": "Toy Blast",
+          "desc": "卡通风格消除益智手游，玩家爆破超过 6750 亿个方块。"
+        },
+        {
+          "name": "Toon Blast",
+          "desc": "卡通风格三消益智手游，玩家通关超过 128 亿关。"
+        },
+        {
+          "name": "Color Block Jam",
+          "desc": "方块分类解谜手游，玩家通关 25.5 亿关。"
+        },
+        {
+          "name": "Match Factory",
+          "desc": "物品匹配消除手游，玩家收集超过 880 亿件物品。"
+        },
+        {
+          "name": "Merge Dragons",
+          "desc": "合并解谜手游，玩家在营地合并龙与物品。"
+        },
+        {
+          "name": "Two Dots",
+          "desc": "连线消除益智手游，玩家连接超过 85 亿个方块。"
+        },
+        {
+          "name": "Top Eleven",
+          "desc": "足球经营管理手游，经理们打进约 82 亿球。"
+        },
+        {
+          "name": "Dragon City",
+          "desc": "龙收集与养成模拟手游，玩家收集超过 6.17 亿条龙。"
+        },
+        {
+          "name": "CSR2",
+          "desc": "直线加速赛车手游，玩家完成 34.5 亿场比赛。"
+        },
+        {
+          "name": "Empires & Puzzles",
+          "desc": "三消与策略战斗结合的手游，接近 10 亿场 PvP 对战。"
+        },
+        {
+          "name": "Monster Legends",
+          "desc": "怪物收集与战斗手游，玩家孵化超过 7000 万颗蛋。"
+        },
+        {
+          "name": "Golf Rival",
+          "desc": "高尔夫对战手游，玩家打出 7.08 亿次完美击球。"
+        },
+        {
+          "name": "FarmVille 3",
+          "desc": "农场模拟经营手游，玩家收获 56.3 亿份作物。"
+        },
+        {
+          "name": "FarmVille 2: Country Escape",
+          "desc": "农场模拟经营手游，玩家大量收获苹果和小麦。"
+        },
+        {
+          "name": "Zynga Poker",
+          "desc": "在线扑克手游，文中提到其玩家来自 38 个国家。"
+        }
+      ]
+    },
+    {
+      "id": "f97ebf9fe4",
+      "title": "Hot Five：EA 与 Savvy Games Group 合并、Merge-2 的崛起、Spyke Games CEO 专访",
+      "zh_desc": "一周要闻汇总，其中包含 Merge-2（二合）品类崛起的观察，以及 Savvy Entertainment 成立、Spyke Games CEO 专访等。对休闲品类趋势有参考价值。",
+      "url": "https://www.pocketgamer.biz/hot-five-savvy-entertainment-merge-the-rise-of-merge-2-and-spyke-games-ceo/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-21T10:37:00",
+      "fetched_at": "2026-12-22T09:17:28",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "ed411cc92d",
       "title": "分析显示：2026 年手游发布数量大幅增加，但收入却在下降",
