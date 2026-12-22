@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-22T14:00:46",
+  "updated_at": "2026-12-22T15:03:58",
   "articles": [
+    {
+      "id": "48115dd3e3",
+      "title": "Sony 在美国关税诉讼中避免被诉——Microsoft 亦然",
+      "zh_desc": "加州法院裁定 Sony 无需向玩家分享美国政府退还的已取消关税款项，Microsoft 亦涉及类似情况。属于主机厂商法律与关税动态，对休闲手游从业者参考价值有限。",
+      "url": "https://gameworldobserver.com/2026/12/21/sony-avoided-a-lawsuit-over-tariffs-in-the-us-microsoft-as-well",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T13:16:34",
+      "fetched_at": "2026-12-22T15:03:58",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Marvel’s Spider-Man Remastered",
+          "desc": "一款动作冒险游戏，是《漫威蜘蛛侠》的重制版。"
+        }
+      ]
+    },
     {
       "id": "8e2309ba4c",
       "title": "《Ready or Not》开发商 Void Interactive 成立发行品牌，首作是衍生作品 Warrants: A Ready or Not Story",
