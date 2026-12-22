@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-22T09:17:28",
+  "updated_at": "2026-12-22T09:49:26",
   "articles": [
+    {
+      "id": "2137a15004",
+      "title": "Gears of War 创作者 Cliff Bleszinski 称“绝大多数”开发者都在使用 AI，但“没人愿意承认”",
+      "zh_desc": "Cliff Bleszinski 表示绝大多数开发者已在用 AI，但业内普遍不愿公开承认。文章反映游戏生产端 AI 采用情况与舆论顾虑，对关注研发效率的从业者有参考价值。",
+      "url": "https://www.gamesindustry.biz/gears-of-war-creator-cliff-bleszinski-says-vast-majority-of-devs-are-using-ai-though-nobodys-willing-to-admit-theyre-doing-it",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T13:47:10",
+      "fetched_at": "2026-12-22T09:49:26",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Gears of War",
+          "desc": "Xbox 平台标志性第三人称射击游戏，以掩体战斗和粗犷科幻战争题材著称。"
+        },
+        {
+          "name": "Clair Obscur: Expedition 33",
+          "desc": "法国独立团队打造的回合制角色扮演游戏，以独特美术风格和叙事获得关注，早期版本曾使用生成式 AI 制作占位素材。"
+        }
+      ]
+    },
+    {
+      "id": "fdd5a23f10",
+      "title": "“我们是个没有服务器成本的小团队，不需要卖出数百万份”——Splitgate 开发商 1047 Games 放弃 live-service 游戏，转向低价 indie",
+      "zh_desc": "1047 Games 宣布放弃 live-service 多人游戏，转向低成本、预算定价的 indie 游戏。其强调小团队与无服务器成本，为评估 live-service 风险与团队规模策略提供案例。",
+      "url": "https://www.gamesindustry.biz/were-a-small-team-with-no-server-costs-we-dont-need-to-sell-millions-splitgate-dev-1047-games-abandons-live-service-titles-to-focus-on-budget-priced-indies",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T11:19:20",
+      "fetched_at": "2026-12-22T09:49:26",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Splitgate",
+          "desc": "结合传送门机制的多人射击游戏，曾由 1047 Games 以 live-service 模式运营。"
+        },
+        {
+          "name": "Splitgate 2: Arena Reloaded",
+          "desc": "1047 Games 的 Splitgate 系列续作/重制版本，属于竞技场射击方向。"
+        },
+        {
+          "name": "Empulse",
+          "desc": "1047 Games 曾开发的一款游戏，具体类型在文中未展开说明。"
+        }
+      ]
+    },
+    {
+      "id": "149fbc86d1",
+      "title": "Zynga 的 Scott Koenigsberg 将在 PGC London 发表演讲",
+      "zh_desc": "Zynga 首席产品官 Scott Koenigsberg 将在 PGC London 演讲，并介绍其从 Facebook 游戏到移动端及被 Take-Two 收购的经历。偏会议嘉宾预告，对休闲游戏产品策略的直接信息有限。",
+      "url": "https://www.pocketgamer.biz/zyngas-scott-koenigsberg-to-speak-at-pgc-london/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T12:30:00",
+      "fetched_at": "2026-12-22T09:49:26",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Toon Blast",
+          "desc": "Zynga 旗下的卡通风格消除类移动游戏。"
+        },
+        {
+          "name": "Words With Friends",
+          "desc": "Zynga 旗下的社交文字拼词游戏。"
+        },
+        {
+          "name": "Empires & Puzzles",
+          "desc": "Zynga 旗下的奇幻题材三消与策略战斗结合的手游。"
+        },
+        {
+          "name": "Zynga Poker",
+          "desc": "Zynga 旗下的社交扑克牌手游。"
+        }
+      ]
+    },
+    {
+      "id": "1698050e65",
+      "title": "Roblox 收购 Customuse 和 Flowstate 以扩展 AI 能力",
+      "zh_desc": "Roblox 收购 Customuse 和 Flowstate，分别补强无复杂建模的 3D 内容创作与 AI 视频技术。反映 UGC 平台加大 AI 创作工具投入，但与三消/消除类核心玩法关联有限。",
+      "url": "https://www.pocketgamer.biz/roblox-acquires-customuse-and-flowstate-to-expand-ai-capabilities/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T10:50:00",
+      "fetched_at": "2026-12-22T09:49:26",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "a047bdc5dc",
       "title": "会让游戏工作室倒闭的法律错误",
