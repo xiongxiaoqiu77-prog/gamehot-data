@@ -1,6 +1,49 @@
 {
-  "updated_at": "2026-12-22T09:49:26",
+  "updated_at": "2026-12-22T10:21:02",
   "articles": [
+    {
+      "id": "f14ff6c507",
+      "title": "Xbox 与 Skydance 合作推进 Halo 电影与 Warcraft 电视剧集",
+      "zh_desc": "Xbox 扩大与 Skydance 的合作，将 Halo 改编为院线电影、Warcraft 改编为剧集，由 Kilter Films 的 Jonathan Nolan 等担任执行制片。这属于主机、PC 大 IP 的跨媒体布局资讯，对休闲手游从业者仅有间接的 IP 运营参考价值。",
+      "url": "https://www.pocketgamer.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T12:28:00",
+      "fetched_at": "2026-12-22T10:21:02",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Halo",
+          "desc": "科幻第一人称射击游戏系列，以士官长、战役剧情和多人对战闻名。"
+        },
+        {
+          "name": "Warcraft",
+          "desc": "奇幻题材游戏系列，以艾泽拉斯世界观和《魔兽世界》MMORPG闻名。"
+        },
+        {
+          "name": "Minecraft",
+          "desc": "沙盒建造游戏，以方块世界、探索创造和多人联机为特点。"
+        },
+        {
+          "name": "Call of Duty: Modern Warfare",
+          "desc": "现代战争题材第一人称射击游戏，强调战役剧情与多人对战。"
+        }
+      ]
+    },
+    {
+      "id": "91b17fe727",
+      "title": "每周游戏报告汇总：2026 年 12 月 14 日至 18 日",
+      "zh_desc": "汇总该周发布的游戏行业各类报告与数据要点，可作为市场趋势的概览入口。内容以资讯汇编为主，未针对三消或消除类品类做深入拆解，适合快速了解行业整体情况。",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ1Z1ZnJ0Xzk5eUVMM0pQZUM4TXRZTXBTdlViWVBLOXhxMm1UUl9YdzkwX3J0NjFOTV80dVlPV1g1SUxKY1IxaTVxT1poVjJVR3lhNmg2Q1BMeTJMYmc3Q1g0ZFJsNlVNRUFRUm5MdnhIQ2NlclhkRlpSUHRMa2NUNll5U1c?oc=5",
+      "source": "Google News",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-18T16:14:47",
+      "fetched_at": "2026-12-22T10:21:02",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "2137a15004",
       "title": "Gears of War 创作者 Cliff Bleszinski 称“绝大多数”开发者都在使用 AI，但“没人愿意承认”",
