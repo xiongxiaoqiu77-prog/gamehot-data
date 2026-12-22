@@ -1,6 +1,145 @@
 {
-  "updated_at": "2026-12-22T16:38:38",
+  "updated_at": "2026-12-23T07:30:34",
   "articles": [
+    {
+      "id": "29742465bb",
+      "title": "NetEase 长线运营游戏 Destiny: Rising 将于 2027 年 2 月停止运营",
+      "zh_desc": "NetEase 宣布其长线运营手游 Destiny: Rising 将于 2027 年 2 月 21 日停服。该消息可作为长线服务型手游生命周期与停服决策的行业案例，但与休闲消除品类关联较弱。",
+      "url": "https://www.gamesindustry.biz/netease-live-service-title-destiny-rising-to-cease-operations-in-february-2027",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T11:00:00",
+      "fetched_at": "2026-12-23T07:30:34",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "edc283df38",
+      "title": "GamesIndustry.biz 发布 2026 年度数字回顾",
+      "zh_desc": "该文是 GamesIndustry.biz 的年度行业数据盘点，汇总 2026 年游戏市场关键数字与趋势。适合从业者快速了解大盘，但并非针对休闲消除品类的深度分析。",
+      "url": "https://www.gamesindustry.biz/gamesindustrybiz-presents-the-year-in-numbers-2026-year-in-review",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-22T09:00:00",
+      "fetched_at": "2026-12-23T07:30:34",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "2e1195a70c",
+      "title": "Roblox 悄然上线五款独立移动游戏",
+      "zh_desc": "Roblox 已在 Google Play 推出 Cook King、Drifters、Nemesis、Starforged 和 Swarm Rush 五款独立手游，其中仅 Nemesis 登陆 App Store。此举反映 Roblox 在移动端产品矩阵上的新尝试，值得关注平台型公司的发行策略。",
+      "url": "https://mobilegamer.biz/roblox-has-quietly-published-five-standalone-mobile-games/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T11:22:43",
+      "fetched_at": "2026-12-23T07:30:34",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Cook King",
+          "desc": "合并/餐厅经营类游戏，已上线 Google Play。"
+        },
+        {
+          "name": "Drifters",
+          "desc": "撤离射击（extract shooter）游戏，已上线 Google Play。"
+        },
+        {
+          "name": "Nemesis",
+          "desc": "第一人称射击（FPS）游戏，已上线 Google Play 和 App Store，iOS 版内购以 Robux 计价。"
+        },
+        {
+          "name": "Starforged",
+          "desc": "动作角色扮演（action RPG）游戏，已上线 Google Play。"
+        },
+        {
+          "name": "Swarm Rush",
+          "desc": "尸潮射击（horde shooter）游戏，已上线 Google Play。"
+        }
+      ]
+    },
+    {
+      "id": "199dc1895b",
+      "title": "2024 至 2026 年 Sort 游戏：市场快速增长与竞争规则变化",
+      "zh_desc": "文章聚焦 Sort 排序解谜品类在 2024 至 2026 年的快速增长，分析竞争格局与规则变化。对消除或排序赛道从业者理解市场机会和品类演进有较高参考价值。",
+      "url": "https://www.pocketgamer.biz/sort-games-in-20242026-rapid-market-growth-and-the-changing-rules-of-competition/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 8,
+      "published_at": "2026-12-22T15:50:00",
+      "fetched_at": "2026-12-23T07:30:34",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Magic Sort!",
+          "desc": "排序解谜游戏，是 2024 年 Top 20 中唯一到 2026 年仍留在榜单的游戏。"
+        },
+        {
+          "name": "Hexa Away",
+          "desc": "排序解谜游戏，与 Hexa Sort 使用同一核心机制，但在下载量相近的情况下 2026 年收入高出 2.5 倍。"
+        },
+        {
+          "name": "Hexa Sort",
+          "desc": "排序解谜游戏，与 Hexa Away 共享同一核心机制。"
+        }
+      ]
+    },
+    {
+      "id": "e3b8eb0f74",
+      "title": "Mobile Mavens 盘点 2026 年行业高光与低谷（上）",
+      "zh_desc": "Mobile Mavens 系列邀请行业人士回顾 2026 年移动游戏的高光与低谷时刻。内容偏行业观点汇总，可作为年度情绪与趋势参考。",
+      "url": "https://www.pocketgamer.biz/the-mobile-mavens-highlights-and-lowlights-of-2026-part-1/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T15:45:00",
+      "fetched_at": "2026-12-23T07:30:34",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Candy Crush",
+          "desc": "King 旗下长期运营的休闲解谜游戏，文中称其上线 14 年后仍需通过 live ops 保持新鲜感。"
+        }
+      ]
+    },
+    {
+      "id": "7015a02d87",
+      "title": "手游下一增长时代：获客、留存与 AI 必须协同",
+      "zh_desc": "文章讨论 UA 成本上升与隐私变化下，手游增长需将获客、留存、变现与 AI 决策结合起来。强调把 LiveOps 作为核心能力，对休闲手游的增长经济模型有策略参考价值。",
+      "url": "https://www.pocketgamer.biz/mobile-gamings-next-growth-era-why-acquisition-retention-and-ai-must-work-together/",
+      "source": "Pocket Gamer Biz",
+      "category": "深度拆解",
+      "score": 7,
+      "published_at": "2026-12-22T14:00:00",
+      "fetched_at": "2026-12-23T07:30:34",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "2995958310",
+      "title": "OpenAI 开放 Voyager 计划并展示游戏制作工具",
+      "zh_desc": "OpenAI 公布基于 GPT-Ada 的两款游戏，并向部分工作室开放 Voyager 早期访问，称可生成可编辑 3D 世界。该动向可能影响手游原型制作与内容生产效率，但当前信息仍偏工具发布。",
+      "url": "https://www.pocketgamer.biz/openai-touts-game-making-tools-as-it-opens-access-to-voyager-programme-for-select-studios/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T13:38:00",
+      "fetched_at": "2026-12-23T07:30:34",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Critterz",
+          "desc": "由 OpenAI GPT-Ada 在 Unreal Engine 中制作的电影改编可玩游戏，改编自 Native Foreign 和 Amersia 的即将上映动画电影，作为研究预览提供下载。"
+        },
+        {
+          "name": "Bite Size Town",
+          "desc": "使用 Unreal Engine 5.9 和 GPT-Ada 从零构建的游戏，玩家从订书机开始成长，最终能咬穿整栋房子，作为研究预览提供下载。"
+        }
+      ]
+    },
     {
       "id": "851db250df",
       "title": "爱尔兰游戏制作人协会选举 Denman Rooke 和 Lorna McFall 进入董事会",
