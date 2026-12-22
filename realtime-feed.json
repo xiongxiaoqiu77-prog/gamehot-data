@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-22T13:29:11",
+  "updated_at": "2026-12-22T14:00:46",
   "articles": [
+    {
+      "id": "8e2309ba4c",
+      "title": "《Ready or Not》开发商 Void Interactive 成立发行品牌，首作是衍生作品 Warrants: A Ready or Not Story",
+      "zh_desc": "以自研自发的战术 FPS《Ready or Not》起家的 Void Interactive 成立了新的发行品牌，将开始代理外部工作室的作品，并涉及原创 IP。这是一条与休闲游戏、三消赛道没有直接关系的独立游戏行业动态，对关注发行策略和独立团队生态的从业者有参考价值。",
+      "url": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T10:10:40",
+      "fetched_at": "2026-12-22T14:00:46",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Ready or Not",
+          "desc": "一款战术射击FPS游戏，由Void Interactive自主发行，截至去年销量达1300万份。"
+        },
+        {
+          "name": "Warrants: A Ready or Not Story",
+          "desc": "《Ready or Not》的衍生作品，由FreeRange Games开发，计划于明年发售。"
+        },
+        {
+          "name": "The Lord of the Rings: Return to Moria",
+          "desc": "文章提及的FreeRange Games工作室作品，用于说明该工作室曾开发此游戏。"
+        }
+      ]
+    },
     {
       "id": "86c88c4e48",
       "title": "Pocket Gamer Awards 2027 投票即将截止",
