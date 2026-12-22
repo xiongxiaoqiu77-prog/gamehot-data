@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-22T15:03:58",
+  "updated_at": "2026-12-22T16:38:38",
   "articles": [
+    {
+      "id": "851db250df",
+      "title": "爱尔兰游戏制作人协会选举 Denman Rooke 和 Lorna McFall 进入董事会",
+      "zh_desc": "爱尔兰游戏制作人协会 IMIRT 选举 Denman Rooke 和 Lorna McFall 加入董事会，Elaine Dowman 获选连任。该文属于游戏行业组织动态，与休闲手游玩法、变现和 LiveOps 的直接关联有限。",
+      "url": "https://www.pocketgamer.biz/imirt-elects-denman-rooke-and-lorna-mcfall-to-its-board/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-21T12:25:00",
+      "fetched_at": "2026-12-22T16:38:38",
+      "lang": "en",
+      "games": [
+        {
+          "name": "If Found…",
+          "desc": "由 Dreamfeel 开发的叙事冒险/视觉小说游戏，讲述年轻女性 Kasio 回到爱尔兰并逐步抹去日记内容的故事。"
+        }
+      ]
+    },
     {
       "id": "48115dd3e3",
       "title": "Sony 在美国关税诉讼中避免被诉——Microsoft 亦然",
