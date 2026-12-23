@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-24T01:01:38",
+  "updated_at": "2026-12-24T02:06:16",
   "articles": [
+    {
+      "id": "fc4c6fcd5a",
+      "title": "2026年全球收入最高的手游盘点",
+      "zh_desc": "文章基于AppMagic数据，梳理2026年1月1日至12月22日App Store与Google Play的净收入排名，分析头部产品的营收表现和年度热点事件。对从业者判断头部休闲与消除品类的竞争格局、评估市场机会有参考价值。",
+      "url": "https://www.pocketgamer.biz/the-top-grossing-mobile-games-of-2026/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-23T17:00:00",
+      "fetched_at": "2026-12-24T02:06:16",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Honor of Kings",
+          "desc": "腾讯旗下多人在线战术竞技（MOBA）手游，2026年全球手游收入榜首。"
+        },
+        {
+          "name": "Last War: Survival",
+          "desc": "First Fun（Funfly）的生存题材策略手游，2025年全球手游收入第一。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "Scopely的大富翁IP休闲社交手游，2026年收入第三但同比下滑。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容（UGC）平台型游戏，2026年手游收入第二。"
+        },
+        {
+          "name": "Royal Match",
+          "desc": "Dream Games的三消益智手游，2026年手游收入第四。"
+        },
+        {
+          "name": "merge sensation",
+          "desc": "Microfun的合成类休闲手游，2026年手游收入第五。"
+        }
+      ]
+    },
+    {
+      "id": "58513c8612",
+      "title": "Roblox CEO David Baszucki 回应 FTC 诉讼",
+      "zh_desc": "FTC 起诉 Roblox 及其 CEO 涉嫌误导家长、夸大平台的儿童安全性，Baszucki 则呼吁建立行业统一的儿童安全标准。对关注未成年人保护和平台合规的手游从业者有参考意义。",
+      "url": "https://www.pocketgamer.biz/roblox-ceo-david-baszucki-hits-back-at-ftc-lawsuit/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-23T12:28:00",
+      "fetched_at": "2026-12-24T02:06:16",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Roblox",
+          "desc": "用户生成内容（UGC）平台型游戏，因儿童安全与FTC诉讼成为文章讨论焦点。"
+        }
+      ]
+    },
     {
       "id": "7886910960",
       "title": "Tencent 将关停 League of Legends Esports Manager",
