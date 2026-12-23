@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-24T00:28:32",
+  "updated_at": "2026-12-24T01:01:38",
   "articles": [
+    {
+      "id": "7886910960",
+      "title": "Tencent 将关停 League of Legends Esports Manager",
+      "zh_desc": "Tencent 宣布 League of Legends Esports Manager 将于 2027 年 1 月 26 日在中国停服，称因游戏开发和运营策略调整。该作 2022 年 7 月上线且未在海外正式发行，可作为手游长线运营与产品退市案例参考。",
+      "url": "https://www.pocketgamer.biz/tencent-to-shut-down-league-of-legends-esports-manager/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-23T14:15:00",
+      "fetched_at": "2026-12-24T01:01:38",
+      "lang": "en",
+      "games": [
+        {
+          "name": "League of Legends Esports Manager",
+          "desc": "一款以《英雄联盟》职业战队经营为主题的移动端模拟管理游戏，玩家可签约选手并组建阵容，主要面向中国LPL市场。"
+        },
+        {
+          "name": "League of Legends",
+          "desc": "Riot Games开发的MOBA游戏，文中作为Esports Manager的原作及补偿礼包适用游戏被提及。"
+        },
+        {
+          "name": "Wild Rift",
+          "desc": "《英雄联盟》的移动端版本，文中作为补偿礼包适用游戏之一被提及。"
+        },
+        {
+          "name": "Valorant",
+          "desc": "Riot Games开发的战术射击游戏，文中作为补偿礼包适用游戏之一被提及。"
+        },
+        {
+          "name": "Valorant Mobile",
+          "desc": "《Valorant》的移动端版本，文中作为补偿礼包适用游戏之一被提及。"
+        },
+        {
+          "name": "Golden Spatula",
+          "desc": "《云顶之弈》的中国移动端版本，是一款自走棋游戏，腾讯计划未来三年向其投入1.5亿美元。"
+        },
+        {
+          "name": "Teamfight Tactics",
+          "desc": "Riot Games开发的自走棋游戏，文中说明Golden Spatula是其中国移动版。"
+        },
+        {
+          "name": "Football Manager",
+          "desc": "足球俱乐部经营模拟游戏，文中用来类比Esports Manager的玩法。"
+        },
+        {
+          "name": "Arena of Valor",
+          "desc": "移动端MOBA游戏，在文章底部相关推荐标题中被提及。"
+        }
+      ]
+    },
     {
       "id": "8b45310cc9",
       "title": "游戏订阅平台是否欠开发者更多？｜观点",
