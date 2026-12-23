@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-23T08:02:49",
+  "updated_at": "2026-12-23T09:05:54",
   "articles": [
+    {
+      "id": "449399dc7f",
+      "title": "法官裁定 Sony 无义务向消费者退还关税差价",
+      "zh_desc": "美国法官驳回了一项诉讼，该诉讼试图迫使 Sony 向购买 PS5 时支付了关税溢价价格的消费者退款。对从业者而言，这涉及硬件定价、消费者诉讼与关税成本转嫁的合规风险。",
+      "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T17:35:50",
+      "fetched_at": "2026-12-23T09:05:54",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "d997446fd8",
+      "title": "2026 年 mobilegamer.biz 社区奖获奖名单揭晓",
+      "zh_desc": "mobilegamer.biz 公布了 2026 年社区奖获奖者，涵盖多位移动游戏行业社区贡献者。该资讯可用于了解移动游戏行业人物与社区生态动态。",
+      "url": "https://mobilegamer.biz/your-2026-mobilegamer-biz-community-award-winners-revealed/",
+      "source": "Mobile Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T12:27:18",
+      "fetched_at": "2026-12-23T09:05:54",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Hay Day",
+          "desc": "Supercell 出品的卡通风格农场模拟经营手游，玩家经营农场、生产并交易农作物与畜牧产品。"
+        }
+      ]
+    },
+    {
+      "id": "75c21b3034",
+      "title": "Nitish Mittersain 离开 Nazara 董事会",
+      "zh_desc": "Nazara Technologies 创始人 Nitish Mittersain 与董事长 Vikash Mittersain 在公司领导层过渡后退出董事会，辞任于 2026 年 12 月 18 日生效。该动态反映印度游戏公司治理与高层调整。",
+      "url": "https://www.pocketgamer.biz/nitish-and-vikash-mittersain-leave-nazara-board/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T11:30:00",
+      "fetched_at": "2026-12-23T09:05:54",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "7a7aa5028f",
       "title": "Steam收紧第三方活动规则，取消Next Fest替代活动",
