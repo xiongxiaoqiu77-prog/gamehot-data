@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-24T02:38:41",
+  "updated_at": "2026-12-24T03:42:56",
   "articles": [
+    {
+      "id": "054d472518",
+      "title": "Dardo Studios 收购游戏美术社区 Polycount",
+      "zh_desc": "Dardo Studios 收购游戏美术社区 Polycount，并将其迁移至基于 Discourse 的新平台，交易金额未披露。属于游戏行业社区动态，对休闲游戏直接设计分析价值有限。",
+      "url": "https://www.pocketgamer.biz/dardo-studios-acquires-game-art-community-polycount/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-23T11:10:00",
+      "fetched_at": "2026-12-24T03:42:56",
+      "lang": "en",
+      "games": [
+        {
+          "name": "League of Legends",
+          "desc": "一款多人在线战术竞技（MOBA）游戏，以团队对抗和英雄选择为核心。"
+        },
+        {
+          "name": "Overwatch",
+          "desc": "一款团队英雄射击游戏，强调角色技能配合与目标争夺。"
+        },
+        {
+          "name": "Valorant",
+          "desc": "一款战术英雄射击游戏，结合精准枪战与角色技能。"
+        },
+        {
+          "name": "Fortnite",
+          "desc": "一款大逃杀射击游戏，以建造、编辑和快节奏生存竞技为特色。"
+        }
+      ]
+    },
     {
       "id": "a0eb82bd29",
       "title": "Google DeepMind 的 Rob Davis 将出席 PGC London",
