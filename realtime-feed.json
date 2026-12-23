@@ -1,6 +1,85 @@
 {
-  "updated_at": "2026-12-23T07:30:34",
+  "updated_at": "2026-12-23T08:02:49",
   "articles": [
+    {
+      "id": "7a7aa5028f",
+      "title": "Steam收紧第三方活动规则，取消Next Fest替代活动",
+      "zh_desc": "Valve明确即使取消下一届Steam Next Fest，也不会允许第三方自行举办替代活动，并收紧相关规则。对关注平台发行与活动运营的从业者，这是了解Steam生态政策变化的重要信号。",
+      "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T23:45:57",
+      "fetched_at": "2026-12-23T08:02:49",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "47e13df34e",
+      "title": "从关停的射击游戏到Overwatch 2：Redhill Games COO Katya Dolgova谈共同开发工作室生涯",
+      "zh_desc": "Redhill Games COO Katya Dolgova讲述公司从自研射击游戏Nine to Five关停转向共同开发，并参与Overwatch 2等项目的经历。对理解工作室转型与外包/共同开发业务模式有一定参考价值。",
+      "url": "https://www.pocketgamer.biz/redhill-games-katya-dolgova-overwatch-2-co-development/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T15:40:00",
+      "fetched_at": "2026-12-23T08:02:49",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Nine to Five",
+          "desc": "Redhill Games 开发的射击游戏，Steam 上线五个月后停止开发。"
+        },
+        {
+          "name": "Overwatch 2",
+          "desc": "Blizzard 的英雄射击游戏，Redhill 参与其赛季、地图、Hero Mastery 模式及联动内容共同开发。"
+        }
+      ]
+    },
+    {
+      "id": "c2f84a0b44",
+      "title": "FTC起诉Roblox，指其在儿童安全问题上存在欺骗行为",
+      "zh_desc": "美国FTC起诉Roblox及其CEO，指其就儿童安全保护作出误导性陈述，涉及文本和语音聊天风险。该案对平台型游戏合规、未成年人保护和信任治理具有警示意义。",
+      "url": "https://www.pocketgamer.biz/ftc-sues-roblox-over-alleged-deception-about-child-safety/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T13:20:00",
+      "fetched_at": "2026-12-23T08:02:49",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Roblox",
+          "desc": "面向儿童和青少年的用户生成内容游戏平台，因聊天功能与儿童安全问题被 FTC 起诉。"
+        }
+      ]
+    },
+    {
+      "id": "346fb751e0",
+      "title": "意大利就Xbox Game Pass云游戏限制调查Microsoft",
+      "zh_desc": "意大利竞争监管机构就Xbox Game Pass云游戏每月时长限制及超额收费展开调查。反映云游戏订阅模式面临的监管审视，对订阅制与平台服务设计有参考价值。",
+      "url": "https://www.pocketgamer.biz/italy-investigates-microsoft-over-xbox-game-pass-cloud-gaming-limits/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T13:15:00",
+      "fetched_at": "2026-12-23T08:02:49",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "ad3a251248",
+      "title": "意大利对Microsoft云游戏限制展开调查",
+      "zh_desc": "意大利监管机构调查Microsoft对Xbox Cloud Gaming设置的每月时长限制及额外收费政策。与另一条同题报道内容重复，反映云游戏订阅监管风险，对平台运营者有一定参考价值。",
+      "url": "https://gameworldobserver.com/2026/12/22/in-italy-an-investigation-has-been-launched-against-microsoft-over-cloud-gaming-limits",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T13:57:42",
+      "fetched_at": "2026-12-23T08:02:49",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "29742465bb",
       "title": "NetEase 长线运营游戏 Destiny: Rising 将于 2027 年 2 月停止运营",
