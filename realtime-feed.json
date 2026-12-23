@@ -1,6 +1,165 @@
 {
-  "updated_at": "2026-12-23T11:45:16",
+  "updated_at": "2026-12-24T00:28:32",
   "articles": [
+    {
+      "id": "8b45310cc9",
+      "title": "游戏订阅平台是否欠开发者更多？｜观点",
+      "zh_desc": "文章讨论了 Game Pass、PSN、Apple Arcade、EA Play 等订阅服务是否对开发者、玩家和平台实现真正多赢，以及该模式是否可持续。文章提到 Xbox 涨价后调整订阅价格的案例，对关注手游订阅与平台分成政策的从业者有一定参考价值，但文章没有涉及消除类玩法或变现细节。",
+      "url": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-23T09:00:00",
+      "fetched_at": "2026-12-24T00:28:32",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "0be21489bb",
+      "title": "FunPlus 的 Bob Slinn 谈 UA 成本挑战，以及为何工作室在 2027 年需审慎使用 AI",
+      "zh_desc": "FunPlus 高管分享在买量成本上涨、竞争加剧的移动游戏市场中，公司如何配置 4X 策略品类、原创 IP 与 PC/主机多端布局，并强调对 AI 要审慎且务实地使用。对关注买量经济效益和 AI 落地节奏的手游从业者有参考价值，但文章聚焦 4X 品类，未涉及消除类设计。",
+      "url": "https://www.pocketgamer.biz/funplus-on-rising-ua-costs-ai-and-an-increasingly-competitive-mobile-games-market-in-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-23T15:55:00",
+      "fetched_at": "2026-12-24T00:28:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Colony Flow",
+          "desc": "被FunPlus列为通过既有品类迭代而突围的新游之一。"
+        },
+        {
+          "name": "Top Lords",
+          "desc": "被FunPlus列为通过既有品类迭代而突围的新游之一。"
+        }
+      ]
+    },
+    {
+      "id": "11149a150b",
+      "title": "Mobile Mavens 眼中的 2026 亮点与低谷｜第二部分",
+      "zh_desc": "Pocket Gamer 的年度圆桌系列，邀请业内专家分享 2026 年的高光与失误，涵盖里程碑、市场扩张与艰难的业务决策。该文可作为了解手游行业年度趋势与共性问题的参考，但文章是观点汇总，缺少可复用的方法论细节。",
+      "url": "https://www.pocketgamer.biz/the-mobile-mavens-highlights-and-lowlights-of-2026-part-2/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-23T15:54:00",
+      "fetched_at": "2026-12-24T00:28:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Toon Blast",
+          "desc": "Zynga核心组合中的长期运营游戏，持续通过创新内容和功能保持新鲜感。"
+        },
+        {
+          "name": "Empires & Puzzles",
+          "desc": "Zynga核心组合中的长期运营游戏，持续通过创新内容和功能保持新鲜感。"
+        },
+        {
+          "name": "Words With Friends",
+          "desc": "Zynga核心组合中的长期运营游戏，持续通过创新内容和功能保持新鲜感。"
+        },
+        {
+          "name": "Zynga Poker",
+          "desc": "Zynga核心组合中的长期运营游戏，持续通过创新内容和功能保持新鲜感。"
+        },
+        {
+          "name": "Aniimo",
+          "desc": "Pawprint Studio开发、FunPlus发行的新游，用于拓展品类和平台组合。"
+        }
+      ]
+    },
+    {
+      "id": "dbbbc04822",
+      "title": "GamesIndustry 年度数据概览：2026 年游戏行业全景",
+      "zh_desc": "GamesIndustry 编辑部发布 2026 年度行业数据信息图的要点摘录，涵盖全年市场规模与关键指标。该文可作为手游从业者校准年度大盘认知的参考基准，但没有细分品类拆解。",
+      "url": "https://gameworldobserver.com/2026/12/23/the-gaming-industry-in-2026-by-the-numbers-an-overview-by-gamesindustry",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-23T14:24:39",
+      "fetched_at": "2026-12-24T00:28:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA VI",
+          "desc": "2026年美国及英国收入/销量领先的付费游戏，并在全球PC与主机销量榜居首。"
+        },
+        {
+          "name": "NBA 2K27",
+          "desc": "进入2026年美国主要平台付费游戏收入前五的体育游戏。"
+        },
+        {
+          "name": "Resident Evil Requiem",
+          "desc": "进入美国付费游戏收入前五，并在全球PC与主机收入榜排名前列。"
+        },
+        {
+          "name": "The Legend of Zelda: Ocarina of Time",
+          "desc": "其重制版进入2026年美国主要平台付费游戏收入前五。"
+        },
+        {
+          "name": "Call of Duty: Modern Warfare 4",
+          "desc": "进入2026年美国主要平台付费游戏收入前五。"
+        },
+        {
+          "name": "Tomodachi Life: Living the Dream",
+          "desc": "日本零售市场2026年销量冠军，截至12月6日售出167万份。"
+        },
+        {
+          "name": "EA Sports FC 26",
+          "desc": "进入全球PC与主机销量及收入榜前五的足球游戏。"
+        },
+        {
+          "name": "Forza Horizon 6",
+          "desc": "进入全球PC与主机销量及收入榜前五，并在Steam 2026新作中收入居首。"
+        },
+        {
+          "name": "Meccha Chameleon",
+          "desc": "进入全球PC与主机销量榜前五，并在Steam 2026新作中销量居首。"
+        },
+        {
+          "name": "EA Sports FC 27",
+          "desc": "进入全球PC与主机收入榜前五的足球游戏。"
+        },
+        {
+          "name": "Creature Kitchen",
+          "desc": "在Steam 2026年新作中用户评分居首。"
+        },
+        {
+          "name": "Fable",
+          "desc": "在即将推出的游戏中获得最多愿望单。"
+        },
+        {
+          "name": "Steal a Brainrot",
+          "desc": "Roblox平台上最受欢迎的游戏，访问量达227.6亿次。"
+        },
+        {
+          "name": "Honor of Kings",
+          "desc": "2026年移动游戏收入榜第一，收入19.2亿美元。"
+        },
+        {
+          "name": "Gossip Harbor",
+          "desc": "2026年移动游戏收入榜第二，收入15.5亿美元。"
+        },
+        {
+          "name": "Whiteout Survival",
+          "desc": "2026年移动游戏收入榜第三，收入15.2亿美元。"
+        },
+        {
+          "name": "Free Fire",
+          "desc": "2026年移动游戏下载榜第一，下载量3.52亿次。"
+        },
+        {
+          "name": "Roblox",
+          "desc": "2026年移动游戏下载榜第二，下载量3亿次。"
+        },
+        {
+          "name": "Block Blast",
+          "desc": "2026年移动游戏下载榜第三，下载量2.88亿次。"
+        }
+      ]
+    },
     {
       "id": "ca7aeaef36",
       "title": "PGC London 2027：游戏制作这门生意",
