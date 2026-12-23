@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-23T09:05:54",
+  "updated_at": "2026-12-23T11:45:16",
   "articles": [
+    {
+      "id": "ca7aeaef36",
+      "title": "PGC London 2027：游戏制作这门生意",
+      "zh_desc": "文章介绍 PGC London 2027 的会议安排、演讲嘉宾、商务对接与活动形式。属于泛游戏行业 B2B 活动资讯，对了解海外游戏商务生态有一定信息价值，但与三消/休闲手游专业分析关联较弱。",
+      "url": "https://www.pocketgamer.biz/pgc-london-2027-the-business-of-making-games/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-22T12:00:00",
+      "fetched_at": "2026-12-23T11:45:16",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "449399dc7f",
       "title": "法官裁定 Sony 无义务向消费者退还关税差价",
