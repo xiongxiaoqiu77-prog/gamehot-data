@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-24T02:06:16",
+  "updated_at": "2026-12-24T02:38:41",
   "articles": [
+    {
+      "id": "a0eb82bd29",
+      "title": "Google DeepMind 的 Rob Davis 将出席 PGC London",
+      "zh_desc": "Google DeepMind Inception 团队的资深设计师 Rob Davis 将在 1 月 18-19 日的 Pocket Gamer Connects London 上演讲，主题涉及前沿 AI 带来的新体验。从业者可关注 AI 在游戏体验创新上的动向。",
+      "url": "https://www.pocketgamer.biz/google-deepmind-ai-research-lab/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-23T15:53:00",
+      "fetched_at": "2026-12-24T02:38:41",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "3e79ae164c",
+      "title": "PGC London 2027：移动之外的机会",
+      "zh_desc": "介绍英国大型 B2B 游戏展会 PG Connects London 2027 的议程规模：两天、两个场地、290 位讲者、近 70 小时内容。这属于面向商务拓展和行业社交的会展预览资讯。",
+      "url": "https://www.pocketgamer.biz/pgc-london-2027-opportunities-beyond-mobile/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-23T13:00:00",
+      "fetched_at": "2026-12-24T02:38:41",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "1c6d6eadf7",
+      "title": "《The Angry Birds Movie 3》本周上映",
+      "zh_desc": "Rovio 的《Angry Birds》系列第三部电影在时隔七年后重返银幕，由 Paramount 在多个市场上映。这体现了经典移动游戏 IP 向影视领域延伸的泛娱乐运营动作。",
+      "url": "https://www.pocketgamer.biz/the-angry-birds-movie-3-lands-in-cinemas-this-week/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-23T12:34:00",
+      "fetched_at": "2026-12-24T02:38:41",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Angry Birds",
+          "desc": "Rovio 的移动端弹射益智游戏，玩家用弹弓发射小鸟击倒绿猪。"
+        },
+        {
+          "name": "Angry Birds 2",
+          "desc": "《Angry Birds》移动端续作，延续弹射玩法并加入多阶段关卡与角色技能。"
+        }
+      ]
+    },
+    {
+      "id": "fb8f1871e8",
+      "title": "PGC London 2027：AI Gamechangers 峰会议题",
+      "zh_desc": "介绍 PG Connects London 2027 中 AI Gamechangers 峰会的研讨会安排。这属于展会资讯，可帮助从业者了解 AI 议题的行业关注度。",
+      "url": "https://www.pocketgamer.biz/pgc-london-2027-the-ai-gamechangers-summit-seminars/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-23T12:00:00",
+      "fetched_at": "2026-12-24T02:38:41",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "4c078bffa0",
+      "title": "Devolver Digital 与 Entity 合作，将游戏带入网页浏览器",
+      "zh_desc": "Devolver Digital 与 Entity 达成合作，将其 PC 和主机作品移植到网页平台，玩家无需下载或串流即可通过浏览器游玩。这反映了“免安装即点即玩”的分发趋势，对休闲游戏的获客渠道有一定借鉴意义。",
+      "url": "https://www.pocketgamer.biz/devolver-digital-partners-with-entity-to-bring-games-to-web-browsers/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-23T11:14:00",
+      "fetched_at": "2026-12-24T02:38:41",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Cult of the Lamb",
+          "desc": "融合 roguelite 动作战斗与教派经营模拟的游戏。"
+        },
+        {
+          "name": "BALL x PIT",
+          "desc": "融合打砖块、生存与基地建设的 roguelite 游戏。"
+        },
+        {
+          "name": "Inscryption",
+          "desc": "融合卡牌构筑、地牢探索与心理恐怖元素的 meta 叙事游戏。"
+        },
+        {
+          "name": "Mycopunk",
+          "desc": "支持合作游玩的科幻射击 roguelite，围绕清理真菌污染展开。"
+        },
+        {
+          "name": "Enter the Gungeon",
+          "desc": "弹幕地狱风格的 roguelike 地牢射击游戏。"
+        }
+      ]
+    },
     {
       "id": "fc4c6fcd5a",
       "title": "2026年全球收入最高的手游盘点",
