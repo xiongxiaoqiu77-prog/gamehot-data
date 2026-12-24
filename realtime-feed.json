@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-24T13:25:28",
+  "updated_at": "2026-12-24T20:11:28",
   "articles": [
+    {
+      "id": "78f20d1fa0",
+      "title": "三七互娱勇闯3D消除赛道，新游 Menu Match 3D 以“餐厅题材+订单制”寻求突破",
+      "zh_desc": "文章介绍三七互娱推出 3D 消除新游 Menu Match 3D，采用餐厅题材与订单制玩法，尝试突破头部厂商垄断。对关注消除品类创新、题材差异化与厂商布局的从业者有参考价值。",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TemVBMkp4VVJrYUZmOGhOWWhCTW85LXhqU2x1cDNVM3d4Z1ZPbXBqT2RkX2hBZTJKX1VpNGlBWkVqelk4N1FFRXRxY20?oc=5",
+      "source": "Google News",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-24T10:38:10",
+      "fetched_at": "2026-12-24T20:11:28",
+      "lang": "zh",
+      "games": [
+        {
+          "name": "Menu Match 3D",
+          "desc": "三七互娱推出的3D消除游戏，主打餐厅题材与订单制玩法。"
+        }
+      ]
+    },
+    {
+      "id": "368b8e61b1",
+      "title": "Moon Active 携 Sort Perfect 进军排序解谜品类",
+      "zh_desc": "文章报道 Moon Active 推出 Sort Perfect，正式进入排序解谜品类。对关注休闲解谜赛道竞争、头部厂商品类扩张与新游机会的从业者有参考价值。",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUW9IbEVRUXgxV1JaZlJTcHVIc1JQSC13NXR1cVU3N3NkQTh6Tk85XzhwbHpHVFBlQm9XRXlEWFEwbWhPMnJxNU8wMVhnenhfVVBLVGQyZXkxbnJPc3FOQWtCR1dUSUI0M1pCQmN0YllIVm85Q2lWRWMtVGk4U2VpaE9UX3hmZm14bE5J?oc=5",
+      "source": "重点游戏-Coin Master",
+      "category": "行业资讯",
+      "score": 8,
+      "published_at": "2026-12-24T10:30:00",
+      "fetched_at": "2026-12-24T20:11:28",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Sort Perfect",
+          "desc": "Moon Active 进军排序解谜品类的游戏。"
+        }
+      ]
+    },
     {
       "id": "9e026adc9a",
       "title": "2026 年收入最高的移动游戏盘点",
