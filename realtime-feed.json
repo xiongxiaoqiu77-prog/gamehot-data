@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-25T01:01:27",
+  "updated_at": "2026-12-25T03:07:28",
   "articles": [
+    {
+      "id": "d627eb3236",
+      "title": "Naughty Dog 的拥有者与 Naughty Cat 和解——双方曾因商标发生纠纷",
+      "zh_desc": "Sony 旗下 Naughty Dog 与香港公司 Naughty Cat 的商标纠纷接近解决，双方达成妥协。属于游戏公司法律与品牌动态，对休闲游戏设计没有直接分析价值。",
+      "url": "https://gameworldobserver.com/2026/12/24/the-owners-of-naughty-dog-made-peace-with-naughty-cat-they-were-disputing-over-a-trademark",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-24T13:48:27",
+      "fetched_at": "2026-12-25T03:07:28",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Uncharted 4: A Thief's End",
+          "desc": "由 Naughty Dog 开发的第三人称动作冒险游戏，以寻宝探险和电影化叙事著称。"
+        },
+        {
+          "name": "The Last of Us",
+          "desc": "Naughty Dog 开发的末日生存题材动作冒险游戏，以剧情叙事和情感刻画闻名。"
+        },
+        {
+          "name": "Bubble Bravo",
+          "desc": "Naughty Cat 旗下的休闲博彩类手游，目前据报已从美国区 App Store 和 Google Play 下架。"
+        },
+        {
+          "name": "Cash Trip",
+          "desc": "Naughty Cat 旗下的博彩类手游，据报已从美国区应用商店消失。"
+        },
+        {
+          "name": "Bingo Realms",
+          "desc": "Naughty Cat 旗下的宾果类博彩手游，据报同样已从美国区应用商店下架。"
+        }
+      ]
+    },
     {
       "id": "ce8a29bc5b",
       "title": "John and Brenda Romero 谈游戏行业危机｜2026 年度精选",
