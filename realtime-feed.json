@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-25T00:29:14",
+  "updated_at": "2026-12-25T01:01:27",
   "articles": [
+    {
+      "id": "ce8a29bc5b",
+      "title": "John and Brenda Romero 谈游戏行业危机｜2026 年度精选",
+      "zh_desc": "GamesIndustry.biz 年度专访精选，Romero 夫妇讨论当前游戏行业面临的危机与挑战。内容属于宏观行业观点，对三消/休闲手游的直接设计运营参考有限。",
+      "url": "https://www.gamesindustry.biz/john-and-brenda-romero-on-the-games-industry-crisis-best-of-2026",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-24T13:17:00",
+      "fetched_at": "2026-12-25T01:01:27",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "d36a7a2695",
+      "title": "Gangstar Mirage City 将于 2027 年 2 月停服",
+      "zh_desc": "Level Infinite 与 Gameloft 宣布该作上线不到一年即于 2027 年 2 月 22 日停服，涉及东南亚、南亚、中东欧、MENA 和拉美等市场。可作为海外手游生命周期与区域发行风险的行业案例。",
+      "url": "https://www.pocketgamer.biz/gangstar-mirage-city-to-shut-down-in-february-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-24T10:20:00",
+      "fetched_at": "2026-12-25T01:01:27",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Gangstar Mirage City",
+          "desc": "Gameloft 与 Level Infinite 推出的移动端开放世界犯罪游戏，面向 GTA 粉丝群体，将于 2027 年 2 月停服。"
+        },
+        {
+          "name": "GTA 6",
+          "desc": "Rockstar 的开放世界犯罪题材大作，文中作为移动端开放世界犯罪游戏市场受关注的背景被提及。"
+        }
+      ]
+    },
+    {
+      "id": "5ccf27f635",
+      "title": "Roblox 同意向德州支付 7500 万美元和解儿童安全诉讼",
+      "zh_desc": "Roblox 就平台儿童安全诉讼与德州达成和解，将分五年支付 7500 万美元。对涉及未成年人用户的休闲/社交游戏平台，具有合规与安全治理方面的警示意义。",
+      "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-24T10:15:00",
+      "fetched_at": "2026-12-25T01:01:27",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "d1c1b4eca7",
       "title": "GDC Side Quest：Wordle 与 Connections 教会纽约时报怎么做 Crossplay",
