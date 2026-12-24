@@ -1,6 +1,134 @@
 {
-  "updated_at": "2026-12-25T03:07:28",
+  "updated_at": "2026-12-25T04:42:23",
   "articles": [
+    {
+      "id": "e74315ec0c",
+      "title": "公司聚焦：Photon",
+      "zh_desc": "介绍 Exit Games 旗下 Photon 的多人游戏引擎与后端服务业务，属于公司档案式报道。对需要联网功能的休闲游戏团队了解第三方联机方案有一定参考，但不涉及三消玩法、数值或变现拆解。",
+      "url": "https://www.pocketgamer.biz/company-spotlight-photon-engine/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-24T09:00:00",
+      "fetched_at": "2026-12-25T04:42:23",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Stumble Guys",
+          "desc": "Scopely 发行的多人闯关派对游戏，使用 Photon 多人在线技术。"
+        },
+        {
+          "name": "R.E.P.O.",
+          "desc": "semiwork 的合作恐怖/物理撤离游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "PEAK",
+          "desc": "Aggro Crab 与 Landfall 的合作攀爬冒险游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Content Warning",
+          "desc": "Landfall 的合作恐怖拍摄游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Golf Clash",
+          "desc": "Playdemic/Electronic Arts 的实时多人高尔夫对战游戏，使用 Photon 技术。"
+        },
+        {
+          "name": "Super Bear Adventure",
+          "desc": "Earthkwak 的 3D 平台冒险游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Gorilla Tag",
+          "desc": "Another Axiom 的 VR 多人社交攀爬游戏，使用 Photon 技术。"
+        },
+        {
+          "name": "Phasmophobia",
+          "desc": "Kinetic Games 的合作恐怖调查游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "VRChat",
+          "desc": "VRChat Inc. 的社交 VR 平台/游戏，使用 Photon 技术。"
+        },
+        {
+          "name": "No Rest for the Wicked",
+          "desc": "Moon Studios 的动作角色扮演游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Windblown",
+          "desc": "Motion Twin 的快节奏 Roguelike 动作游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Songs of Silence",
+          "desc": "Chimera Entertainment 的奇幻策略游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "33 Immortals",
+          "desc": "Thunder Lotus 的 33 人合作 Roguelike 动作游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Breachers",
+          "desc": "Triangle Factory 的 VR 战术射击游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Among Us VR",
+          "desc": "Schell Games、Innersloth、Robot Teddy 的 VR 社交推理游戏，使用 Photon 多人技术。"
+        },
+        {
+          "name": "Bandit Trap",
+          "desc": "Picomy 的多人游戏，使用 Photon 技术。"
+        },
+        {
+          "name": "4 Penny Coffins",
+          "desc": "Other Ocean 的多人游戏，使用 Photon 技术。"
+        }
+      ]
+    },
+    {
+      "id": "fd68af1a48",
+      "title": "公司聚焦：Tebex",
+      "zh_desc": "介绍游戏服务器与社区变现平台 Tebex 的公司背景和业务定位。可作为了解海外游戏社区商业化工具的资讯，但与休闲手游核心设计关联较弱。",
+      "url": "https://www.pocketgamer.biz/company-spotlight-tebex/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-23T17:00:00",
+      "fetched_at": "2026-12-25T04:42:23",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Hytale",
+          "desc": "Hypixel Studios 的沙盒 RPG/冒险游戏，由 Tebex 提供直接面向消费者的变现支持。"
+        },
+        {
+          "name": "FiveM",
+          "desc": "围绕 GTA V 的多人 Roleplay 服务器平台/模组，Tebex 为其独家 UGC 变现合作伙伴。"
+        },
+        {
+          "name": "Gray Zone Warfare",
+          "desc": "MADFINGER Games 的战术 FPS/撤离射击游戏，由 Tebex 支持变现。"
+        },
+        {
+          "name": "Dawn of Ages",
+          "desc": "文中列为 Tebex 支持直接面向消费者变现的游戏体验之一。"
+        },
+        {
+          "name": "Neopets",
+          "desc": "经典虚拟宠物/网页社区游戏，由 Tebex 支持支付与变现。"
+        },
+        {
+          "name": "GTA V",
+          "desc": "Rockstar 的开放世界动作冒险游戏，其 FiveM 服务器由 Tebex 提供支付方案。"
+        },
+        {
+          "name": "Goose Goose Duck",
+          "desc": "社交推理/狼人杀类多人游戏，Tebex 合作项目之一。"
+        },
+        {
+          "name": "Duck Duck Goose",
+          "desc": "文中与 Goose Goose Duck 并列提及的 Tebex 合作游戏名。"
+        }
+      ]
+    },
     {
       "id": "d627eb3236",
       "title": "Naughty Dog 的拥有者与 Naughty Cat 和解——双方曾因商标发生纠纷",
