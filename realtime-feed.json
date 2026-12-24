@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-24T03:42:56",
+  "updated_at": "2026-12-24T13:25:28",
   "articles": [
+    {
+      "id": "9e026adc9a",
+      "title": "2026 年收入最高的移动游戏盘点",
+      "zh_desc": "Pocket Gamer.biz 盘点 2026 年全球收入最高的移动游戏，可帮助从业者观察头部产品格局与市场趋势。对休闲/消除品类而言，可用于参考头部手游的变现表现与竞争态势。",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SOE1TcGlOVE5nLUQ4YUhpNWtKWDdMaEhDQl9qNXZLNlhKZlU1aEoyMkR6Mm1PUWh4Sm5xMC1tTmh2bzdTdFdyZkdpb2NQWU1PUDRMMWlnQ1VhU2U0Vjd4T2tPM3o4TEkxQUJ0UFJHWTdoMV9X?oc=5",
+      "source": "重点游戏-Last Z",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-23T17:00:00",
+      "fetched_at": "2026-12-24T13:25:28",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "054d472518",
       "title": "Dardo Studios 收购游戏美术社区 Polycount",
