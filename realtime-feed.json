@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-25T04:42:23",
+  "updated_at": "2026-12-26T10:08:41",
   "articles": [
+    {
+      "id": "2e933f6651",
+      "title": "失败的《Thick As Thieves》创作者公开了游戏源代码",
+      "zh_desc": "OtherSide Entertainment 宣布将潜行动作游戏 Thick As Thieves 的源码向公众开放，希望社区延续其遗产。这属于一般性游戏行业资讯，与休闲消除品类关联度较低，但可作为长线运营和社区维护策略的参考。",
+      "url": "https://gameworldobserver.com/2026/12/25/the-creators-of-the-failed-thick-as-thieves-have-released-the-games-source-code",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-25T14:00:50",
+      "fetched_at": "2026-12-26T10:08:41",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Thick As Thieves",
+          "desc": "由 OtherSide Entertainment 开发的潜行动作游戏，于 2026 年 5 月 20 日发售，市场反响冷淡后工作室公开了源代码与资产。"
+        }
+      ]
+    },
     {
       "id": "e74315ec0c",
       "title": "公司聚焦：Photon",
