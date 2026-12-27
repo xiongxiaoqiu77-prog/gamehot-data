@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-27T00:30:40",
+  "updated_at": "2026-12-28T00:38:14",
   "articles": [
+    {
+      "id": "9355f3b9bc",
+      "title": "银发玩家崛起｜2026年度精选",
+      "zh_desc": "GamesIndustry.biz 在年末精选回顾中汇集多位业内高知名度人士的观点，聚焦中老年玩家（grey gamers）群体规模扩大对游戏类型偏好、美术与难度设计、以及买量与付费策略的影响。对三消/消除类从业者而言，这一群体正是核心用户基本盘，可用于校准用户画像、关卡难度曲线与老年友好型 UI/无障碍设计方向。",
+      "url": "https://www.gamesindustry.biz/the-rise-of-the-grey-gamers-best-of-2026",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-27T16:12:00",
+      "fetched_at": "2026-12-28T00:38:14",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "6bd4f6da9d",
       "title": "Wardogs 开发商 Bulkhead CEO Joe Brammer 谈脱离腾讯独立发展｜2026 年度精选",
