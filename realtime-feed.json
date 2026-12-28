@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-29T01:20:16",
+  "updated_at": "2026-12-29T01:51:36",
   "articles": [
+    {
+      "id": "25c21f7c06",
+      "title": "Fuse Games 负责人 Matt Webster 谈 Star Wars: Galactic Racer 的分布式开发制作 | 2026 年度精选",
+      "zh_desc": "GamesIndustry.biz 与 Fuse Games 负责人 Matt Webster 的深度对谈，讲述 Star Wars: Galactic Racer 如何通过分布式开发模式完成制作。内容偏主机/PC 项目管理和团队协作，对休闲手游的关卡与变现设计参考有限，但可了解跨地域协作的制作经验。",
+      "url": "https://www.gamesindustry.biz/fuse-games-head-matt-webster-on-how-star-wars-galactic-racer-was-made-using-distributed-development-best-of-2026",
+      "source": "GamesIndustry.biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-28T11:01:00",
+      "fetched_at": "2026-12-29T01:51:36",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "ef2fe938a3",
       "title": "《Resident Evil Requiem》与《Returnal》演员 Jane Perry 将在 PGC London 演讲",
