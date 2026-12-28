@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-29T00:16:32",
+  "updated_at": "2026-12-29T01:20:16",
   "articles": [
+    {
+      "id": "ef2fe938a3",
+      "title": "《Resident Evil Requiem》与《Returnal》演员 Jane Perry 将在 PGC London 演讲",
+      "zh_desc": "配音演员 Jane Perry 将于 1 月 18-19 日在 Pocket Gamer Connects London 发表演讲，她曾凭《Returnal》主角 Selene 获得 2022 年 BAFTA 最佳主演奖。属于手游行业会议的一般性资讯，对休闲游戏从业者的直接参考价值有限。",
+      "url": "https://www.pocketgamer.biz/jane-perry-to-speak-at-pgc-london/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-28T12:00:00",
+      "fetched_at": "2026-12-29T01:20:16",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Resident Evil Requiem",
+          "desc": "生存恐怖游戏，Jane Perry在文中饰演Alyssa Ashcroft，该作获金摇杆年度终极游戏。"
+        },
+        {
+          "name": "Returnal",
+          "desc": "Housemarque开发的科幻射击游戏，Jane Perry饰演主角Selene并获BAFTA最佳主演。"
+        },
+        {
+          "name": "Hitman",
+          "desc": "潜行动作游戏，Jane Perry为角色Diana Burnwood配音。"
+        },
+        {
+          "name": "Cyberpunk 2077",
+          "desc": "开放世界科幻RPG，Jane Perry为角色Rogue配音。"
+        },
+        {
+          "name": "Baldur's Gate 3",
+          "desc": "奇幻角色扮演游戏，Jane Perry为角色Mystra配音。"
+        },
+        {
+          "name": "LEGO Batman",
+          "desc": "乐高蝙蝠侠主题游戏，文中提及演员Shai Matheson。"
+        }
+      ]
+    },
+    {
+      "id": "c333ccd6a2",
+      "title": "传 Valve 已加快 Steam 开发者资质审核",
+      "zh_desc": "据报道 Valve 正迁移开发者至新的验证系统，Steam 身份核验可缩短至五分钟，而非数周甚至数月。属于平台政策类行业资讯，对 Steam 发行流程有参考价值，但与休闲手游核心议题距离较远。",
+      "url": "https://gameworldobserver.com/2026/12/28/rumor-has-it-that-valve-has-expedited-developer-verification-on-steam",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-28T11:50:28",
+      "fetched_at": "2026-12-29T01:20:16",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "96cd0e1c20",
       "title": "2027年游戏行业12大预测（外加12个大胆赌注）",
