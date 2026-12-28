@@ -1,6 +1,157 @@
 {
-  "updated_at": "2026-12-28T11:34:48",
+  "updated_at": "2026-12-29T00:16:32",
   "articles": [
+    {
+      "id": "96cd0e1c20",
+      "title": "2027年游戏行业12大预测（外加12个大胆赌注）",
+      "zh_desc": "Deconstructor of Fun 对2027年游戏行业提出12项预测和12个大胆判断，涵盖GTA 6、种子轮融资终结以及解谜游戏登顶移动端等趋势。对关注休闲手游与市场走向的从业者有参考价值。",
+      "url": "https://www.deconstructoroffun.com/blog/12-gaming-predictions-for-2027",
+      "source": "Deconstructor of Fun",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-28T08:40:09",
+      "fetched_at": "2026-12-29T00:16:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "GTA 6",
+          "desc": "Rockstar 的开放世界犯罪游戏，主机版已于2026年底推出，PC版和GTA Online仍待上线。"
+        },
+        {
+          "name": "GTA Online",
+          "desc": "GTA系列的在线多人模式，文中称其仍将到来并与其他游戏争夺玩家时间。"
+        }
+      ]
+    },
+    {
+      "id": "f8ec753b5c",
+      "title": "年度游戏：Retrocade",
+      "zh_desc": "Mobile Gamer Biz 年度游戏系列介绍 Chris Scullion 最常玩的移动游戏 Retrocade，由 Resolution Games 与 Apple Arcade 推出。内容偏体验分享，对设计分析价值有限。",
+      "url": "https://mobilegamer.biz/games-of-the-year-retrocade/",
+      "source": "Mobile Gamer Biz",
+      "category": "泛游戏",
+      "score": 5,
+      "published_at": "2026-12-28T15:12:15",
+      "fetched_at": "2026-12-29T00:16:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Retrocade",
+          "desc": "Apple Arcade 上的复古街机合集，收录15款经典街机并注重细节还原。"
+        },
+        {
+          "name": "Track & Field",
+          "desc": "经典街机体育游戏，文中称其在手机触屏上快速点击比按键更易操作。"
+        },
+        {
+          "name": "Asteroids",
+          "desc": "经典街机射击游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Breakout",
+          "desc": "经典打砖块街机游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Pac-Man",
+          "desc": "经典吃豆人街机游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Space Invaders",
+          "desc": "经典太空侵略者街机射击游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Qix",
+          "desc": "较少出现在复古合集里的经典街机游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Tempest",
+          "desc": "较少出现在复古合集里的经典街机游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Bubble Bobble",
+          "desc": "常被视为可单独发售的经典街机平台游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Puzzle Bobble",
+          "desc": "常被视为可单独发售的经典气泡射击益智街机游戏，被收录在 Retrocade 中。"
+        },
+        {
+          "name": "Haunted Castle",
+          "desc": "Konami 基于 Castlevania 的街机改编游戏，文中称其客观糟糕但仍被收录。"
+        },
+        {
+          "name": "Bubble Buster",
+          "desc": "未正式发行的 Puzzle Bobble 西化原型，去掉可爱画面并加入前卫电子配乐，作为首次公开的复古游戏收录。"
+        },
+        {
+          "name": "Castlevania",
+          "desc": "经典动作游戏系列，文中作为 Haunted Castle 的原作参照。"
+        }
+      ]
+    },
+    {
+      "id": "7397ade876",
+      "title": "Aaron Astle 的2026年十大新闻：Pokémon 30周年、Monopoly Go 的80亿美元与 Love and Deepspace 争议",
+      "zh_desc": "PocketGamer.biz 编辑回顾2026年关键行业事件，涵盖 Pokémon 30周年、Monopoly Go 达到80亿美元里程碑及 Love and Deepspace 争议。对了解手游市场大事件和头部休闲游戏商业化有价值。",
+      "url": "https://www.pocketgamer.biz/aaron-astles-top-stories-of-2026-pokmons-30th-anniversary-monopoly-gos-8bn-and-the-love-and-deepspace-controversy/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-28T11:00:00",
+      "fetched_at": "2026-12-29T00:16:32",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Monopoly Go",
+          "desc": "大富翁主题手机游戏，标题称其达到80亿美元里程碑。"
+        },
+        {
+          "name": "Pokémon Champions",
+          "desc": "宝可梦对战中心游戏，文中称其已发布并吸引作者投入50多小时。"
+        },
+        {
+          "name": "Pokopia",
+          "desc": "Switch 2 上的宝可梦温馨衍生游戏。"
+        },
+        {
+          "name": "Pokémon Masters",
+          "desc": "宝可梦训练家对战手机游戏，文中提到复古Red登场。"
+        },
+        {
+          "name": "Pokémon Sleep",
+          "desc": "宝可梦睡眠主题手机游戏，文中提到梦幻Mew登场。"
+        },
+        {
+          "name": "Pokémon Café ReMix",
+          "desc": "宝可梦咖啡店主题手机游戏，文中提到所有初始宝可梦登场。"
+        },
+        {
+          "name": "Pokémon Go",
+          "desc": "地理位置手机游戏，文中提到30周年特色宝可梦及其10周年。"
+        },
+        {
+          "name": "Love and Deepspace",
+          "desc": "Infold Games 的恋爱手游，Valko争议后支出下降68%并创纪录低点。"
+        },
+        {
+          "name": "Winds and Waves",
+          "desc": "宝可梦新作，文中提到已公布其地区、初始宝可梦和水面画面。"
+        }
+      ]
+    },
+    {
+      "id": "81a57277c5",
+      "title": "Mobile Mavens 2027年游戏行业预测 | 下篇",
+      "zh_desc": "Mobile Mavens 系列展望2027年，讨论新工具降低开发门槛、游戏数量增加导致获客与注意力竞争加剧等趋势。对休闲手游从业者判断市场环境有参考。",
+      "url": "https://www.pocketgamer.biz/the-mobile-mavens-games-industry-predictions-for-2027-part-2/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-28T10:00:00",
+      "fetched_at": "2026-12-29T00:16:32",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "54e792d89f",
       "title": "长线运营游戏与假日活动共同拉动手游收入",
