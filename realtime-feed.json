@@ -1,6 +1,235 @@
 {
-  "updated_at": "2026-12-29T01:51:36",
+  "updated_at": "2026-12-30T09:31:25",
   "articles": [
+    {
+      "id": "02faa86344",
+      "title": "塑造 2026 年游戏行业的五大事件",
+      "zh_desc": "回顾 2026 年影响游戏行业走向的五大事件，包括 AI 普及、持续裁员潮和游戏发售大年。适合从业者从宏观层面理解行业环境变化，但与休闲手游的具体设计关联较弱。",
+      "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T20:51:23",
+      "fetched_at": "2026-12-30T09:31:25",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto VI",
+          "desc": "Rockstar Games 与 Take-Two 推出的系统驱动型开放世界游戏，被视为 2026 年行业重磅发售。"
+        }
+      ]
+    },
+    {
+      "id": "98eb1465fc",
+      "title": "Paradox Interactive 被曝强制要求员工在开发中使用生成式 AI",
+      "zh_desc": "报道称 Paradox Interactive 要求员工必须在开发流程中使用 AI，否则将面临后果。反映生成式 AI 进入游戏研发流程的组织管理争议，对关注 AI 生产提效的团队有参考价值。",
+      "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+      "source": "Game Developer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T16:17:28",
+      "fetched_at": "2026-12-30T09:31:25",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Crusader Kings",
+          "desc": "Paradox Interactive 旗下的策略游戏系列，文中作为该公司代表作品被提及。"
+        }
+      ]
+    },
+    {
+      "id": "41f089b022",
+      "title": "年度游戏：Aniimo",
+      "zh_desc": "One More Catch 创始人 Matthew Reynolds 推荐治愈系收集养成游戏 Aniimo，认为它在移动端体验非常自然。属于体验分享与推荐，可作为休闲品类选品参考，但缺少机制拆解。",
+      "url": "https://mobilegamer.biz/games-of-the-year-aniimo/",
+      "source": "Mobile Gamer Biz",
+      "category": "泛游戏",
+      "score": 5,
+      "published_at": "2026-12-29T13:25:29",
+      "fetched_at": "2026-12-30T09:31:25",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Aniimo",
+          "desc": "Pawprint Studio 推出的生物收集冒险手游，拥有抓宠、训练和可“twine”直接操控生物等特色。"
+        },
+        {
+          "name": "Pokémon Champions",
+          "desc": "今年登陆移动端、以对战为核心且门槛较高的宝可梦游戏。"
+        },
+        {
+          "name": "Honkai: Nexus Anima",
+          "desc": "HoYoverse 即将推出的类宝可梦生物收集游戏。"
+        },
+        {
+          "name": "Roco Kingdom",
+          "desc": "中国市场的类宝可梦成功作品，计划移动端首日上线。"
+        },
+        {
+          "name": "Zelda: Breath of the Wild",
+          "desc": "被 Aniimo 借鉴的开放世界冒险游戏，以鲜活景观和神庙式小型迷宫为特色。"
+        }
+      ]
+    },
+    {
+      "id": "794e8a756a",
+      "title": "土耳其 Cypher Games 完成 7500 万美元 B 轮融资",
+      "zh_desc": "土耳其厂商 Cypher Games 完成 7500 万美元 B 轮融资，由 The Raine Group 与 MIT 领投，e2vc、Play Ventures 参投。属于手游赛道资本动态，可用于跟踪新兴市场工作室的崛起。",
+      "url": "https://www.pocketgamer.biz/trkiyes-cypher-games-raises-75-million/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T15:52:00",
+      "fetched_at": "2026-12-30T09:31:25",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Royal Smash",
+          "desc": "Cypher Games 的旗舰物理益智手游。"
+        },
+        {
+          "name": "Match Squad",
+          "desc": "Cypher Games 参与开发的移动游戏。"
+        },
+        {
+          "name": "Angry Birds Smash",
+          "desc": "Cypher Games 近期参与开发的《愤怒的小鸟》IP 游戏。"
+        }
+      ]
+    },
+    {
+      "id": "29188e3267",
+      "title": "Garawell Games 获腾讯与 Laton Ventures 投资",
+      "zh_desc": "伊斯坦布尔工作室 Garawell Games 获得由腾讯领投的少数股权融资，Laton Ventures 参投；该公司曾打造 Loop Sort、Bridge Race 等手游，累计下载量超十亿。可作为超休闲与休闲品类厂商资本合作案例跟踪。",
+      "url": "https://www.pocketgamer.biz/garawell-games-receives-investment-from-tencent-and-laton-ventures/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-29T15:50:00",
+      "fetched_at": "2026-12-30T09:31:25",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Loop Sort",
+          "desc": "Garawell Games 开发的移动游戏之一。"
+        },
+        {
+          "name": "Bridge Race",
+          "desc": "Garawell Games 开发的移动游戏之一。"
+        }
+      ]
+    },
+    {
+      "id": "895e5051fb",
+      "title": "Paige Cook 的 2026 年度最关注报道：GTA 6 破纪录发售、Xbox 动荡一年、数字公平法案等",
+      "zh_desc": "PocketGamer.biz 副主编盘点 2026 年自己最关注的行业大事件，涉及 GTA 6 发售、Xbox 战略动荡与监管议题。偏综合性年终盘点，对休闲手游的实操价值有限。",
+      "url": "https://www.pocketgamer.biz/paige-cooks-top-stories-of-2026-gta-6s-record-breaking-launch-xboxs-turbulent-year-the-digital-fairness-act-and-more/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T15:49:00",
+      "fetched_at": "2026-12-30T09:31:25",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Grand Theft Auto 6",
+          "desc": "Rockstar 的开放世界大作，首日零售额 37.9 亿美元并创下娱乐产品发售纪录。"
+        },
+        {
+          "name": "GTA Online",
+          "desc": "《GTA》系列的线上多人模式，文中提及未来可能推出新版本并探索角色扮演。"
+        }
+      ]
+    },
+    {
+      "id": "092307af1f",
+      "title": "Line Games 获 Kakao Games 2000 万美元投资",
+      "zh_desc": "Line Games 从 Kakao Games 获得约 270 亿韩元融资，用于拓展 PC 和主机业务，并合作全球发行与运营。属于韩国厂商与发行商之间的资本和业务合作动态。",
+      "url": "https://www.pocketgamer.biz/line-games-raises-20m-from-kakao-games/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T13:07:00",
+      "fetched_at": "2026-12-30T09:31:25",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Ember and Blade",
+          "desc": "Line Games 当前重点推进的 PC/主机作品之一。"
+        },
+        {
+          "name": "Quiet",
+          "desc": "Line Games 当前重点推进的作品之一。"
+        },
+        {
+          "name": "Dragon Flight",
+          "desc": "Line Games 旗下 IP 系列，曾在移动端取得成绩。"
+        },
+        {
+          "name": "The War of Genesis",
+          "desc": "Line Games 旗下 IP 系列，也是其移动端成功作品之一。"
+        },
+        {
+          "name": "Exos Heroes",
+          "desc": "Line Games 的移动端成功作品。"
+        },
+        {
+          "name": "Uncharted Waters Origin",
+          "desc": "Line Games 在移动端和 PC 端均有发行的作品。"
+        },
+        {
+          "name": "UnDecember: The Farside",
+          "desc": "Line Games 发行的 PC 游戏。"
+        },
+        {
+          "name": "Buried Stars",
+          "desc": "Line Games 发行的 PC 游戏。"
+        }
+      ]
+    },
+    {
+      "id": "e8e5489c96",
+      "title": "HypeHype 回归初心：Badland Party 与 Badland 2 登陆 Google Play",
+      "zh_desc": "Supercell 旗下 HypeHype（原 Frogmind）将 Apple Arcade 独占的 Badland Party 带到 Google Play，并推出 Badland 2。可作为休闲游戏跨平台发行和买断、广告变现模式差异的案例。",
+      "url": "https://www.pocketgamer.biz/hypehype-returns-to-its-roots-as-badland-party-comes-to-google-play/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T12:29:00",
+      "fetched_at": "2026-12-30T09:31:25",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Badland Party",
+          "desc": "Badland 系列的横版冒险游戏，支持在线多人合作解谜，并从 Apple Arcade 独占转向 Google Play。"
+        },
+        {
+          "name": "Badland 2",
+          "desc": "Badland 系列续作，本月重返 Google Play。"
+        },
+        {
+          "name": "Badland",
+          "desc": "Frogmind 于 2013 年推出的广受好评的横版冒险游戏，是系列首作。"
+        },
+        {
+          "name": "Badland Brawl",
+          "desc": "2017 年推出的 Badland 系列作品。"
+        }
+      ]
+    },
+    {
+      "id": "2262e15ea9",
+      "title": "2026 年手游增长方式如何演变，2027 年又将走向何方",
+      "zh_desc": "CAS.AI 首席执行官 Oleg Shlyamovych 分析手游增长团队条块分割（ASO、UA、产品、广告变现各自为政）在 2026 年变得愈发昂贵的原因，并预测 2027 年趋势。对休闲手游的获客与变现协同策略有实操参考价值。",
+      "url": "https://www.pocketgamer.biz/how-mobile-games-growth-evolved-in-2026-and-what-to-expect-in-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-29T11:00:00",
+      "fetched_at": "2026-12-30T09:31:25",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "25c21f7c06",
       "title": "Fuse Games 负责人 Matt Webster 谈 Star Wars: Galactic Racer 的分布式开发制作 | 2026 年度精选",
