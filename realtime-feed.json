@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-30T11:09:36",
+  "updated_at": "2026-12-30T11:41:46",
   "articles": [
+    {
+      "id": "f88e9acc41",
+      "title": "Global Entertainment Awards 2027：游戏营销登上中心舞台",
+      "zh_desc": "介绍 Global Entertainment Awards 2027 的报名开放及奖项设置，覆盖游戏、影视等娱乐营销领域。对关注游戏品牌营销和活动曝光的从业者有一般性资讯价值，但不涉及三消玩法或变现。",
+      "url": "https://www.pocketgamer.biz/the-global-entertainment-awards-2027-where-games-marketing-takes-centre-stage/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T15:43:00",
+      "fetched_at": "2026-12-30T11:41:46",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "96e0b86f78",
       "title": "PGC London 2027：跳出框架思考",
