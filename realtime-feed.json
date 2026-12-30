@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-30T13:49:15",
+  "updated_at": "2026-12-30T14:53:55",
   "articles": [
+    {
+      "id": "de51be4aa1",
+      "title": "公司聚焦：Yango Group",
+      "zh_desc": "Pocket Gamer Biz 的 Company Spotlight 栏目介绍 Yango Group 的公司概况与业务布局。内容属于一般性行业公司资讯，未涉及消除类手游玩法或变现拆解。",
+      "url": "https://www.pocketgamer.biz/company-spotlight-yango-group/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T09:00:00",
+      "fetched_at": "2026-12-30T14:53:55",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "f295fbb7d4",
       "title": "法国 Pégases Awards 报名将于 12 月 31 日截止",
