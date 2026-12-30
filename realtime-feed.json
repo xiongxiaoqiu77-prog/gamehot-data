@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-30T09:31:25",
+  "updated_at": "2026-12-30T10:04:27",
   "articles": [
+    {
+      "id": "a07808d0aa",
+      "title": "Silver Lake 出售价值 2.07 亿美元的 Unity 股份",
+      "zh_desc": "Silver Lake 通过 SEC 文件披露，以每股 51.75 美元出售 400 万股 Unity 股票，套现约 2.07 亿美元，并提到 Unity 历史最高股价为 2021 年的 201 美元。该消息属于游戏引擎与广告公司的资本动态，对休闲手游从业者的直接设计或运营启发有限。",
+      "url": "https://www.pocketgamer.biz/silver-lake-sells-207m-shares-in-unity/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T15:51:00",
+      "fetched_at": "2026-12-30T10:04:27",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "7b07ac8593",
+      "title": "Silver Lake 出售价值 2.07 亿美元的 Unity 股份",
+      "zh_desc": "报道 Silver Lake 意外减持 Unity 部分持股，交易经 SEC 报告披露。属于公司及资本市场动态，和休闲游戏玩法、变现及 LiveOps 关联较弱。",
+      "url": "https://gameworldobserver.com/2026/12/29/silver-lake-sold-unity-shares-worth-207-million",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T13:40:35",
+      "fetched_at": "2026-12-30T10:04:27",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "02faa86344",
       "title": "塑造 2026 年游戏行业的五大事件",
