@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-30T11:41:46",
+  "updated_at": "2026-12-30T13:49:15",
   "articles": [
+    {
+      "id": "f295fbb7d4",
+      "title": "法国 Pégases Awards 报名将于 12 月 31 日截止",
+      "zh_desc": "法国游戏艺术与技术学院主办的 Pégases Awards 即将截止报名，旨在表彰法国游戏行业的创意与人才。对休闲游戏从业者而言属于一般性行业奖项资讯，缺乏玩法或商业化层面的实质分析。",
+      "url": "https://www.pocketgamer.biz/submissions-for-frances-pgases-awards-close-december-31st/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T15:27:00",
+      "fetched_at": "2026-12-30T13:49:15",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Frames of Mind",
+          "desc": "黑色漫画风格的冒险游戏，曾在 Big Indie Pitch 巴黎站比赛中获胜；该游戏以相关新闻链接的形式出现。"
+        }
+      ]
+    },
     {
       "id": "f88e9acc41",
       "title": "Global Entertainment Awards 2027：游戏营销登上中心舞台",
