@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-30T10:04:27",
+  "updated_at": "2026-12-30T11:09:36",
   "articles": [
+    {
+      "id": "96e0b86f78",
+      "title": "PGC London 2027：跳出框架思考",
+      "zh_desc": "PGC London 2027 将于2027年1月18日至19日举行，是英国大型 B2B 游戏行业活动，包含演讲、圆桌、撮合与路演等。适合了解行业交流机会，但不涉及三消或休闲游戏的专业拆解。",
+      "url": "https://www.pocketgamer.biz/pgc-london-2027-thinking-outside-the-box/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-29T12:00:00",
+      "fetched_at": "2026-12-30T11:09:36",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "a07808d0aa",
       "title": "Silver Lake 出售价值 2.07 亿美元的 Unity 股份",
