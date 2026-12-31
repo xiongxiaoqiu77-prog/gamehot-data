@@ -1,6 +1,177 @@
 {
-  "updated_at": "2026-12-30T14:53:55",
+  "updated_at": "2026-12-31T10:03:42",
   "articles": [
+    {
+      "id": "b4cf31906b",
+      "title": "Amir Satvat 预测：2027 年游戏行业裁员人数或达 2 万人",
+      "zh_desc": "ASGC 创始人 Amir Satvat 预测 2027 年游戏行业可能再裁 2 万人，同时回顾 2026 年 232 起事件共 13,924 人被裁、67 家游戏公司关闭。为从业者提供行业周期、人才流动与成本环境的宏观参考。",
+      "url": "https://www.pocketgamer.biz/amir-satvat-games-industry-layoffs-could-hit-20000-in-2027/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 6,
+      "published_at": "2026-12-30T15:38:00",
+      "fetched_at": "2026-12-31T10:03:42",
+      "lang": "en",
+      "games": []
+    },
+    {
+      "id": "46ecb77b08",
+      "title": "韩国移动工作室 ActionFit 获 380 万美元融资，用于开发 AI 工具",
+      "zh_desc": "ActionFit 通过韩国中小企业与初创企业部 2026 Global TIPS 计划获得约 50 亿韩元政府研发资金，用于开发分析并预测玩家与手游交互行为的 AI 工具。对关注用户行为建模与数据分析的手游团队有一定参考价值。",
+      "url": "https://www.pocketgamer.biz/mobile-studio-actionfit-secures-38m-to-develop-ai-tools/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-30T15:36:00",
+      "fetched_at": "2026-12-31T10:03:42",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Drop the Cat",
+          "desc": "ActionFit 最成功的移动游戏，AppMagic 估计其累计净收入约 1700 万美元、下载量约 910 万次。"
+        }
+      ]
+    },
+    {
+      "id": "54b8f6eff8",
+      "title": "Isa Muhammad 的 2026 年度报道精选：EA 并入 Savvy Entertainment、Brian Ward 离职、叙利亚游戏业起步等",
+      "zh_desc": "PocketGamer.biz 中东记者回顾本年度重大事件，涵盖 PIF 对 EA 的收购、Brian Ward 离职、Esports World Cup 移师巴黎以及叙利亚游戏业起步。可用于快速梳理全球游戏产业格局与资本动向。",
+      "url": "https://www.pocketgamer.biz/isa-muhammads-top-stories-of-2026-ea-joins-savvy-entertainment-brian-wards-exit-the-esports-world-cup-and-more/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-30T15:34:00",
+      "fetched_at": "2026-12-31T10:03:42",
+      "lang": "en",
+      "games": [
+        {
+          "name": "EA Sports FC",
+          "desc": "EA 旗下的足球模拟游戏系列，被列入 Savvy Entertainment 合并后的产品组合。"
+        },
+        {
+          "name": "The Sims",
+          "desc": "EA 的生活模拟游戏系列，属于 Savvy Entertainment 组合中的核心 IP。"
+        },
+        {
+          "name": "Monopoly Go",
+          "desc": "Scopely 的大富翁题材移动游戏，被列为 Savvy Entertainment 组合产品之一。"
+        },
+        {
+          "name": "Pokémon Go",
+          "desc": "Niantic 开发的宝可梦题材移动 AR 位置游戏，随其游戏业务并入 Scopely 组合。"
+        }
+      ]
+    },
+    {
+      "id": "245090b81f",
+      "title": "'做游戏越来越便宜，因此分发和数据才是真正的竞争优势'：Top App Games 的 Vladimir Markov 与 Diana Korkina 谈 2026 年成绩",
+      "zh_desc": "手游公司 Top App Games 联合创始人兼 CEO Vladimir Markov 与 BD 负责人 Diana Korkina 复盘 2026 年，指出制作成本下降后分发能力与数据积累成为核心竞争壁垒。对休闲手游的获客、数据分析与产品布局有直接参考价值。",
+      "url": "https://gameworldobserver.com/2026/12/30/making-a-game-gets-cheaper-which-makes-distribution-and-data-the-real-competitive-advantage-top-app-games-vladimir-markov-and-diana-korkina-on-2026-results",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 7,
+      "published_at": "2026-12-30T12:05:17",
+      "fetched_at": "2026-12-31T10:03:42",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Ludus: Merge Arena",
+          "desc": "Top App Games 的合并类移动游戏，2026 年下载量突破 1000 万、玩家数超过 1200 万。"
+        }
+      ]
+    },
+    {
+      "id": "f269fa80d4",
+      "title": "'开发周期超过 12 个月的项目我们只作为例外接'：Digital Vortex 的 Alexey Izotov 与 Irina Borodina 谈 2026 年成绩",
+      "zh_desc": "Digital Vortex Entertainment CEO 与 CMO 回顾 2026 年业务，强调对超过 12 个月开发周期项目的谨慎取舍。可作为中小团队项目排期与发行节奏管理的参考，但整体偏公司视角。",
+      "url": "https://gameworldobserver.com/2026/12/30/we-take-on-projects-with-a-development-cycle-longer-than-12-months-only-as-an-exception-digital-vortexs-alexey-izotov-and-irina-borodina-on-2026-results",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-30T12:05:11",
+      "fetched_at": "2026-12-31T10:03:42",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Tiny Eden",
+          "desc": "Digital Vortex 发行的新作，以较小预算取得良好销售表现。"
+        },
+        {
+          "name": "Dreadmoor",
+          "desc": "Digital Vortex 的头部发行项目，已进入抢先体验且表现超出预期。"
+        }
+      ]
+    },
+    {
+      "id": "d95329df06",
+      "title": "GEM Capital 的 Kirill 与 Roman Gurskiy 谈 2026：HOMM: Olden Era 与 REPLACED 成为年度大作，ILL 进入最受期待前十，AppMagic 被 Sensor Tower 收购",
+      "zh_desc": "游戏投资机构 GEM Capital 两位董事总经理复盘 2026 年投资组合与行业风向，并提及 AppMagic 被 Sensor Tower 收购这一市场整合事件。对判断手游数据工具与资本市场格局有参考意义。",
+      "url": "https://gameworldobserver.com/2026/12/30/kirill-and-roman-gurskiy-of-gem-capital-on-2026-homm-olden-era-and-replaced-became-two-of-the-biggest-games-of-the-year-ill-entered-the-top-10-most-anticipated-and-appmagic-was-acquired-b",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-30T10:27:11",
+      "fetched_at": "2026-12-31T10:03:42",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Heroes of Might & Magic: Olden Era",
+          "desc": "Unfrozen 开发的奇幻策略游戏，抢先体验首月销量超过 100 万份、Steam 好评率 87%。"
+        },
+        {
+          "name": "REPLACED",
+          "desc": "Sad Cat Studios 的处女作，发行半年吸引逾 90 万玩家，并获 TGA 最佳首秀独立游戏提名。"
+        },
+        {
+          "name": "ILL",
+          "desc": "进入年度最受期待游戏前十的作品。"
+        },
+        {
+          "name": "Dying Light: The Beast",
+          "desc": "丧尸题材动作生存游戏，CEEGA 最佳游戏奖项候选之一。"
+        },
+        {
+          "name": "Cronos: The New Dawn",
+          "desc": "科幻生存恐怖游戏，同样入围 CEEGA 最佳游戏竞争。"
+        },
+        {
+          "name": "Mafia: The Old Country",
+          "desc": "黑帮题材动作冒险游戏，CEEGA 最佳游戏候选之一。"
+        },
+        {
+          "name": "Cyberpunk 2077",
+          "desc": "开放世界角色扮演游戏，此前唯一曾拿下三项 CEEGA 主奖项的作品。"
+        },
+        {
+          "name": "The Talos Principle II",
+          "desc": "第一人称解谜游戏，曾以六项 CEEGA 提名追平纪录。"
+        },
+        {
+          "name": "Warcraft",
+          "desc": "暴雪奇幻游戏 IP，将在 Secret Level 第二季改编为单集。"
+        },
+        {
+          "name": "Halo",
+          "desc": "科幻射击游戏 IP，被列入 Secret Level 第二季改编名单。"
+        },
+        {
+          "name": "Little Nightmares",
+          "desc": "恐怖冒险解谜游戏 IP，将在 Secret Level 第二季推出改编单集。"
+        },
+        {
+          "name": "Slay the Spire",
+          "desc": "Roguelike 卡牌构筑游戏，将获 Secret Level 改编单集。"
+        },
+        {
+          "name": "Brawl Stars",
+          "desc": "Supercell 的移动多人竞技游戏，将出现在 Secret Level 第二季。"
+        },
+        {
+          "name": "Warhammer: Age of Sigmar",
+          "desc": "战锤奇幻桌面与游戏 IP，将获 Secret Level 改编单集。"
+        }
+      ]
+    },
     {
       "id": "de51be4aa1",
       "title": "公司聚焦：Yango Group",
