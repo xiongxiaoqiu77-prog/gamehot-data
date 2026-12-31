@@ -1,6 +1,314 @@
 {
-  "updated_at": "2026-12-31T10:37:18",
+  "updated_at": "2026-12-31T11:10:17",
   "articles": [
+    {
+      "id": "828e00c0ad",
+      "title": "LEGO 全球游戏业务负责人 Fredrik Löving 将在 PGC London 发表演讲",
+      "zh_desc": "介绍 LEGO Group 高级副总裁兼全球游戏业务负责人 Fredrik Löving 将在 1 月 18-19 日 PGC London 发表演讲，其业务组合包括 LEGO Fortnite、LEGO Party 和 LEGO Voyagers。属于会议嘉宾与公司动态资讯，对休闲手游玩法设计无直接拆解价值。",
+      "url": "https://www.pocketgamer.biz/fredrik-lving-to-speak-at-pgc-london/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-30T11:30:00",
+      "fetched_at": "2026-12-31T11:10:17",
+      "lang": "en",
+      "games": [
+        {
+          "name": "LEGO Fortnite",
+          "desc": "乐高与Epic Games合作推出的沙盒生存建造游戏，融合乐高积木风格与Fortnite生态。"
+        },
+        {
+          "name": "LEGO Party",
+          "desc": "乐高主题的派对聚会类游戏。"
+        },
+        {
+          "name": "LEGO Voyagers",
+          "desc": "乐高品牌下的冒险合作类游戏。"
+        },
+        {
+          "name": "Toca Boca World",
+          "desc": "面向儿童的开放世界生活模拟沙盒游戏。"
+        },
+        {
+          "name": "Battlefield",
+          "desc": "EA DICE开发的多人第一人称射击游戏系列。"
+        }
+      ]
+    },
+    {
+      "id": "7d58d580d1",
+      "title": "Resident Evil Requiem 与 Crimson Desert 跻身 2026 年 Steam 最高收入游戏行列",
+      "zh_desc": "Valve 公布 2026 年 Steam 最成功游戏榜单，Resident Evil Requiem 与 Crimson Desert 位列最高收入游戏行列。属于 PC/主机市场年度数据资讯，对休闲手游仅有间接市场参考价值，未拆解玩法或变现机制。",
+      "url": "https://gameworldobserver.com/2026/12/30/resident-evil-requiem-and-crimson-desert-ranked-among-the-highest-grossing-games-on-steam-in-2026",
+      "source": "Game World Observer",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-30T13:47:05",
+      "fetched_at": "2026-12-31T11:10:17",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Resident Evil Requiem",
+          "desc": "《生化危机》系列新作，主打生存恐怖与动作射击。"
+        },
+        {
+          "name": "Crimson Desert",
+          "desc": "开放世界动作冒险RPG，以写实战斗和广阔探索为特色。"
+        },
+        {
+          "name": "Counter-Strike 2",
+          "desc": "Valve战术射击游戏，主打5v5炸弹拆除与竞技对抗。"
+        },
+        {
+          "name": "Marvel Rivals",
+          "desc": "漫威IP团队英雄射击游戏，强调英雄技能配合与团队对抗。"
+        },
+        {
+          "name": "PUBG: Battlegrounds",
+          "desc": "大逃杀射击游戏，主打跳伞搜集与百人生存竞技。"
+        },
+        {
+          "name": "WARDOGS",
+          "desc": "2026年Steam高收入榜与新品榜提及的多人战争题材游戏。"
+        },
+        {
+          "name": "ARC Raiders",
+          "desc": "科幻撤离射击游戏，玩家在废土中搜集物资并对抗敌对势力。"
+        },
+        {
+          "name": "Warframe",
+          "desc": "科幻动作射击网游，主打战甲收集与高速战斗。"
+        },
+        {
+          "name": "Dota 2",
+          "desc": "MOBA竞技游戏，主打5v5团队对抗与英雄策略配合。"
+        },
+        {
+          "name": "Forza Horizon 6",
+          "desc": "开放世界竞速游戏，主打真实车辆与嘉年华式探索。"
+        },
+        {
+          "name": "Call of Duty",
+          "desc": "年度军事射击游戏系列，主打战役与多人竞技。"
+        },
+        {
+          "name": "Subnautica 2",
+          "desc": "深海生存探索游戏续作，主打水下建造与外星生态探索。"
+        },
+        {
+          "name": "Slay the Spire 2",
+          "desc": "肉鸽卡牌构筑续作，主打牌组构建与回合制战斗。"
+        },
+        {
+          "name": "EA SPORTS FC 27",
+          "desc": "足球模拟体育游戏，主打球队操控与线上对战。"
+        },
+        {
+          "name": "Assassin’s Creed Black Flag Resynced",
+          "desc": "《刺客信条4：黑旗》重制版，主打海盗海战与开放世界冒险。"
+        },
+        {
+          "name": "MECCHA CHAMELEON",
+          "desc": "2026年Steam高收入新作榜与独立用户榜提及的独立游戏。"
+        },
+        {
+          "name": "Phantom Blade Zero",
+          "desc": "暗黑武侠动作角色扮演游戏，主打高速连招与硬核战斗。"
+        },
+        {
+          "name": "Call of Duty: Modern Warfare 4",
+          "desc": "《使命召唤》现代战争子系列新作，主打军事战役与多人射击。"
+        },
+        {
+          "name": "AION 2",
+          "desc": "奇幻MMORPG续作，主打阵营对抗与开放世界探索。"
+        },
+        {
+          "name": "Grand Theft Auto V Enhanced",
+          "desc": "GTA5增强版，开放世界犯罪动作游戏，含线上模式。"
+        },
+        {
+          "name": "Stardew Valley",
+          "desc": "像素风农场模拟游戏，主打种植、社交与经营。"
+        },
+        {
+          "name": "PEAK",
+          "desc": "多人合作登山生存游戏，主打攀爬与团队协作。"
+        },
+        {
+          "name": "Apex Legends",
+          "desc": "科幻战术竞技射击游戏，主打英雄技能与三人小队对抗。"
+        },
+        {
+          "name": "Cyberpunk 2077",
+          "desc": "开放世界科幻RPG，主打赛博朋克叙事与第一人称战斗。"
+        },
+        {
+          "name": "R.E.P.O.",
+          "desc": "多人合作恐怖游戏，主打搬运物品与躲避怪物。"
+        },
+        {
+          "name": "Palworld",
+          "desc": "开放世界生存建造游戏，主打捕捉帕鲁与基地经营。"
+        },
+        {
+          "name": "Terraria",
+          "desc": "2D沙盒冒险游戏，主打挖掘、建造与探索战斗。"
+        },
+        {
+          "name": "Balatro",
+          "desc": "肉鸽卡牌扑克游戏，主打牌型组合与倍率构筑。"
+        },
+        {
+          "name": "Baldur’s Gate 3",
+          "desc": "奇幻CRPG，主打D&D规则、回合制战斗与多人联机。"
+        },
+        {
+          "name": "Hades",
+          "desc": "肉鸽动作游戏，主打快速战斗与希腊神话叙事。"
+        },
+        {
+          "name": "Slay the Spire",
+          "desc": "肉鸽卡牌构筑游戏，主打爬塔与牌组组合。"
+        },
+        {
+          "name": "The Witcher 3: Wild Hunt",
+          "desc": "开放世界奇幻RPG，主打猎魔人叙事与支线探索。"
+        },
+        {
+          "name": "The Binding of Isaac: Rebirth",
+          "desc": "肉鸽地牢射击游戏，主打随机道具组合与高重玩性。"
+        },
+        {
+          "name": "Megabonk",
+          "desc": "Steam Deck热门榜提及的独立动作肉鸽类作品。"
+        },
+        {
+          "name": "Red Dead Redemption 2",
+          "desc": "开放世界西部动作冒险游戏，主打剧情叙事与写实探索。"
+        },
+        {
+          "name": "STAR WARS: Galactic Racer",
+          "desc": "星球大战题材竞速游戏，主打科幻载具竞速。"
+        },
+        {
+          "name": "Clair Obscur: Expedition 33",
+          "desc": "法式奇幻回合制RPG，主打艺术风格与反应式战斗。"
+        },
+        {
+          "name": "Path of Exile 2",
+          "desc": "暗黑风动作RPG续作，主打深度技能树与刷装备。"
+        },
+        {
+          "name": "Helldivers 2",
+          "desc": "多人合作第三人称射击游戏，主打外星敌人对抗与战略配备。"
+        },
+        {
+          "name": "Elden Ring",
+          "desc": "开放世界魂系动作RPG，主打高难度战斗与碎片化叙事。"
+        },
+        {
+          "name": "Hogwarts Legacy",
+          "desc": "哈利波特开放世界RPG，主打魔法学习与城堡探索。"
+        },
+        {
+          "name": "Forza Horizon 5",
+          "desc": "开放世界竞速游戏，以墨西哥风情与车辆收集为特色。"
+        },
+        {
+          "name": "Monster Hunter Wilds",
+          "desc": "怪物猎人系列新作，主打狩猎大型怪物与多人合作。"
+        },
+        {
+          "name": "It Takes Two",
+          "desc": "双人合作冒险游戏，主打强制双人解谜与平台跳跃。"
+        },
+        {
+          "name": "EA SPORTS FC 26",
+          "desc": "足球模拟体育游戏，主打球队经营与线上对战。"
+        },
+        {
+          "name": "VRChat",
+          "desc": "社交VR平台游戏，主打虚拟形象与用户创建世界互动。"
+        },
+        {
+          "name": "Assetto Corsa",
+          "desc": "硬核赛车模拟游戏，主打真实驾驶物理与赛道体验。"
+        },
+        {
+          "name": "VTOL VR",
+          "desc": "VR飞行模拟游戏，主打可交互座舱与垂直起降战机操作。"
+        },
+        {
+          "name": "BONELAB",
+          "desc": "VR动作沙盒游戏，主打物理互动与战斗实验。"
+        },
+        {
+          "name": "Phasmophobia",
+          "desc": "多人合作恐怖调查游戏，主打鬼魂证据收集与语音互动。"
+        },
+        {
+          "name": "The Elder Scrolls V: Skyrim VR",
+          "desc": "《上古卷轴5》VR版，主打第一人称奇幻探索与战斗。"
+        },
+        {
+          "name": "Half-Life: Alyx",
+          "desc": "VR第一人称射击冒险游戏，主打沉浸式交互与剧情叙事。"
+        },
+        {
+          "name": "No Man’s Sky",
+          "desc": "太空探索生存游戏，主打无限星球与基地建造。"
+        },
+        {
+          "name": "Blade and Sorcery",
+          "desc": "VR中世纪奇幻动作游戏，主打物理近战与魔法战斗。"
+        },
+        {
+          "name": "Gorilla Tag",
+          "desc": "VR多人社交动作游戏，主打用手臂移动与追逐玩法。"
+        },
+        {
+          "name": "Beat Saber",
+          "desc": "VR音乐节奏游戏，主打光剑切割方块与健身玩法。"
+        },
+        {
+          "name": "Hot Dogs, Horseshoes & Hand Grenades",
+          "desc": "VR沙盒射击模拟游戏，主打武器物理与实验互动。"
+        },
+        {
+          "name": "Shift At Midnight Multiplayer",
+          "desc": "2026年Steam热门试玩榜中的多人夜间值班题材作品。"
+        },
+        {
+          "name": "Nomad Drive",
+          "desc": "2026年Steam热门试玩榜中的驾驶探索类作品。"
+        },
+        {
+          "name": "IRON NEST: Heavy Turret Simulator",
+          "desc": "重型炮塔模拟游戏，主打炮塔操作与射击模拟。"
+        },
+        {
+          "name": "Onimusha: Way of the Sword",
+          "desc": "鬼武者系列动作游戏新作，主打日本战国背景与剑戟战斗。"
+        },
+        {
+          "name": "Euro Truck Simulator 2",
+          "desc": "欧洲卡车模拟游戏，主打长途运输与车辆经营。"
+        },
+        {
+          "name": "Find The Needle",
+          "desc": "2026年Steam热门试玩榜中的寻物解谜类试玩作品。"
+        },
+        {
+          "name": "Soundpad",
+          "desc": "音频播放与音效板工具，出现在Steam热门试玩榜中，非传统游戏。"
+        },
+        {
+          "name": "Half Sword",
+          "desc": "中世纪物理剑斗游戏，主打真实武器碰撞与近战模拟。"
+        }
+      ]
+    },
     {
       "id": "7ff5d67e33",
       "title": "年度游戏：Reigns: The Witcher",
