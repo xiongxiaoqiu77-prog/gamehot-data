@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-31T10:03:42",
+  "updated_at": "2026-12-31T10:37:18",
   "articles": [
+    {
+      "id": "7ff5d67e33",
+      "title": "年度游戏：Reigns: The Witcher",
+      "zh_desc": "作者回顾这款以《巫师》世界观打造的移动端衍生作品，认为它凭卡牌式决策玩法盖过了今年主线系列的两项重大公布。对从业者而言，它是IP改编与轻量玩法结合的案例，但文章以评价为主，缺少系统设计拆解。",
+      "url": "https://mobilegamer.biz/games-of-the-year-reigns-the-witcher/",
+      "source": "Mobile Gamer Biz",
+      "category": "泛游戏",
+      "score": 5,
+      "published_at": "2026-12-30T15:17:45",
+      "fetched_at": "2026-12-31T10:37:18",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Reigns: The Witcher",
+          "desc": "以《巫师》角色丹德里恩和杰洛特为主角的移动端叙事选择游戏，包含抉择与战斗小游戏。"
+        },
+        {
+          "name": "The Witcher 3: Wild Hunt",
+          "desc": "《巫师》系列开放世界角色扮演游戏，文中提到其重制版和全新DLC。"
+        }
+      ]
+    },
     {
       "id": "b4cf31906b",
       "title": "Amir Satvat 预测：2027 年游戏行业裁员人数或达 2 万人",
