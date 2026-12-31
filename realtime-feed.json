@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-31T11:10:17",
+  "updated_at": "2026-12-31T13:52:41",
   "articles": [
+    {
+      "id": "cd41bddde2",
+      "title": "Dreams on a Pillow：\"发行商和投资人常把巴勒斯坦视为充满多重风险的战区\"",
+      "zh_desc": "巴勒斯坦开发者 Rasheed Abueideh 讲述自己耗时近十年、以 Nakba 为题材的新作 Dreams on a Pillow，以及继 Liyla and the Shadows of War 之后在融资与发行谈判上面临的现实阻力。对关注独立团队立项、发行谈判与题材风险的从业者有参考价值，但与三消/休闲赛道关联较弱。",
+      "url": "https://www.pocketgamer.biz/dreams-on-a-pillows-rasheed-abueideh-publishers-and-investors-often-see-palestine-as-a-war-zone-with-multiple-risks/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-30T12:00:00",
+      "fetched_at": "2026-12-31T13:52:41",
+      "lang": "en",
+      "games": [
+        {
+          "name": "Dreams on a Pillow",
+          "desc": "一款以“纳克巴”为背景、讲述年轻女子Khadra带着枕头逃离Al Tantura屠杀的剧情驱动潜行解谜冒险游戏。"
+        },
+        {
+          "name": "Liyla and the Shadows of War",
+          "desc": "一款关于2014年加沙袭击中儿童处境的获奖游戏。"
+        }
+      ]
+    },
     {
       "id": "828e00c0ad",
       "title": "LEGO 全球游戏业务负责人 Fredrik Löving 将在 PGC London 发表演讲",
