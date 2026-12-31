@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-31T13:52:41",
+  "updated_at": "2026-12-31T17:38:36",
   "articles": [
+    {
+      "id": "78069a6aa7",
+      "title": "公司聚焦：Impulse Media Hub",
+      "zh_desc": "Pocket Gamer Biz 对 Impulse Media Hub 进行公司简介，介绍其业务定位与移动游戏相关服务。对休闲游戏从业者可作为了解海外媒体或营销服务商的线索，但内容偏公司介绍，缺乏玩法、数值与变现的深度分析。",
+      "url": "https://www.pocketgamer.biz/company-spotlight-impulse-media-hub/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2026-12-30T09:00:00",
+      "fetched_at": "2026-12-31T17:38:36",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "cd41bddde2",
       "title": "Dreams on a Pillow：\"发行商和投资人常把巴勒斯坦视为充满多重风险的战区\"",
