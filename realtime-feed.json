@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-31T17:38:36",
+  "updated_at": "2027-01-02T11:05:27",
   "articles": [
+    {
+      "id": "273c1cc63e",
+      "title": "Mobile Mavens 的 2027 年新年决心 | 第 2 部分",
+      "zh_desc": "多位手游从业者回顾 2026 年的得失，并展望 2027 年个人与行业层面的改变目标。文章有助于了解从业者关注点，但以观点与期望为主，缺少玩法、数值或变现层面的实质分析。",
+      "url": "https://www.pocketgamer.biz/the-mobile-mavens-new-years-resolutions-for-2027-part-2/",
+      "source": "Pocket Gamer Biz",
+      "category": "行业资讯",
+      "score": 5,
+      "published_at": "2027-01-01T10:00:00",
+      "fetched_at": "2027-01-02T11:05:27",
+      "lang": "en",
+      "games": []
+    },
     {
       "id": "78069a6aa7",
       "title": "公司聚焦：Impulse Media Hub",
